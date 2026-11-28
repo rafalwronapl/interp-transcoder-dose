@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "snapshot_sha256": "80fc782848833381fb1be85bdb35220492dce890f02940aafcc58dfb1ecc5ae4",
+  "reviewer_id": "/root/gemma27_prep_review",
+  "independent": true,
+  "verdict": "approved",
+  "topics_checked": [
+    "design",
+    "implementation",
+    "data",
+    "cost",
+    "claims"
+  ],
+  "findings": [
+    {
+      "id": "frozen_selection_and_exposure",
+      "severity": "medium",
+      "status": "accepted",
+      "evidence": "Capital L40 is the only FIT-qualified cell. All 128 FIT records give baseline accuracy 1.0 and median full-dose shift 0.541119 logit. The 256 capital TEST records are in 64 blocks, five of which are historically marked. FIT and TEST IDs, lexical keys, blocks, recipient and donor strings are disjoint, and the byte-identical TEST manifest was used for Gemma 4B and 12B.",
+      "resolution": "Keep the fixed 0.80 accuracy and 0.5-logit median gate on TEST and retain the frozen cell and contrast definitions. Interpret only the within-cell contrasts for this checkpoint, and disclose that earlier checkpoint outcomes and historical blocks were known. Describe a failed TEST gate explicitly."
+    },
+    {
+      "id": "bf16_and_runtime",
+      "severity": "medium",
+      "status": "accepted",
+      "evidence": "The matched FIT pilot logs 128 ridge and 150 comparison forwards. All 24 small-dose shifts are nonzero. Relative L2 discrepancies are 5.56-6.94% for rounding the intended step and 12.46-18.65% for local FP32 versus native BF16. Host tokenizer preflight reports maximum FIT/TEST lengths 8/8 and 391.95 s cold-worker ETA; reserved GPU memory measured 53.77 GiB.",
+      "resolution": "Keep native BF16, correct position and mask, exact replay checks, and interpret numerical results within the documented implementation. Report setup and launch time separately from model-compute ETA. The launch must retain the canonical gate, UTF-8 interpreter mode, lock, and four-hour timeout. For a hot mirror, canonical verification must pass with byte-identical bound inputs in the reviewed environment."
+    },
+    {
+      "id": "budget_and_resume",
+      "severity": "low",
+      "status": "accepted",
+      "evidence": "The exact schedule has 128 ridge and 1600 TEST forwards, all labels unique and ordered. The native entry census monitors phase counts. Synthetic restart passed atomic persistence, compatible reuse, and mismatched identity rejection.",
+      "resolution": "Keep persistent result units and ridge receipts. Preserve journals and distinguish the cold budget from actual native calls after any interruption."
+    }
+  ],
+  "limitations": "Pre-run only. Independently recomputed payload SHA, verified 149 local file hashes, all 14 pinned shard and TC digests in the model manifest, the presence and coverage of 10 bound Hugging Face config/tokenizer metadata receipts, the actual raw FIT and pilot records, and the complete ordered schedule. The host builder checks live config/tokenizer ETags and held-out tokenization before issuing these receipts. I did not access remote weight bytes or run GPU inference."
+}

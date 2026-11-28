@@ -1,0 +1,24 @@
+{
+ "name": "DECDIR",
+ "time": "2026-11-26 10:15:45",
+ "limit_h": 1.0,
+ "threshold_h": 1.5,
+ "factor": 1.5,
+ "free_gib": 7.7,
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "priority": "BELOW_NORMAL",
+ "state": "PASS",
+ "mode": "in-run",
+ "sec_per_unit": 7.503433247407277,
+ "units_left": 32,
+ "units_done": 12,
+ "fixed_s": 0.0,
+ "eta_h": 0.07,
+ "progress": "21/32",
+ "pct": 66,
+ "eta_min": 1,
+ "progress_time": "2026-11-26 10:16:15"
+}

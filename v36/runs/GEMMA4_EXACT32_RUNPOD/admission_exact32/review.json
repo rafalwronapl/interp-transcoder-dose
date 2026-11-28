@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "snapshot_sha256": "8d481027be7120e9272cbc95e82e8d3daebc4d1ae714b891b6b33dc68459df62",
+  "reviewer_id": "/root/astra_b_v31_new_review",
+  "independent": true,
+  "verdict": "approved",
+  "topics_checked": [
+    "design",
+    "implementation",
+    "data",
+    "cost",
+    "claims"
+  ],
+  "findings": [
+    {
+      "id": "reference",
+      "severity": "medium",
+      "status": "resolved",
+      "evidence": "All 256 record IDs, block IDs and five frozen dose .05 readouts matched original per-batch TEST records exactly. 32 blocks each comprise eight records.",
+      "resolution": "Original engine and test-data hashes matched. Native replay on every measured record uses zero relative and 1e-5 absolute tolerance."
+    },
+    {
+      "id": "precision",
+      "severity": "medium",
+      "status": "resolved",
+      "evidence": "Checked realized BF16 input, FP32 endpoint difference on the copied branch, BF16 reinjection into the original downstream and 4999 paired block resamples.",
+      "resolution": "Report per-record signed decomposition and RMS contrasts without assuming additivity of RMS."
+    },
+    {
+      "id": "accounting",
+      "severity": "low",
+      "status": "accepted",
+      "evidence": "Clean, donor, native and exact32 per part, 32 parts. Census enforces four forwards on newly executed parts. Supervisor checks predecessor, shared flock and GPU idle.",
+      "resolution": "128 forwards on a clean uninterrupted run. Retries of interrupted uncommitted parts can add actual work."
+    }
+  ],
+  "limitations": "Pre-run source and reference review; no GPU execution or independent remote rehash of shards. Verified canonical payload hash and locally mirrored sources. Relevant runtime package versions match historical snapshot; new virtual environment adds unrelated packages. Outcomes describe a historically selected 4B L22 SVA control."
+}

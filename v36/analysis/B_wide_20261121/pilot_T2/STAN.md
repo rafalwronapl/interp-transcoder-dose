@@ -1,0 +1,2 @@
+- 22.11 03:33 pilot_gate[B_wide_T2]: PILOT_OVER — pilot in-run: 950.0 s/jedn, pozostało 48, ETA 12.67 h vs limit 8.0 h ×1.5 = 12.00 h. Pełny bieg NIE uruchomiony/zatrzymany; decyzja C (aneks: skrócenie albo zgoda na dłuższy bieg). Kolejka idzie dalej.
+- 22.11 04:45 pilot_gate[B_wide_T2]: PASS — pilot in-run: 680.3 s/jedn, pozostało 42, ETA 7.94 h vs limit 8.0 h ×1.5 = 12.00 h

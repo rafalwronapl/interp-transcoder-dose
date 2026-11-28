@@ -1,0 +1,1244 @@
+{
+ "bwide2": {
+  "wszystkie": {
+   "n": 17,
+   "N": 26,
+   "R": {
+    "k": 12,
+    "pct": 70.6,
+    "wilson": [
+     46.9,
+     86.7
+    ]
+   },
+   "P": {
+    "k": 7,
+    "pct": 41.2,
+    "wilson": [
+     21.6,
+     64.0
+    ]
+   },
+   "UT": {
+    "k": 12,
+    "pct": 70.6,
+    "wilson": [
+     46.9,
+     86.7
+    ]
+   },
+   "U_point": {
+    "k": 16,
+    "pct": 94.1,
+    "wilson": [
+     73.0,
+     99.0
+    ]
+   },
+   "small": {
+    "k": 17,
+    "pct": 100.0,
+    "wilson": [
+     81.6,
+     100.0
+    ]
+   },
+   "full": {
+    "k": 14,
+    "pct": 82.4,
+    "wilson": [
+     59.0,
+     93.8
+    ]
+   },
+   "ridge_full": {
+    "k": 9,
+    "pct": 52.9,
+    "wilson": [
+     31.0,
+     73.8
+    ]
+   },
+   "ridge_sig_better": {
+    "k": 6,
+    "pct": 35.3,
+    "wilson": [
+     17.3,
+     58.7
+    ]
+   }
+  },
+  "bez_llama": {
+   "n": 10,
+   "N": null,
+   "R": {
+    "k": 9,
+    "pct": 90.0,
+    "wilson": [
+     59.6,
+     98.2
+    ]
+   },
+   "P": {
+    "k": 5,
+    "pct": 50.0,
+    "wilson": [
+     23.7,
+     76.3
+    ]
+   },
+   "UT": {
+    "k": 8,
+    "pct": 80.0,
+    "wilson": [
+     49.0,
+     94.3
+    ]
+   },
+   "U_point": {
+    "k": 9,
+    "pct": 90.0,
+    "wilson": [
+     59.6,
+     98.2
+    ]
+   },
+   "small": {
+    "k": 10,
+    "pct": 100.0,
+    "wilson": [
+     72.2,
+     100.0
+    ]
+   },
+   "full": {
+    "k": 10,
+    "pct": 100.0,
+    "wilson": [
+     72.2,
+     100.0
+    ]
+   },
+   "ridge_full": {
+    "k": 5,
+    "pct": 50.0,
+    "wilson": [
+     23.7,
+     76.3
+    ]
+   },
+   "ridge_sig_better": {
+    "k": 3,
+    "pct": 30.0,
+    "wilson": [
+     10.8,
+     60.3
+    ]
+   }
+  },
+  "tylko_llama": {
+   "n": 7,
+   "N": null,
+   "R": {
+    "k": 3,
+    "pct": 42.9,
+    "wilson": [
+     15.8,
+     75.0
+    ]
+   },
+   "P": {
+    "k": 2,
+    "pct": 28.6,
+    "wilson": [
+     8.2,
+     64.1
+    ]
+   },
+   "UT": {
+    "k": 4,
+    "pct": 57.1,
+    "wilson": [
+     25.0,
+     84.2
+    ]
+   },
+   "U_point": {
+    "k": 7,
+    "pct": 100.0,
+    "wilson": [
+     64.6,
+     100.0
+    ]
+   },
+   "small": {
+    "k": 7,
+    "pct": 100.0,
+    "wilson": [
+     64.6,
+     100.0
+    ]
+   },
+   "full": {
+    "k": 4,
+    "pct": 57.1,
+    "wilson": [
+     25.0,
+     84.2
+    ]
+   },
+   "ridge_full": {
+    "k": 4,
+    "pct": 57.1,
+    "wilson": [
+     25.0,
+     84.2
+    ]
+   },
+   "ridge_sig_better": {
+    "k": 3,
+    "pct": 42.9,
+    "wilson": [
+     15.8,
+     75.0
+    ]
+   }
+  },
+  "komorki": {
+   "Llama-3.2-1B|L11|capital": {
+    "testable": true,
+    "med": 3.363156318664551,
+    "R": true,
+    "P": true,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": false,
+    "best_fixed": "taylor"
+   },
+   "Llama-3.2-1B|L11|pronoun": {
+    "testable": true,
+    "med": 1.4974937438964844,
+    "R": false,
+    "P": false,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": false,
+    "ridge_full": true,
+    "best_fixed": "ridge"
+   },
+   "Llama-3.2-1B|L11|sva": {
+    "testable": true,
+    "med": 0.5737762451171875,
+    "R": false,
+    "P": false,
+    "UT": false,
+    "U_point": true,
+    "small": true,
+    "full": false,
+    "ridge_full": true,
+    "best_fixed": "ridge"
+   },
+   "Llama-3.2-1B|L12|capital": {
+    "testable": true,
+    "med": 2.6808390617370605,
+    "R": true,
+    "P": true,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": false,
+    "best_fixed": "taylor"
+   },
+   "Llama-3.2-1B|L12|sva": {
+    "testable": true,
+    "med": 1.1678829193115234,
+    "R": true,
+    "P": false,
+    "UT": false,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": true,
+    "best_fixed": "ridge"
+   },
+   "Llama-3.2-1B|L15|ioi": {
+    "testable": true,
+    "med": 0.7645206451416016,
+    "R": false,
+    "P": false,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": false,
+    "best_fixed": "taylor"
+   },
+   "Llama-3.2-1B|L15|pronoun": {
+    "testable": true,
+    "med": 0.5087614059448242,
+    "R": false,
+    "P": false,
+    "UT": false,
+    "U_point": true,
+    "small": true,
+    "full": false,
+    "ridge_full": true,
+    "best_fixed": "ridge"
+   },
+   "Qwen3-0.6B-Instruct|L-1|ioi": {
+    "testable": false,
+    "med": null,
+    "R": null,
+    "P": null,
+    "UT": null,
+    "U_point": null,
+    "small": null,
+    "full": null,
+    "ridge_full": null,
+    "best_fixed": null
+   },
+   "Qwen3-0.6B-Instruct|L-1|pronoun": {
+    "testable": false,
+    "med": null,
+    "R": null,
+    "P": null,
+    "UT": null,
+    "U_point": null,
+    "small": null,
+    "full": null,
+    "ridge_full": null,
+    "best_fixed": null
+   },
+   "Qwen3-0.6B-Instruct|L20|capital": {
+    "testable": true,
+    "med": 1.055119514465332,
+    "R": true,
+    "P": true,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": false,
+    "best_fixed": "taylor"
+   },
+   "Qwen3-0.6B-Instruct|L20|sva": {
+    "testable": true,
+    "med": 0.540006160736084,
+    "R": true,
+    "P": false,
+    "UT": false,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": true,
+    "best_fixed": "ridge"
+   },
+   "Qwen3-0.6B-Instruct|L23|capital": {
+    "testable": true,
+    "med": 1.3973822593688965,
+    "R": true,
+    "P": true,
+    "UT": true,
+    "U_point": false,
+    "small": true,
+    "full": true,
+    "ridge_full": false,
+    "best_fixed": "taylor"
+   },
+   "Qwen3-0.6B-Instruct|L24|sva": {
+    "testable": false,
+    "med": 0.4508962631225586,
+    "R": null,
+    "P": null,
+    "UT": null,
+    "U_point": null,
+    "small": null,
+    "full": null,
+    "ridge_full": null,
+    "best_fixed": null
+   },
+   "gemma-2-2b|L-1|ioi": {
+    "testable": false,
+    "med": null,
+    "R": null,
+    "P": null,
+    "UT": null,
+    "U_point": null,
+    "small": null,
+    "full": null,
+    "ridge_full": null,
+    "best_fixed": null
+   },
+   "gemma-2-2b|L-1|sva": {
+    "testable": false,
+    "med": null,
+    "R": null,
+    "P": null,
+    "UT": null,
+    "U_point": null,
+    "small": null,
+    "full": null,
+    "ridge_full": null,
+    "best_fixed": null
+   },
+   "gemma-2-2b|L20|capital": {
+    "testable": true,
+    "med": 2.4923105239868164,
+    "R": true,
+    "P": true,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": false,
+    "best_fixed": "taylor"
+   },
+   "gemma-2-2b|L20|pronoun": {
+    "testable": true,
+    "med": 0.9523334503173828,
+    "R": true,
+    "P": false,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": true,
+    "best_fixed": "ridge"
+   },
+   "gemma-2-2b|L24|capital": {
+    "testable": true,
+    "med": 1.2620725631713867,
+    "R": true,
+    "P": false,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": true,
+    "best_fixed": "taylor"
+   },
+   "gemma-3-1b-pt|L-1|ioi": {
+    "testable": false,
+    "med": null,
+    "R": null,
+    "P": null,
+    "UT": null,
+    "U_point": null,
+    "small": null,
+    "full": null,
+    "ridge_full": null,
+    "best_fixed": null
+   },
+   "gemma-3-1b-pt|L-1|sva": {
+    "testable": false,
+    "med": null,
+    "R": null,
+    "P": null,
+    "UT": null,
+    "U_point": null,
+    "small": null,
+    "full": null,
+    "ridge_full": null,
+    "best_fixed": null
+   },
+   "gemma-3-1b-pt|L17|capital": {
+    "testable": true,
+    "med": 1.5610089302062988,
+    "R": true,
+    "P": true,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": false,
+    "best_fixed": "taylor"
+   },
+   "gemma-3-1b-pt|L17|pronoun": {
+    "testable": true,
+    "med": 0.7535629272460938,
+    "R": true,
+    "P": false,
+    "UT": false,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": true,
+    "best_fixed": "taylor"
+   },
+   "gemma-3-270m|L-1|ioi": {
+    "testable": false,
+    "med": null,
+    "R": null,
+    "P": null,
+    "UT": null,
+    "U_point": null,
+    "small": null,
+    "full": null,
+    "ridge_full": null,
+    "best_fixed": null
+   },
+   "gemma-3-270m|L-1|sva": {
+    "testable": false,
+    "med": null,
+    "R": null,
+    "P": null,
+    "UT": null,
+    "U_point": null,
+    "small": null,
+    "full": null,
+    "ridge_full": null,
+    "best_fixed": null
+   },
+   "gemma-3-270m|L12|capital": {
+    "testable": true,
+    "med": 1.1245207786560059,
+    "R": true,
+    "P": true,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": false,
+    "best_fixed": "tc"
+   },
+   "gemma-3-270m|L12|pronoun": {
+    "testable": true,
+    "med": 0.5937271118164062,
+    "R": false,
+    "P": false,
+    "UT": true,
+    "U_point": true,
+    "small": true,
+    "full": true,
+    "ridge_full": true,
+    "best_fixed": "taylor"
+   }
+  },
+  "reported_U": [
+   [
+    "Llama-3.2-1B",
+    11,
+    "capital",
+    true
+   ],
+   [
+    "Llama-3.2-1B",
+    11,
+    "pronoun",
+    true
+   ],
+   [
+    "Llama-3.2-1B",
+    11,
+    "sva",
+    true
+   ],
+   [
+    "Llama-3.2-1B",
+    12,
+    "capital",
+    true
+   ],
+   [
+    "Llama-3.2-1B",
+    12,
+    "sva",
+    true
+   ],
+   [
+    "Llama-3.2-1B",
+    15,
+    "ioi",
+    true
+   ],
+   [
+    "Llama-3.2-1B",
+    15,
+    "pronoun",
+    true
+   ],
+   [
+    "Qwen3-0.6B-Instruct",
+    20,
+    "capital",
+    true
+   ],
+   [
+    "Qwen3-0.6B-Instruct",
+    20,
+    "sva",
+    true
+   ],
+   [
+    "Qwen3-0.6B-Instruct",
+    23,
+    "capital",
+    false
+   ],
+   [
+    "gemma-2-2b",
+    20,
+    "capital",
+    true
+   ],
+   [
+    "gemma-2-2b",
+    20,
+    "pronoun",
+    true
+   ],
+   [
+    "gemma-2-2b",
+    24,
+    "capital",
+    true
+   ],
+   [
+    "gemma-3-1b-pt",
+    17,
+    "capital",
+    true
+   ],
+   [
+    "gemma-3-1b-pt",
+    17,
+    "pronoun",
+    true
+   ],
+   [
+    "gemma-3-270m",
+    12,
+    "capital",
+    true
+   ],
+   [
+    "gemma-3-270m",
+    12,
+    "pronoun",
+    true
+   ]
+  ],
+  "rozbieznosci_z_result": [],
+  "per_model": {
+   "Llama-3.2-1B": {
+    "n": 7,
+    "R": 3,
+    "full": 4,
+    "ridge_full": 4,
+    "UT": 4
+   },
+   "Qwen3-0.6B-Instruct": {
+    "n": 3,
+    "R": 3,
+    "full": 3,
+    "ridge_full": 1,
+    "UT": 2
+   },
+   "gemma-2-2b": {
+    "n": 3,
+    "R": 3,
+    "full": 3,
+    "ridge_full": 2,
+    "UT": 3
+   },
+   "gemma-3-1b-pt": {
+    "n": 2,
+    "R": 2,
+    "full": 2,
+    "ridge_full": 1,
+    "UT": 1
+   },
+   "gemma-3-270m": {
+    "n": 2,
+    "R": 1,
+    "full": 2,
+    "ridge_full": 1,
+    "UT": 2
+   }
+  },
+  "close": {
+   "Llama-3.2-1B|L10|capital": {
+    "testable": true,
+    "R": true,
+    "small": true,
+    "full": true,
+    "tc_005": 0.7892046236603678,
+    "tc_1": 0.29878063871641997
+   },
+   "Llama-3.2-1B|L13|sva": {
+    "testable": true,
+    "R": true,
+    "small": true,
+    "full": true,
+    "tc_005": 0.5123924521220254,
+    "tc_1": 0.3344990958914438
+   },
+   "Llama-3.2-1B|L14|ioi": {
+    "testable": true,
+    "R": true,
+    "small": true,
+    "full": true,
+    "tc_005": 0.3864051930654548,
+    "tc_1": 0.1438265552226104
+   },
+   "Llama-3.2-1B|L14|pronoun": {
+    "testable": true,
+    "R": true,
+    "small": true,
+    "full": true,
+    "tc_005": 0.5633061907431268,
+    "tc_1": 0.1749739748857472
+   }
+  }
+ },
+ "bnatcmp": {
+  "komorki": {
+   "Llama-3.2-1B|L14|ioi": {
+    "q_c1": {
+     "taylor": 1.1058,
+     "ig4": 0.0024,
+     "ig8": 0.0006,
+     "hvp2": 0.3962,
+     "tc": 0.1392,
+     "ridge": 0.9149,
+     "zero": 1.0
+    },
+    "q_c2": {
+     "taylor": 2.0031,
+     "ig4": 0.0071,
+     "ig8": 0.0017,
+     "hvp2": 0.5687,
+     "tc": 0.3807,
+     "ridge": 0.9682,
+     "zero": 1.0
+    },
+    "ci_minus_tc_c1": {
+     "ig4": [
+      -0.1718,
+      -0.111
+     ],
+     "ig8": [
+      -0.174,
+      -0.1124
+     ],
+     "hvp2": [
+      0.1484,
+      0.4004
+     ]
+    },
+    "H": {
+     "ig4": true,
+     "ig8": true,
+     "hvp2": false
+    },
+    "sec_med": {
+     "native": 0.24779635001323186,
+     "taylor": 0.7385038499487564,
+     "tc": 4.687946300022304,
+     "ig4": 3.276659000024665,
+     "ig8": 6.769771399995079,
+     "hvp2": 2.090563750010915
+    },
+    "cost": {
+     "native": {
+      "f": 1,
+      "note": "f(z+cd); f(z) wspolne"
+     },
+     "taylor": {
+      "jvp": 1
+     },
+     "ig4": {
+      "jvp": 4
+     },
+     "ig8": {
+      "jvp": 8
+     },
+     "hvp2": {
+      "jvp": 1,
+      "jvp2": 1
+     },
+     "tc": {
+      "tc": 2,
+      "f": 0,
+      "note": "bez dostepu do f"
+     },
+     "ridge": {
+      "matmul": 1,
+      "fit_native": 128,
+      "note": "128 natywnych Δ FIT na dawke i szablon"
+     },
+     "zero": {}
+    },
+    "mean6": {
+     "taylor": 0.6179,
+     "ig4": 0.002,
+     "ig8": 0.0005,
+     "hvp2": 0.1974,
+     "tc": 0.3013,
+     "ridge": 0.8846,
+     "zero": 1.0
+    }
+   },
+   "Qwen3-0.6B-Instruct|L22|capital": {
+    "q_c1": {
+     "taylor": 0.5223,
+     "ig4": 0.0039,
+     "ig8": 0.0009,
+     "hvp2": 0.4407,
+     "tc": 0.283,
+     "ridge": 0.6469,
+     "zero": 1.0
+    },
+    "q_c2": {
+     "taylor": 0.6713,
+     "ig4": 0.0187,
+     "ig8": 0.0016,
+     "hvp2": 0.6616,
+     "tc": 0.4815,
+     "ridge": 0.7535,
+     "zero": 1.0
+    },
+    "ci_minus_tc_c1": {
+     "ig4": [
+      -0.3185,
+      -0.2413
+     ],
+     "ig8": [
+      -0.3212,
+      -0.2446
+     ],
+     "hvp2": [
+      0.0907,
+      0.2229
+     ]
+    },
+    "H": {
+     "ig4": true,
+     "ig8": true,
+     "hvp2": false
+    },
+    "sec_med": {
+     "native": 0.037164450011914596,
+     "taylor": 0.14525890001095831,
+     "tc": 2.950734399986686,
+     "ig4": 0.6406436999968719,
+     "ig8": 1.2104376999777742,
+     "hvp2": 0.4012735500000417
+    },
+    "cost": {
+     "native": {
+      "f": 1,
+      "note": "f(z+cd); f(z) wspolne"
+     },
+     "taylor": {
+      "jvp": 1
+     },
+     "ig4": {
+      "jvp": 4
+     },
+     "ig8": {
+      "jvp": 8
+     },
+     "hvp2": {
+      "jvp": 1,
+      "jvp2": 1
+     },
+     "tc": {
+      "tc": 2,
+      "f": 0,
+      "note": "bez dostepu do f"
+     },
+     "ridge": {
+      "matmul": 1,
+      "fit_native": 128,
+      "note": "128 natywnych Δ FIT na dawke i szablon"
+     },
+     "zero": {}
+    },
+    "mean6": {
+     "taylor": 0.3134,
+     "ig4": 0.0045,
+     "ig8": 0.0006,
+     "hvp2": 0.242,
+     "tc": 0.5103,
+     "ridge": 0.6717,
+     "zero": 1.0
+    }
+   },
+   "Qwen3-0.6B-Instruct|L22|ioi": {
+    "q_c1": {
+     "taylor": 0.3084,
+     "ig4": 0.0022,
+     "ig8": 0.0005,
+     "hvp2": 0.2195,
+     "tc": 0.9874,
+     "ridge": 0.6558,
+     "zero": 1.0
+    },
+    "q_c2": {
+     "taylor": 0.4617,
+     "ig4": 0.0044,
+     "ig8": 0.0009,
+     "hvp2": 0.4842,
+     "tc": 0.7442,
+     "ridge": 0.6339,
+     "zero": 1.0
+    },
+    "ci_minus_tc_c1": {
+     "ig4": [
+      -0.9995,
+      -0.9698
+     ],
+     "ig8": [
+      -1.0011,
+      -0.9716
+     ],
+     "hvp2": [
+      -0.818,
+      -0.7225
+     ]
+    },
+    "H": {
+     "ig4": true,
+     "ig8": true,
+     "hvp2": true
+    },
+    "sec_med": {
+     "native": 0.04132329998537898,
+     "taylor": 0.14101819999632426,
+     "tc": 2.9058567000029143,
+     "ig4": 0.6064310999936424,
+     "ig8": 1.2326816499989945,
+     "hvp2": 0.39245309997932054
+    },
+    "cost": {
+     "native": {
+      "f": 1,
+      "note": "f(z+cd); f(z) wspolne"
+     },
+     "taylor": {
+      "jvp": 1
+     },
+     "ig4": {
+      "jvp": 4
+     },
+     "ig8": {
+      "jvp": 8
+     },
+     "hvp2": {
+      "jvp": 1,
+      "jvp2": 1
+     },
+     "tc": {
+      "tc": 2,
+      "f": 0,
+      "note": "bez dostepu do f"
+     },
+     "ridge": {
+      "matmul": 1,
+      "fit_native": 128,
+      "note": "128 natywnych Δ FIT na dawke i szablon"
+     },
+     "zero": {}
+    },
+    "mean6": {
+     "taylor": 0.1811,
+     "ig4": 0.0014,
+     "ig8": 0.0003,
+     "hvp2": 0.1357,
+     "tc": 0.9576,
+     "ridge": 0.6801,
+     "zero": 1.0
+    }
+   },
+   "gemma-2-2b|L22|sva": {
+    "q_c1": {
+     "taylor": 0.4523,
+     "ig4": 0.0076,
+     "ig8": 0.0019,
+     "hvp2": 0.4531,
+     "tc": 0.1867,
+     "ridge": 0.2349,
+     "zero": 1.0
+    },
+    "q_c2": {
+     "taylor": 0.836,
+     "ig4": 0.0222,
+     "ig8": 0.0053,
+     "hvp2": 3.1228,
+     "tc": 0.4555,
+     "ridge": 0.4238,
+     "zero": 1.0
+    },
+    "ci_minus_tc_c1": {
+     "ig4": [
+      -0.2045,
+      -0.156
+     ],
+     "ig8": [
+      -0.21,
+      -0.1616
+     ],
+     "hvp2": [
+      0.221,
+      0.3068
+     ]
+    },
+    "H": {
+     "ig4": true,
+     "ig8": true,
+     "hvp2": false
+    },
+    "sec_med": {
+     "native": 0.2884821999759879,
+     "taylor": 0.9444905999989714,
+     "tc": 0.6823053499974776,
+     "ig4": 4.016637050022837,
+     "ig8": 7.772344299999531,
+     "hvp2": 2.505316650029272
+    },
+    "cost": {
+     "native": {
+      "f": 1,
+      "note": "f(z+cd); f(z) wspolne"
+     },
+     "taylor": {
+      "jvp": 1
+     },
+     "ig4": {
+      "jvp": 4
+     },
+     "ig8": {
+      "jvp": 8
+     },
+     "hvp2": {
+      "jvp": 1,
+      "jvp2": 1
+     },
+     "tc": {
+      "tc": 2,
+      "f": 0,
+      "note": "bez dostepu do f"
+     },
+     "ridge": {
+      "matmul": 1,
+      "fit_native": 128,
+      "note": "128 natywnych Δ FIT na dawke i szablon"
+     },
+     "zero": {}
+    },
+    "mean6": {
+     "taylor": 0.3463,
+     "ig4": 0.0054,
+     "ig8": 0.0013,
+     "hvp2": 0.6243,
+     "tc": 0.5695,
+     "ridge": 0.3122,
+     "zero": 1.0
+    }
+   },
+   "gemma-3-1b-pt|L22|capital": {
+    "q_c1": {
+     "taylor": 0.9416,
+     "ig4": 0.0122,
+     "ig8": 0.003,
+     "hvp2": 1.3546,
+     "tc": 0.5716,
+     "ridge": 0.836,
+     "zero": 1.0
+    },
+    "q_c2": {
+     "taylor": 1.4245,
+     "ig4": 0.0169,
+     "ig8": 0.0034,
+     "hvp2": 2.4864,
+     "tc": 0.4183,
+     "ridge": 0.9014,
+     "zero": 1.0
+    },
+    "ci_minus_tc_c1": {
+     "ig4": [
+      -0.6554,
+      -0.4677
+     ],
+     "ig8": [
+      -0.6656,
+      -0.4751
+     ],
+     "hvp2": [
+      0.5267,
+      1.0432
+     ]
+    },
+    "H": {
+     "ig4": true,
+     "ig8": true,
+     "hvp2": false
+    },
+    "sec_med": {
+     "native": 0.10798994998913258,
+     "taylor": 0.31289420000393875,
+     "tc": 0.34751475002849475,
+     "ig4": 1.415515200002119,
+     "ig8": 2.763957899995148,
+     "hvp2": 0.9825857999967411
+    },
+    "cost": {
+     "native": {
+      "f": 1,
+      "note": "f(z+cd); f(z) wspolne"
+     },
+     "taylor": {
+      "jvp": 1
+     },
+     "ig4": {
+      "jvp": 4
+     },
+     "ig8": {
+      "jvp": 8
+     },
+     "hvp2": {
+      "jvp": 1,
+      "jvp2": 1
+     },
+     "tc": {
+      "tc": 2,
+      "f": 0,
+      "note": "bez dostepu do f"
+     },
+     "ridge": {
+      "matmul": 1,
+      "fit_native": 128,
+      "note": "128 natywnych Δ FIT na dawke i szablon"
+     },
+     "zero": {}
+    },
+    "mean6": {
+     "taylor": 0.5317,
+     "ig4": 0.0062,
+     "ig8": 0.0014,
+     "hvp2": 0.7353,
+     "tc": 0.7359,
+     "ridge": 0.8445,
+     "zero": 1.0
+    }
+   },
+   "gemma-3-270m|L15|pronoun": {
+    "q_c1": {
+     "taylor": 1.2805,
+     "ig4": 0.0036,
+     "ig8": 0.0009,
+     "hvp2": 0.6586,
+     "tc": 0.1011,
+     "ridge": 0.2649,
+     "zero": 1.0
+    },
+    "q_c2": {
+     "taylor": 1.1068,
+     "ig4": 0.0092,
+     "ig8": 0.002,
+     "hvp2": 0.5712,
+     "tc": 0.1256,
+     "ridge": 0.2093,
+     "zero": 1.0
+    },
+    "ci_minus_tc_c1": {
+     "ig4": [
+      -0.1121,
+      -0.0849
+     ],
+     "ig8": [
+      -0.1149,
+      -0.0878
+     ],
+     "hvp2": [
+      0.4322,
+      0.6653
+     ]
+    },
+    "H": {
+     "ig4": true,
+     "ig8": true,
+     "hvp2": false
+    },
+    "sec_med": {
+     "native": 0.026081599993631244,
+     "taylor": 0.055807550001190975,
+     "tc": 0.20070619997568429,
+     "ig4": 0.24713970001903363,
+     "ig8": 0.5080226500285789,
+     "hvp2": 0.18201639998005703
+    },
+    "cost": {
+     "native": {
+      "f": 1,
+      "note": "f(z+cd); f(z) wspolne"
+     },
+     "taylor": {
+      "jvp": 1
+     },
+     "ig4": {
+      "jvp": 4
+     },
+     "ig8": {
+      "jvp": 8
+     },
+     "hvp2": {
+      "jvp": 1,
+      "jvp2": 1
+     },
+     "tc": {
+      "tc": 2,
+      "f": 0,
+      "note": "bez dostepu do f"
+     },
+     "ridge": {
+      "matmul": 1,
+      "fit_native": 128,
+      "note": "128 natywnych Δ FIT na dawke i szablon"
+     },
+     "zero": {}
+    },
+    "mean6": {
+     "taylor": 0.7754,
+     "ig4": 0.0035,
+     "ig8": 0.0008,
+     "hvp2": 0.3539,
+     "tc": 0.6004,
+     "ridge": 0.941,
+     "zero": 1.0
+    }
+   }
+  },
+  "H": {
+   "ig4": {
+    "k": 6,
+    "n": 6,
+    "wilson": [
+     61.0,
+     100.0
+    ]
+   },
+   "ig8": {
+    "k": 6,
+    "n": 6,
+    "wilson": [
+     61.0,
+     100.0
+    ]
+   },
+   "hvp2": {
+    "k": 1,
+    "n": 6,
+    "wilson": [
+     3.0,
+     56.4
+    ]
+   }
+  }
+ }
+}

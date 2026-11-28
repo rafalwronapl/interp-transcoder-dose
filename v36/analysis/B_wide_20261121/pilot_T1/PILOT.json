@@ -1,0 +1,23 @@
+{
+ "name": "B_wide_T1",
+ "time": "2026-11-22 15:13:38",
+ "limit_h": 6.0,
+ "threshold_h": 9.0,
+ "factor": 1.5,
+ "free_gib": 1.6,
+ "threads": {
+  "OMP_NUM_THREADS": "4"
+ },
+ "priority": "BELOW_NORMAL",
+ "state": "PASS",
+ "mode": "in-run",
+ "sec_per_unit": 490.109721382459,
+ "units_left": 66,
+ "units_done": 6,
+ "fixed_s": 0.0,
+ "eta_h": 8.99,
+ "progress": "64/66",
+ "pct": 97,
+ "eta_min": 7,
+ "progress_time": "2026-11-22 18:24:11"
+}

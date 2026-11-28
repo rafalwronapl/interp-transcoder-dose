@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "B_GEMMA4_EXACT32",
+  "kind": "experiment",
+  "primary_agent": "/root",
+  "purpose": "Measure original 4B SVA margins with an exact local FP32 change at dose .05",
+  "tracked_files": [
+    "analysis/B_large_gemma_plan/gpu_exact32_4b.py",
+    "analysis/B_large_gemma_plan/admit_exact32_4b.py",
+    "analysis/B_large_gemma_plan/gpu_campaign.py",
+    "analysis/B_large_gemma_plan/gpu_campaign_test.py",
+    "analysis/B_large_gemma_plan/gpu_data_test.json",
+    "analysis/B_large_gemma_plan/exact32_4b_reference.json",
+    "analysis/B_large_gemma_plan/exact32_4b_previous_test.json",
+    "analysis/B_large_gemma_plan/KONTROLE_PO_RECENZJI_B_20261128.md",
+    "hf_metadata.json",
+    "research_checks/persistence.py"
+  ],
+  "tracked_trees": [],
+  "input_manifests": [
+    "admission_exact32/assets.json"
+  ],
+  "circuits": [],
+  "structural_scope": "Original 4B L22 hooks, same last-token readout and native BF16 downstream.",
+  "gates": [
+    {
+      "id": "data",
+      "category": "data",
+      "evidence": "admission_exact32/evidence.json",
+      "pointer": "/rows",
+      "op": "eq",
+      "expected": 256,
+      "reason": "Original 4B SVA IDs, 32 lexical blocks"
+    },
+    {
+      "id": "hooks",
+      "category": "hooks",
+      "evidence": "admission_exact32/evidence.json",
+      "pointer": "/replay_atol",
+      "op": "eq",
+      "expected": 1e-05,
+      "reason": "Replay every historical native target before saving a unit"
+    },
+    {
+      "id": "pilot",
+      "category": "pilot",
+      "evidence": "admission_exact32/evidence.json",
+      "pointer": "/dose",
+      "op": "eq",
+      "expected": 0.05,
+      "reason": "Same low-dose operator as the independently reviewed 4B BF16 pilot"
+    },
+    {
+      "id": "accounting",
+      "category": "accounting",
+      "evidence": "admission_exact32/evidence.json",
+      "pointer": "/forwards",
+      "op": "eq",
+      "expected": 128,
+      "reason": "32 parts, four forwards each"
+    },
+    {
+      "id": "restart",
+      "category": "restart",
+      "evidence": "admission_exact32/evidence.json",
+      "pointer": "/resumable",
+      "op": "eq",
+      "expected": true,
+      "reason": "Snapshot-bound immutable per-part outputs"
+    }
+  ],
+  "entrypoint": {
+    "module": "analysis.B_large_gemma_plan.gpu_exact32_4b",
+    "args": [
+      "test"
+    ]
+  },
+  "schedule": "admission_exact32/schedule.json",
+  "budget": {
+    "forward": 128,
+    "backward": 0
+  }
+}

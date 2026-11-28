@@ -1,0 +1,28 @@
+{
+ "name": "B_wide",
+ "frozen": "2026-11-21 10:30:14",
+ "files": [
+  "analysis/B_wide_20261121/PREREG.md",
+  "analysis/B_wide_20261121/run.py",
+  "analysis/B_wide_20261121/PROGNOZY.json",
+  "analysis/B_wide_20261121/feasibility.py",
+  "tools/waiter_bwide.py",
+  "tools/queue_chain.py"
+ ],
+ "imports_frozen": [
+  "analysis/ext_B_20261119/run.py",
+  "analysis/ext_B_20261119/extlib.py",
+  "atlas/tasks.py"
+ ],
+ "parent_commit": "7e0b470b1caada3a508ea792d0f7c507cb2cbfe8",
+ "tag": "freeze/B_wide/20261121",
+ "commit": "cf01e79a5c9fbbac26cacbf8d72651c5f21791ac",
+ "review": "analysis/B_wide_20261121/RECENZJA_KODU_FABLE.md (Fable: PO_POPRAWKACH -> GOTOWE_DO_ZAMROŻENIA)",
+ "label": "TEST",
+ "amendments": {
+  "ANEKS_LIMIT_T1_20261122": {
+   "waiter_sha": "70198e566002024c015197e939f316f1e7e9b0b645e8a7438e00b3aaf3177db0",
+   "time": "2026-11-22 13:37:03"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "name": "B_natcmp",
+ "time": "2026-11-26 02:13:04",
+ "limit_h": 3.0,
+ "threshold_h": 4.5,
+ "factor": 1.5,
+ "free_gib": 7.7,
+ "threads": {
+  "OMP_NUM_THREADS": "4"
+ },
+ "priority": "BELOW_NORMAL",
+ "state": "PASS",
+ "mode": "in-run",
+ "sec_per_unit": 195.00725082556406,
+ "units_left": 36,
+ "units_done": 6,
+ "fixed_s": 0.0,
+ "eta_h": 1.95,
+ "progress": "35/36",
+ "pct": 97,
+ "eta_min": 2,
+ "progress_time": "2026-11-26 02:53:37"
+}

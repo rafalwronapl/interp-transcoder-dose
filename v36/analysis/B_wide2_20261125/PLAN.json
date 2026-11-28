@@ -1,0 +1,157 @@
+{
+ "cells": [
+  {
+   "model": "Llama-3.2-1B",
+   "L": 11,
+   "readout": "pronoun",
+   "role": "primary"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "L": 12,
+   "readout": "sva",
+   "role": "primary"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "L": 11,
+   "readout": "capital",
+   "role": "primary"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "L": 15,
+   "readout": "ioi",
+   "role": "primary"
+  },
+  {
+   "model": "gemma-3-1b-pt",
+   "L": 17,
+   "readout": "pronoun",
+   "role": "primary"
+  },
+  {
+   "model": "gemma-3-1b-pt",
+   "L": 17,
+   "readout": "capital",
+   "role": "primary"
+  },
+  {
+   "model": "gemma-2-2b",
+   "L": 20,
+   "readout": "pronoun",
+   "role": "primary"
+  },
+  {
+   "model": "gemma-2-2b",
+   "L": 20,
+   "readout": "capital",
+   "role": "primary"
+  },
+  {
+   "model": "Qwen3-0.6B-Instruct",
+   "L": 20,
+   "readout": "sva",
+   "role": "primary"
+  },
+  {
+   "model": "Qwen3-0.6B-Instruct",
+   "L": 23,
+   "readout": "capital",
+   "role": "primary"
+  },
+  {
+   "model": "gemma-3-270m",
+   "L": 12,
+   "readout": "pronoun",
+   "role": "primary"
+  },
+  {
+   "model": "gemma-3-270m",
+   "L": 12,
+   "readout": "capital",
+   "role": "primary"
+  },
+  {
+   "model": "Qwen3-0.6B-Instruct",
+   "L": 24,
+   "readout": "sva",
+   "role": "extra"
+  },
+  {
+   "model": "Qwen3-0.6B-Instruct",
+   "L": 20,
+   "readout": "capital",
+   "role": "extra"
+  },
+  {
+   "model": "gemma-2-2b",
+   "L": 24,
+   "readout": "capital",
+   "role": "extra"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "L": 15,
+   "readout": "pronoun",
+   "role": "extra"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "L": 11,
+   "readout": "sva",
+   "role": "extra"
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "L": 12,
+   "readout": "capital",
+   "role": "extra"
+  }
+ ],
+ "untestable": [
+  {
+   "model": "gemma-3-1b-pt",
+   "readout": "sva",
+   "why": "G2/G3-FIT: brak reagujacej warstwy wsrod kandydatow (7, 17)"
+  },
+  {
+   "model": "gemma-3-1b-pt",
+   "readout": "ioi",
+   "why": "G2/G3-FIT: brak reagujacej warstwy wsrod kandydatow (7, 17)"
+  },
+  {
+   "model": "gemma-2-2b",
+   "readout": "sva",
+   "why": "G2/G3-FIT: brak reagujacej warstwy wsrod kandydatow (17, 20, 24)"
+  },
+  {
+   "model": "gemma-2-2b",
+   "readout": "ioi",
+   "why": "G2/G3-FIT: brak reagujacej warstwy wsrod kandydatow (17, 20, 24)"
+  },
+  {
+   "model": "Qwen3-0.6B-Instruct",
+   "readout": "pronoun",
+   "why": "G2/G3-FIT: brak reagujacej warstwy wsrod kandydatow (20, 23, 24, 26)"
+  },
+  {
+   "model": "Qwen3-0.6B-Instruct",
+   "readout": "ioi",
+   "why": "G2/G3-FIT: brak reagujacej warstwy wsrod kandydatow (20, 23, 24, 26)"
+  },
+  {
+   "model": "gemma-3-270m",
+   "readout": "sva",
+   "why": "G2/G3-FIT: brak reagujacej warstwy wsrod kandydatow (9, 12)"
+  },
+  {
+   "model": "gemma-3-270m",
+   "readout": "ioi",
+   "why": "G2/G3-FIT: brak reagujacej warstwy wsrod kandydatow (9, 12)"
+  }
+ ],
+ "n_primary": 12,
+ "n_extra": 6,
+ "target": 18
+}

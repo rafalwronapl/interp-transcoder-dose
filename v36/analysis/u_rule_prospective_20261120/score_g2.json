@@ -1,0 +1,184 @@
+{
+ "per_dose": {
+  "0.05": {
+   "rel_rms": {
+    "taylor": 0.09594170299253049,
+    "tc": 0.5239415679795836,
+    "ridge": 0.4839596905469755,
+    "zero": 1.0
+   },
+   "actual_best": "taylor",
+   "pred_U": "taylor",
+   "pred_tot": "taylor",
+   "hit_U": true,
+   "hit_tot": true,
+   "spearman_U": 1.0,
+   "spearman_tot": 0.7999999999999999,
+   "vec_mse_ext": {
+    "native": 0.0,
+    "taylor": 0.030309591442346573,
+    "tc": 18.738697052001953,
+    "ridge": 4.53713846206665,
+    "zero": 16.514490127563477
+   },
+   "vec_mse_pred": {
+    "taylor": 0.030309591442346573,
+    "tc": 18.738697052001953,
+    "ridge": 4.53713846206665,
+    "zero": 16.514490127563477
+   }
+  },
+  "0.1": {
+   "rel_rms": {
+    "taylor": 0.21126155317952744,
+    "tc": 0.4709466330153427,
+    "ridge": 0.4844514255421857,
+    "zero": 1.0
+   },
+   "actual_best": "taylor",
+   "pred_U": "taylor",
+   "pred_tot": "taylor",
+   "hit_U": true,
+   "hit_tot": true,
+   "spearman_U": 1.0,
+   "spearman_tot": 0.7999999999999999,
+   "vec_mse_ext": {
+    "native": 0.0,
+    "taylor": 0.4981575906276703,
+    "tc": 45.93858337402344,
+    "ridge": 17.39956283569336,
+    "zero": 63.837650299072266
+   },
+   "vec_mse_pred": {
+    "taylor": 0.4981575906276703,
+    "tc": 45.93858337402344,
+    "ridge": 17.39956283569336,
+    "zero": 63.837650299072266
+   }
+  },
+  "0.25": {
+   "rel_rms": {
+    "taylor": 0.6460844765974145,
+    "tc": 0.29616776855734156,
+    "ridge": 0.46232265012760404,
+    "zero": 1.0
+   },
+   "actual_best": "tc",
+   "pred_U": "taylor",
+   "pred_tot": "taylor",
+   "hit_U": false,
+   "hit_tot": false,
+   "spearman_U": 0.39999999999999997,
+   "spearman_tot": 0.19999999999999998,
+   "vec_mse_ext": {
+    "native": 0.0,
+    "taylor": 18.596622467041016,
+    "tc": 162.4848175048828,
+    "ridge": 94.81623077392578,
+    "zero": 359.47100830078125
+   },
+   "vec_mse_pred": {
+    "taylor": 18.596622467041016,
+    "tc": 162.4848175048828,
+    "ridge": 94.81623077392578,
+    "zero": 359.47100830078125
+   }
+  },
+  "0.5": {
+   "rel_rms": {
+    "taylor": 1.2013253121333693,
+    "tc": 0.47825731246578146,
+    "ridge": 0.3573496911122703,
+    "zero": 1.0
+   },
+   "actual_best": "ridge",
+   "pred_U": "tc",
+   "pred_tot": "taylor",
+   "hit_U": false,
+   "hit_tot": false,
+   "spearman_U": 0.6000000000000001,
+   "spearman_tot": -0.19999999999999998,
+   "vec_mse_ext": {
+    "native": 0.0,
+    "taylor": 238.50079345703125,
+    "tc": 469.91644287109375,
+    "ridge": 298.4648742675781,
+    "zero": 1207.6082763671875
+   },
+   "vec_mse_pred": {
+    "taylor": 238.50079345703125,
+    "tc": 469.91644287109375,
+    "ridge": 298.4648742675781,
+    "zero": 1207.6082763671875
+   }
+  },
+  "1.0": {
+   "rel_rms": {
+    "taylor": 1.3531963560127247,
+    "tc": 0.25416132240763795,
+    "ridge": 0.19350661570410738,
+    "zero": 1.0
+   },
+   "actual_best": "ridge",
+   "pred_U": "ridge",
+   "pred_tot": "ridge",
+   "hit_U": true,
+   "hit_tot": true,
+   "spearman_U": 0.7999999999999999,
+   "spearman_tot": 0.7999999999999999,
+   "vec_mse_ext": {
+    "native": 0.0,
+    "taylor": 3184.92529296875,
+    "tc": 1240.17626953125,
+    "ridge": 902.6285400390625,
+    "zero": 3921.04443359375
+   },
+   "vec_mse_pred": {
+    "taylor": 3184.92529296875,
+    "tc": 1240.17626953125,
+    "ridge": 902.6285400390625,
+    "zero": 3921.04443359375
+   }
+  },
+  "2.0": {
+   "rel_rms": {
+    "taylor": 2.3107575141747634,
+    "tc": 1.0335377122314109,
+    "ridge": 0.6531212493132731,
+    "zero": 1.0
+   },
+   "actual_best": "ridge",
+   "pred_U": "ridge",
+   "pred_tot": "ridge",
+   "hit_U": true,
+   "hit_tot": true,
+   "spearman_U": 0.7999999999999999,
+   "spearman_tot": 0.7999999999999999,
+   "vec_mse_ext": {
+    "native": 0.0,
+    "taylor": 29324.8359375,
+    "tc": 8631.1005859375,
+    "ridge": 4325.943359375,
+    "zero": 17016.125
+   },
+   "vec_mse_pred": {
+    "taylor": 29324.8359375,
+    "tc": 8631.1005859375,
+    "ridge": 4325.943359375,
+    "zero": 17016.125
+   }
+  }
+ },
+ "hits_U": 4,
+ "hits_tot": 4,
+ "n": 6,
+ "p_chance": 0.25,
+ "P_ge_hits_U_chance": 0.03759765625,
+ "rand_hits_mean": 4.165,
+ "rand_hits_p95": 5.0,
+ "rand_p_rank": 1.0,
+ "advantage": false,
+ "verdict": "CZĘŚCIOWO",
+ "cohort": "g2",
+ "source": "analysis\\ext_B_20261119\\result_gemma-2-2b.json"
+}

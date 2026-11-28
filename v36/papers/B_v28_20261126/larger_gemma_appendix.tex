@@ -1,0 +1,25 @@
+\section{Larger Gemma selection and numerical controls}\label{app:larger-gemma}
+\paragraph{Selection.} We used width-16,384 plain JumpReLU transcoders and chose primary and reserve layers at similar relative depths across checkpoints. We retained the primary layer if it passed both FIT criteria and evaluated at most one reserve otherwise. We required at least 80\% natural answer accuracy and a median absolute margin change of at least 0.5 logit at $c=1$. We also required centred FVU of at most 0.50 on ordinary text under one of two input conventions. Every tested cell used the convention that includes the RMSNorm gain. We reapplied the native-signal criteria on TEST without substituting a layer.
+
+The planned primary/reserve layers were 22/17, 29/22, 17/22 and 29/17 in 4B for capital, pronoun, SVA and IOI, respectively. Their counterparts were 31/24, 41/31, 24/31 and 41/24 in 12B and 40/31, 53/40, 31/40 and 53/31 in 27B. The first number in each entry of Table~\ref{tab:larger-gemma-fit} is the measured primary-layer FIT median. All evaluated cells reached 80\% natural FIT accuracy and passed the FVU gate. Capital and pronoun used 32 four-record FIT blocks and 64 four-record TEST blocks. SVA and IOI used 16 and 32 eight-record blocks. Template and intervention direction were kept together in the lexical-block resampling.
+
+\begin{table}[ht]\centering
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Readout & 4B FIT & 12B FIT & 27B FIT \\
+\midrule
+Capital & \textbf{.5460} & .3430 / .1123 & \textbf{.5411} \\
+Pronoun & .0997 / .2989 & .0387 / .4193 & .0920 / .0611 \\
+SVA & .1200 / \textbf{1.1594} & .0821 / \textbf{.7611} & .0882 / .0872 \\
+IOI & .0866 / .1168 & .1373 / .0974 & .0872 / .0649 \\
+\bottomrule
+\end{tabular}
+\caption{FIT medians of absolute native change at $c=1$ in logits. Entries are in primary/reserve order where both were measured. Bold indicates selection for TEST. Seven, eight and seven candidate layers across readouts were evaluated in 4B, 12B and 27B, respectively.}\label{tab:larger-gemma-fit}
+\end{table}
+
+Of the four cells measured on TEST, natural answer accuracy was 256/256 in 4B capital, 249/256 in 4B SVA, 252/256 in 12B SVA and 256/256 in 27B capital. H1 and H3 had the planned direction in 3/3 eligible cells each, and H2 in 2/3, with one opposite direction. For comparison with the small-model tables, the descriptive Wilson ranges are 44--100\% and 21--94\%, respectively. These ranges describe the win counts under a binomial calculation. Shared prompts and the single qualified cell per checkpoint restrict interpretation to the measured cases.
+
+\paragraph{Exposure and protocol.} FIT and TEST were disjoint within each task in this extension. The earlier study had used 5/64 capital TEST blocks and 27/32 SVA TEST blocks. The 64 capital pairs contain 26 country names and yield 52 distinct recipient texts among the 256 recipient--donor records. The bootstrap resamples pairs for capital and lexical blocks for SVA, so the intervals can miss dependence through reused words. The 4B TEST results were known before the 12B FIT, and both earlier TEST results were known before the 27B FIT. The design called for freezing selection and reporting rules for all three checkpoints before the 4B TEST. The records verify the layer plans and an independently reviewed execution snapshot before each TEST. We could verify neither the common freeze nor the pre-TEST 27B Git tag. We interpret the extension as dependent, checkpoint-specific evidence alongside the small-model matrices.
+
+\paragraph{Precision and cost.} We edited the output of the pre-FFN normalization at the last valid token and injected the predicted change at the output of the post-FFN normalization. We ran the model in BF16 and computed the local predictions and two target logits in FP32. Each predictor used the actual BF16-rounded input step. For the replay check we compared the native intervention with reinjection of its captured output. The same-value sham and exact replay checks used an absolute tolerance of $10^{-5}$ logit. The FIT pilot compared the rounded step with the intended step, and the local FP32 delta with the native BF16 delta. At $c=.05$, the respective relative $L_2$ discrepancies were 10.9\% and 31.3\% for 4B capital, and 7.5\% and 20.6\% for 4B SVA. They ranged from 7.0--7.7\% and 18.9--25.8\% across three batches for 12B SVA, and from 5.6--6.9\% and 12.5--18.7\% for 27B capital. All sampled native margin changes at this dose were nonzero across eight records per 4B cell and 24 per later cell. The reported small-dose estimates therefore describe the BF16 intervention with this FP32 readout. The GPU workers logged 3,456, 1,728 and 1,728 native forward calls for 4B, 12B and 27B TEST campaigns, including the ridge FIT passes. The CPU timings in Section~\ref{sec:native} cover vector prediction and use a different execution setup.

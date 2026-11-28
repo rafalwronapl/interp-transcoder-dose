@@ -1,0 +1,1 @@
+- 26.11 02:13 pilot_gate[B_natcmp]: PASS — pilot in-run: 195.0 s/jedn, pozostało 36, ETA 1.95 h vs limit 3.0 h ×1.5 = 4.50 h

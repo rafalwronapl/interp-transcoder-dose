@@ -1,0 +1,50 @@
+{
+  "frozen": "2026-11-19 17:46:18",
+  "review": "REVIEW_OPUS.md (R1 CHANGES_REQUESTED) -> REVIEW_OPUS_R2.md APPROVED (opus, zastepczo za Fable)",
+  "sha256": {
+    "PREREG.md": "85a1086f594613a86340fb20ad90f84d4b3dee617f840f9fce60041c6fb1b10a",
+    "run.py": "10acffa5de48b40dd0a3534063602ecc6fb29ac64fa430f1001bf1d59c9d25ca",
+    "extlib.py": "b5f487b9b9b7de158af299b34715340f35444ad0c67b7080d560a109a6cd2940",
+    "../cheap_tests_20261118/common.py": "d2881d777344eb5d7736890c3def066b9c78eba71de169a1cba390e885ac8cba"
+  },
+  "note": "pilot = pierwszy krok --run; najpierw gemma-3-270m (B0), potem gemma-2-2b",
+  "annexes": [
+    {
+      "file": "ANEKS_B0.md",
+      "date": "2026-11-19 21:31:22",
+      "sha256": {
+        "ANEKS_B0.md": "60754046f7792c9b7e7d49e58cab96dde9a3d2d684e4ffbabd8aae23576cfb92",
+        "run.py": "4fce36934302b52ea3c485d0e9e42dc6c6e749e4615896819945e3b448a10c50"
+      }
+    },
+    {
+      "file": "ANEKS_FVU.md",
+      "date": "2026-11-19 22:12:18",
+      "decision": "C 19.11 ~22:10",
+      "sha256": {
+        "ANEKS_FVU.md": "04c6a74be76435e84d65fd724e0f59ad090ff5c56a71b49c43cf6075e601e756",
+        "run.py": "2515a4f92d1f48de0942a81bdf12f15a0ae10eb279a1f306ebddefd7d5048648"
+      }
+    },
+    {
+      "file": "ANEKS_FVU_TEKST.md",
+      "date": "2026-11-20 04:41:36",
+      "decision": "C 20.11 ~05:10",
+      "sha256": {
+        "ANEKS_FVU_TEKST.md": "1173c3608fcc084d569f38fcbb9eb8b81bf6c2c953b4be45f8872bf92b4171ca",
+        "run.py": "09b5a73f0cdf245520cbda248532832548723c0273e477ca8f889cf8a91edb53"
+      }
+    },
+    {
+      "file": "ANEKS_FVU_TEKST_v2.md",
+      "date": "2026-11-20 06:01:38",
+      "decision": "koordynator 20.11 wg rekomendacji Fable (RECENZJA_FABLE_NOC §5.2/§7)",
+      "sha256": {
+        "ANEKS_FVU_TEKST_v2.md": "82715535c2e51744bb92d1e09b0c591004e9cb6c06cba92e70d5c29823d59804",
+        "run.py": "a57db1198ea8d3ebf100d1fe2fc0ef365214925b86902aff6b3a7b335a7c7627"
+      }
+    }
+  ],
+  "commit": "b861015e26c50780e0e30ad0179f4f2a675ab350",
+  "freeze_tag": "freeze/ext_B/20261119"
+}

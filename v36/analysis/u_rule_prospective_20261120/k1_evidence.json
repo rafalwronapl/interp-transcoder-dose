@@ -1,0 +1,56 @@
+{
+  "hooks": {
+    "equiv_insert_vs_zpatch": 3.814697265625e-06,
+    "scope": "EXT-B same model/site L22; K1 collects native deltas and makes local predictions, with no patched readout effects."
+  },
+  "data": {
+    "tokenizer_ok": true,
+    "alignment": [
+      {
+        "blocks": 32,
+        "pairs": 128,
+        "matched_last_tokens": 128
+      },
+      {
+        "blocks": 64,
+        "pairs": 256,
+        "matched_last_tokens": 256
+      }
+    ],
+    "readout_token_ids": [
+      [
+        1284
+      ],
+      [
+        693
+      ]
+    ],
+    "revision": "c5ebcd40d208330abc697524c919956e692655cf",
+    "frozen_predictor_tag": "5113ed29eeef278cd975f508898135b3c8c93b86",
+    "existing_ext_b_outcome": true,
+    "predictions_materialized_before_outcome": false
+  },
+  "pilot": {
+    "projected_s": 1296.4200553894043,
+    "fvu_min": 0.38986191153526306,
+    "estimated_not_measured_end_to_end": true,
+    "reserve_s": 300,
+    "scope": "K1 reuses EXT-B per-batch timings and omits all patched-readout/null scoring forwards."
+  },
+  "accounting": {
+    "caps": {
+      "full": 8,
+      "suffix": 4,
+      "native": 37,
+      "jvp": 18,
+      "transcoder": 40
+    },
+    "forward_cap": 107,
+    "backward": 0,
+    "scope": "Counts batched full/suffix calls and each local native/JVP/TC evaluation; not token-by-token FLOPs."
+  },
+  "restart": {
+    "checkpoint_and_cap_selftest_ok": true,
+    "scorer_selftest_ok": true
+  }
+}

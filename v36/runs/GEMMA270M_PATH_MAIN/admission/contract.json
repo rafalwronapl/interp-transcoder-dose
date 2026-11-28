@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "B_GEMMA270M_PATH_MAIN",
+  "kind": "experiment",
+  "primary_agent": "/root",
+  "purpose": "Diagnose path sensitivity on the historical primary B corpus",
+  "tracked_files": [
+    "analysis/AB_confirmatory_execution_20261101/corpus/corpus_v1.json",
+    "runs/GEMMA270M_PATH_DEV_V2/result.json",
+    "runs/GEMMA270M_PATH_DEV_V2/RECENZJA_WYNIKU.md",
+    "runs/GEMMA270M_PATH_DEV_V2/units/dose_0.json",
+    "runs/GEMMA270M_PATH_DEV_V2/units/dose_1.json",
+    "runs/GEMMA270M_PATH_DEV_V2/units/dose_2.json",
+    "runs/GEMMA270M_PATH_DEV_V2/units/dose_3.json",
+    "analysis/ext_B_20261119/run.py",
+    "analysis/ext_B_20261119/extlib.py",
+    "analysis/cheap_tests_20261118/common.py",
+    "research_checks/persistence.py",
+    "analysis/B_large_gemma_plan/path_control_270m.py",
+    "analysis/B_large_gemma_plan/path_control_270m_main.py",
+    "analysis/B_large_gemma_plan/admit_path_270m_main.py",
+    "analysis/B_large_gemma_plan/KONTROLE_PO_RECENZJI_B_20261128.md",
+    "analysis/B_large_gemma_plan/PATH_270M_MAIN_PROTOCOL.md"
+  ],
+  "tracked_trees": [],
+  "circuits": [],
+  "input_manifests": [
+    "runs/GEMMA270M_PATH_MAIN/admission/assets.json"
+  ],
+  "structural_scope": "Final-token pre-FFN RMSNorm input/output edits with native residual bypass.",
+  "gates": [
+    {
+      "id": "data",
+      "category": "data",
+      "evidence": "runs/GEMMA270M_PATH_MAIN/admission/evidence.json",
+      "pointer": "/rows",
+      "op": "eq",
+      "expected": 1024,
+      "reason": "Full diagnostic plan and independently reviewed fixed-size DEV"
+    },
+    {
+      "id": "hooks",
+      "category": "hooks",
+      "evidence": "runs/GEMMA270M_PATH_MAIN/admission/evidence.json",
+      "pointer": "/pilot_pass",
+      "op": "eq",
+      "expected": true,
+      "reason": "Full diagnostic plan and independently reviewed fixed-size DEV"
+    },
+    {
+      "id": "pilot",
+      "category": "pilot",
+      "evidence": "runs/GEMMA270M_PATH_MAIN/admission/evidence.json",
+      "pointer": "/eta_min",
+      "op": "le",
+      "expected": 90,
+      "reason": "Full diagnostic plan and independently reviewed fixed-size DEV"
+    },
+    {
+      "id": "accounting",
+      "category": "accounting",
+      "evidence": "runs/GEMMA270M_PATH_MAIN/admission/evidence.json",
+      "pointer": "/forwards",
+      "op": "eq",
+      "expected": 1280,
+      "reason": "Full diagnostic plan and independently reviewed fixed-size DEV"
+    },
+    {
+      "id": "restart",
+      "category": "restart",
+      "evidence": "runs/GEMMA270M_PATH_MAIN/admission/evidence.json",
+      "pointer": "/immutable_checkpoints",
+      "op": "eq",
+      "expected": true,
+      "reason": "Full diagnostic plan and independently reviewed fixed-size DEV"
+    }
+  ],
+  "entrypoint": {
+    "module": "analysis.B_large_gemma_plan.path_control_270m_main",
+    "args": [
+      "main"
+    ]
+  },
+  "schedule": "runs/GEMMA270M_PATH_MAIN/admission/schedule.json",
+  "budget": {
+    "forward": 1280,
+    "backward": 0
+  }
+}

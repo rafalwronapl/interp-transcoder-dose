@@ -1,0 +1,28 @@
+{
+ "model": "gemma-2-2b",
+ "collect_s": 61.65100574493408,
+ "predict_s": 1.3364999294281006,
+ "readout_s_per_variant_32": 2.5863370299339294,
+ "equiv_insert_vs_zpatch": 3.814697265625e-06,
+ "grad_rel_err": 0.0004411648149211151,
+ "equiv_ok": true,
+ "fvu": {
+  "gate_text": {
+   "with_gain": 0.4251103401184082,
+   "no_gain": 0.38986191153526306
+  },
+  "n_text_tokens": 101,
+  "conv": "no_gain",
+  "B_last_token_descr": {
+   "with_gain": {
+    "centered": 0.963391125202179,
+    "uncentered": 0.15784330666065216
+   },
+   "no_gain": {
+    "centered": 0.8026168346405029,
+    "uncentered": 0.13150183856487274
+   }
+  }
+ },
+ "eta_h": 3.0139825121561685
+}

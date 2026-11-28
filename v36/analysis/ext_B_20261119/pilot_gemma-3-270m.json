@@ -1,0 +1,14 @@
+{
+ "model": "gemma-3-270m",
+ "collect_s": 3.3790340423583984,
+ "predict_s": 0.4197542667388916,
+ "readout_s_per_variant_32": 0.16340944170951843,
+ "equiv_insert_vs_zpatch": 5.7220458984375e-06,
+ "grad_rel_err": 0.00011722431381573193,
+ "equiv_ok": true,
+ "fvu": {
+  "with_gain": 0.5796205401420593,
+  "no_gain": 37.79107666015625
+ },
+ "eta_h": 0.19541446500354342
+}

@@ -1,0 +1,28 @@
+{
+ "n_B": 64,
+ "B_last_token": {
+  "with_gain": {
+   "centered_global": 0.9536973237991333,
+   "uncentered": 0.15660148859024048,
+   "centered_per_template": 2.9271087646484375
+  },
+  "no_gain": {
+   "centered_global": 0.7924350500106812,
+   "uncentered": 0.13012148439884186,
+   "centered_per_template": 2.432158946990967
+  }
+ },
+ "y_norm_mean": 142.29148864746094,
+ "y_between_sample_std_over_norm": 0.40533530712127686,
+ "generic_all_tokens": {
+  "n_tokens": 101,
+  "with_gain": {
+   "centered_global": 0.4251103401184082,
+   "uncentered": 0.27644166350364685
+  },
+  "no_gain": {
+   "centered_global": 0.38986191153526306,
+   "uncentered": 0.25352025032043457
+  }
+ }
+}

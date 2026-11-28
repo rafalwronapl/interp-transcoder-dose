@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "snapshot_sha256": "03988ee4c0da1433dc4a210c3eda9eed662dbbc22adc21dea79babea695608fa",
+  "reviewer_id": "/root/astra_gemma_large",
+  "independent": true,
+  "verdict": "approved",
+  "topics_checked": [
+    "design",
+    "implementation",
+    "data",
+    "cost",
+    "claims"
+  ],
+  "findings": [
+    {
+      "id": "accounting",
+      "severity": "high",
+      "status": "resolved",
+      "evidence": "Actual native Census observed 356 pilot forwards, exactly 178 per task. TEST schedules 3456 cold forwards; worker checks phase counts, records attempts and validates ridge cache hashes.",
+      "resolution": "Reviewed corrected V2 counter, cached ridge, timed receipt and exact schedule."
+    },
+    {
+      "id": "precision",
+      "severity": "high",
+      "status": "resolved",
+      "evidence": "Both longest FIT batches had 8/8 nonzero small-dose margins. Relative L2 deviation of rounded step 10.9% capital, 7.5% SVA; FP32 local delta versus native BF16 31.3%, 20.6%.",
+      "resolution": "Bound numerical annex and actual FIT diagnostics. Interpret small-dose contrasts against this BF16 system with these discrepancies."
+    },
+    {
+      "id": "overlap",
+      "severity": "medium",
+      "status": "accepted",
+      "evidence": "Zero FIT/TEST overlap in exact contexts, blocks and lexical units. Historical exposure concerns 5/64 capital and 27/32 SVA test block IDs.",
+      "resolution": "Report historical exposure and keep claims to prospective FIT/TEST selection, two readouts at one layer."
+    }
+  ],
+  "limitations": "Pre-run only. Recomputed canonical payload digest and matched local sources, annex, schedule, evidence, contract, timing, FIT hashes. Inspected source and 356-forward FIT receipt, did not rerun GPU or independently rehash remote weight shards. Pilot 233.3 seconds estimate, 9.3125 GiB peak; interrupted partial batches may add compute. Scientific eligibility is reapplied to TEST. No TEST outputs reviewed."
+}

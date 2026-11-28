@@ -1,0 +1,761 @@
+{
+  "payload": {
+    "schema_version": 1,
+    "contract": "admission_exact32/contract.json",
+    "phase": "pre_run",
+    "primary_agent": "/root",
+    "files": {
+      "AGENTS.md": "3e8ecba12de16249642e560a724282ae5233480946d6085d60b4e05a92bdf5bd",
+      "admission_exact32/assets.json": "9956df4f229b1ea9ae080568ef1515cb627b7783169c309d2280e0fcbe9a9fcb",
+      "admission_exact32/contract.json": "02c313d75a4b6a0a25307c2b6acd188affb84eacc26e5e6a10788de8ba94a88a",
+      "admission_exact32/evidence.json": "5c41a74ecc78cd771c9626de4c77dd1392bff56e037200db0e723c9201a25e9c",
+      "admission_exact32/schedule.json": "bc50242464a94e7eeba2076490a2a073dff9492e4349f2256b47bf3cababd2ae",
+      "analysis/B_large_gemma_plan/KONTROLE_PO_RECENZJI_B_20261128.md": "1f4c217c73a33441cf3e588f6e379d6170b2ed45f868df4869f792d1a7f481f4",
+      "analysis/B_large_gemma_plan/admit_exact32_large.py": "1deb378a9c85ce8e5b0d4b669714384124d1faf1ffd44aed49c1f6cc5ea15e24",
+      "analysis/B_large_gemma_plan/exact32_previous_test.json": "2e9e8b0d2a2432863f8bbdeb30dddb7c0f57871f1c1917355aff520bfc08204f",
+      "analysis/B_large_gemma_plan/exact32_reference.json": "e6defb915f6f8c5c16a721cec0accbb8d00eb5eb14196cc8ddaa4384fde2aa5a",
+      "analysis/B_large_gemma_plan/gpu_campaign.py": "ee39fa13b4228641b002d2aa656a9c2f54fb138d9d0b8d1544c265111368300e",
+      "analysis/B_large_gemma_plan/gpu_campaign_test.py": "23011a1d8b69b84196f3733a51801f5ca9a5463b3ef8fda34423d53ce19c68b7",
+      "analysis/B_large_gemma_plan/gpu_data_test.json": "0afbf5a8938af16d9426a3a31a866571474234d051229051a73bf3c9d7b81178",
+      "analysis/B_large_gemma_plan/gpu_exact32_large.py": "5202cd265c1d71e87091af3abd46a395b2a343aa0109fdb61ee2b6c3bcb93a8c",
+      "hf_metadata.json": "6ee92a7c5a0e32081b19a82d41a93ac127560ab9e120a2ca11f266a6304cc370",
+      "model/added_tokens.json": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+      "model/config.json": "61501b2259b5efa7c5bb50a9eea9fd195c449b6e995b16bf8e3f52d3b80b2f77",
+      "model/generation_config.json": "fd9324becc53c4be610db39e13a613006f09fd6ef71a95fb6320dc33157490a3",
+      "model/model-00001-of-00005.safetensors": "11edde44c55ae7a0ac6d284c0f37a1f8c0622b42b6a4d1d3d268d7671083b270",
+      "model/model-00002-of-00005.safetensors": "69846170c3ea1d9f5f60fad89b9459f5f02ddec4155d7083d22c74bbe2f19caa",
+      "model/model-00003-of-00005.safetensors": "a069b463ee896af6ba10a1f88626cf8e76854eb24f86815bf8c02147229a0b45",
+      "model/model-00004-of-00005.safetensors": "a337c8d5775a1481659461714f30a0257f4002a2d497b02a560203fe3539200a",
+      "model/model-00005-of-00005.safetensors": "0078fffdb4390ea9737a8b843285a9960cb6cf56e1f50a1606f97099406316db",
+      "model/model.safetensors.index.json": "788cc42a1a92835df62d9a3791f47105f63504c7c404637a73288e9b11bc7b82",
+      "model/preprocessor_config.json": "f688d6bb20c5017601c4011de7ca656da8485b540b05013efdaf986c0fcc918d",
+      "model/processor_config.json": "3ffd5f11778dc73e2b69b3c00535e4121e1badf7018136263cd17b5b34fbaa53",
+      "model/special_tokens_map.json": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+      "model/tokenizer.json": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+      "model/tokenizer.model": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+      "model/tokenizer_config.json": "351d94ef392afce9d2f914e31ed283217d6fd9353af9ef0b156eb1925b1e61b9",
+      "plans/RESEARCH_REVIEW_POLICY.md": "3861d3281b7a836573e1c519b46cf4f78ac52058e90304a02e25026222678ff3",
+      "research_checks/__init__.py": "ba6772943ec8209c6b33d2d332ccf48c92db807607443635d4c93d0fdf04dde4",
+      "research_checks/__main__.py": "dc695de063db734c1351fa293dd3911c9a6c17d21f4e1c8a14f158f6cd4f5c66",
+      "research_checks/_worker.py": "dfc057b864e6fe1687d8855d8febbe561f1a9e057326b2d2973cd130b8a7456b",
+      "research_checks/gate.py": "e2487ec274c6d2e39daddc1542d4cce790e0d154637c5acefcbeb86f0dcac523",
+      "research_checks/persistence.py": "95b730c714692c8b269ea177bdcb852dd59e92203648a8abcf705d87be715fde",
+      "research_checks/reachability.py": "0b711f549bff9a14872a70a3c6393b692210e0b5db58770ac118a086300d892d",
+      "research_checks/regression.py": "73cc18b7a781dffd628ae34d643600e92d31a6ae0134be39a460c82f25acb1e5",
+      "research_checks/tests.py": "4de440a6d2050f0d90c67dda0237d75d23107c1ae051e53ccf0a11fe411779c7"
+    },
+    "environment": {
+      "executable": "/usr/bin/python3.11",
+      "executable_sha256": "45c68b7ca1e3765a06756734c15af204ca9c0588a3f6d7a6d8bb8ed58e3e2a1a",
+      "python": "3.11.10 (main, Sep  7 2024, 18:35:41) [GCC 11.4.0]",
+      "implementation": "cpython",
+      "prefix": "/workspace/gemma12_exact32/.gemma",
+      "platform": "linux",
+      "machine": "x86_64",
+      "optimize": 0,
+      "flags": {
+        "debug": 0,
+        "inspect": 0,
+        "interactive": 0,
+        "optimize": 0,
+        "dont_write_bytecode": 0,
+        "no_user_site": 0,
+        "no_site": 0,
+        "ignore_environment": 0,
+        "verbose": 0,
+        "bytes_warning": 0,
+        "quiet": 0,
+        "hash_randomization": 1,
+        "isolated": 0,
+        "dev_mode": false,
+        "utf8_mode": 1,
+        "warn_default_encoding": 0,
+        "safe_path": false,
+        "int_max_str_digits": -1
+      },
+      "distributions": [
+        [
+          "Jinja2",
+          "3.1.3"
+        ],
+        [
+          "MarkupSafe",
+          "2.1.5"
+        ],
+        [
+          "PyGObject",
+          "3.42.1"
+        ],
+        [
+          "PyJWT",
+          "2.3.0"
+        ],
+        [
+          "PyYAML",
+          "6.0.2"
+        ],
+        [
+          "Pygments",
+          "2.18.0"
+        ],
+        [
+          "SecretStorage",
+          "3.3.1"
+        ],
+        [
+          "Send2Trash",
+          "1.8.3"
+        ],
+        [
+          "accelerate",
+          "1.9.0"
+        ],
+        [
+          "anyio",
+          "4.6.0"
+        ],
+        [
+          "argon2-cffi",
+          "23.1.0"
+        ],
+        [
+          "argon2-cffi-bindings",
+          "21.2.0"
+        ],
+        [
+          "arrow",
+          "1.3.0"
+        ],
+        [
+          "asttokens",
+          "2.4.1"
+        ],
+        [
+          "async-lru",
+          "2.0.4"
+        ],
+        [
+          "attrs",
+          "24.2.0"
+        ],
+        [
+          "babel",
+          "2.16.0"
+        ],
+        [
+          "beautifulsoup4",
+          "4.12.3"
+        ],
+        [
+          "bleach",
+          "6.1.0"
+        ],
+        [
+          "blinker",
+          "1.4"
+        ],
+        [
+          "certifi",
+          "2024.8.30"
+        ],
+        [
+          "cffi",
+          "1.17.1"
+        ],
+        [
+          "charset-normalizer",
+          "3.3.2"
+        ],
+        [
+          "comm",
+          "0.2.2"
+        ],
+        [
+          "cryptography",
+          "3.4.8"
+        ],
+        [
+          "dbus-python",
+          "1.2.18"
+        ],
+        [
+          "debugpy",
+          "1.8.5"
+        ],
+        [
+          "decorator",
+          "5.1.1"
+        ],
+        [
+          "defusedxml",
+          "0.7.1"
+        ],
+        [
+          "distro",
+          "1.7.0"
+        ],
+        [
+          "entrypoints",
+          "0.4"
+        ],
+        [
+          "executing",
+          "2.1.0"
+        ],
+        [
+          "fastjsonschema",
+          "2.20.0"
+        ],
+        [
+          "filelock",
+          "3.13.1"
+        ],
+        [
+          "fqdn",
+          "1.5.1"
+        ],
+        [
+          "fsspec",
+          "2024.2.0"
+        ],
+        [
+          "h11",
+          "0.14.0"
+        ],
+        [
+          "hf-xet",
+          "1.8.0"
+        ],
+        [
+          "httpcore",
+          "1.0.5"
+        ],
+        [
+          "httplib2",
+          "0.20.2"
+        ],
+        [
+          "httpx",
+          "0.27.2"
+        ],
+        [
+          "huggingface_hub",
+          "0.36.2"
+        ],
+        [
+          "idna",
+          "3.10"
+        ],
+        [
+          "importlib-metadata",
+          "4.6.4"
+        ],
+        [
+          "ipykernel",
+          "6.29.5"
+        ],
+        [
+          "ipython",
+          "8.27.0"
+        ],
+        [
+          "ipython-genutils",
+          "0.2.0"
+        ],
+        [
+          "ipywidgets",
+          "8.1.5"
+        ],
+        [
+          "isoduration",
+          "20.11.0"
+        ],
+        [
+          "jedi",
+          "0.19.1"
+        ],
+        [
+          "jeepney",
+          "0.7.1"
+        ],
+        [
+          "json5",
+          "0.9.25"
+        ],
+        [
+          "jsonpointer",
+          "3.0.0"
+        ],
+        [
+          "jsonschema",
+          "4.23.0"
+        ],
+        [
+          "jsonschema-specifications",
+          "2023.12.1"
+        ],
+        [
+          "jupyter-archive",
+          "3.4.0"
+        ],
+        [
+          "jupyter-events",
+          "0.10.0"
+        ],
+        [
+          "jupyter-highlight-selected-word",
+          "0.2.0"
+        ],
+        [
+          "jupyter-lsp",
+          "2.2.5"
+        ],
+        [
+          "jupyter_client",
+          "7.4.9"
+        ],
+        [
+          "jupyter_contrib_core",
+          "0.4.2"
+        ],
+        [
+          "jupyter_contrib_nbextensions",
+          "0.7.0"
+        ],
+        [
+          "jupyter_core",
+          "5.7.2"
+        ],
+        [
+          "jupyter_nbextensions_configurator",
+          "0.6.4"
+        ],
+        [
+          "jupyter_server",
+          "2.14.2"
+        ],
+        [
+          "jupyter_server_terminals",
+          "0.5.3"
+        ],
+        [
+          "jupyterlab",
+          "4.2.5"
+        ],
+        [
+          "jupyterlab_pygments",
+          "0.3.0"
+        ],
+        [
+          "jupyterlab_server",
+          "2.27.3"
+        ],
+        [
+          "jupyterlab_widgets",
+          "3.0.13"
+        ],
+        [
+          "keyring",
+          "23.5.0"
+        ],
+        [
+          "launchpadlib",
+          "1.10.16"
+        ],
+        [
+          "lazr.restfulclient",
+          "0.14.4"
+        ],
+        [
+          "lazr.uri",
+          "1.0.6"
+        ],
+        [
+          "lxml",
+          "5.3.0"
+        ],
+        [
+          "matplotlib-inline",
+          "0.1.7"
+        ],
+        [
+          "mistune",
+          "3.0.2"
+        ],
+        [
+          "more-itertools",
+          "8.10.0"
+        ],
+        [
+          "mpmath",
+          "1.3.0"
+        ],
+        [
+          "nbclassic",
+          "1.1.0"
+        ],
+        [
+          "nbclient",
+          "0.10.0"
+        ],
+        [
+          "nbconvert",
+          "7.16.4"
+        ],
+        [
+          "nbformat",
+          "5.10.4"
+        ],
+        [
+          "nest-asyncio",
+          "1.6.0"
+        ],
+        [
+          "networkx",
+          "3.2.1"
+        ],
+        [
+          "notebook",
+          "6.5.5"
+        ],
+        [
+          "notebook_shim",
+          "0.2.4"
+        ],
+        [
+          "numpy",
+          "1.26.3"
+        ],
+        [
+          "nvidia-cublas-cu12",
+          "12.4.2.65"
+        ],
+        [
+          "nvidia-cuda-cupti-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-cuda-nvrtc-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-cuda-runtime-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-cudnn-cu12",
+          "9.1.0.70"
+        ],
+        [
+          "nvidia-cufft-cu12",
+          "11.2.0.44"
+        ],
+        [
+          "nvidia-curand-cu12",
+          "10.3.5.119"
+        ],
+        [
+          "nvidia-cusolver-cu12",
+          "11.6.0.99"
+        ],
+        [
+          "nvidia-cusparse-cu12",
+          "12.3.0.142"
+        ],
+        [
+          "nvidia-nccl-cu12",
+          "2.20.5"
+        ],
+        [
+          "nvidia-nvjitlink-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-nvtx-cu12",
+          "12.4.99"
+        ],
+        [
+          "oauthlib",
+          "3.2.0"
+        ],
+        [
+          "overrides",
+          "7.7.0"
+        ],
+        [
+          "packaging",
+          "24.1"
+        ],
+        [
+          "pandocfilters",
+          "1.5.1"
+        ],
+        [
+          "parso",
+          "0.8.4"
+        ],
+        [
+          "pexpect",
+          "4.9.0"
+        ],
+        [
+          "pillow",
+          "10.2.0"
+        ],
+        [
+          "pip",
+          "24.0"
+        ],
+        [
+          "pip",
+          "24.2"
+        ],
+        [
+          "platformdirs",
+          "4.3.6"
+        ],
+        [
+          "prometheus_client",
+          "0.21.0"
+        ],
+        [
+          "prompt_toolkit",
+          "3.0.47"
+        ],
+        [
+          "psutil",
+          "6.0.0"
+        ],
+        [
+          "ptyprocess",
+          "0.7.0"
+        ],
+        [
+          "pure_eval",
+          "0.2.3"
+        ],
+        [
+          "pycparser",
+          "2.22"
+        ],
+        [
+          "pyparsing",
+          "2.4.7"
+        ],
+        [
+          "python-apt",
+          "2.4.0+ubuntu4"
+        ],
+        [
+          "python-dateutil",
+          "2.9.0.post0"
+        ],
+        [
+          "python-json-logger",
+          "2.0.7"
+        ],
+        [
+          "pyzmq",
+          "24.0.1"
+        ],
+        [
+          "referencing",
+          "0.35.1"
+        ],
+        [
+          "regex",
+          "2026.11.25"
+        ],
+        [
+          "requests",
+          "2.32.3"
+        ],
+        [
+          "rfc3339-validator",
+          "0.1.4"
+        ],
+        [
+          "rfc3986-validator",
+          "0.1.1"
+        ],
+        [
+          "rpds-py",
+          "0.20.0"
+        ],
+        [
+          "safetensors",
+          "0.5.3"
+        ],
+        [
+          "setuptools",
+          "65.5.0"
+        ],
+        [
+          "setuptools",
+          "75.1.0"
+        ],
+        [
+          "six",
+          "1.16.0"
+        ],
+        [
+          "sniffio",
+          "1.3.1"
+        ],
+        [
+          "soupsieve",
+          "2.6"
+        ],
+        [
+          "stack-data",
+          "0.6.3"
+        ],
+        [
+          "sympy",
+          "1.12"
+        ],
+        [
+          "terminado",
+          "0.18.1"
+        ],
+        [
+          "tinycss2",
+          "1.3.0"
+        ],
+        [
+          "tokenizers",
+          "0.21.4"
+        ],
+        [
+          "torch",
+          "2.4.1+cu124"
+        ],
+        [
+          "torchaudio",
+          "2.4.1+cu124"
+        ],
+        [
+          "torchvision",
+          "0.19.1+cu124"
+        ],
+        [
+          "tornado",
+          "6.4.1"
+        ],
+        [
+          "tqdm",
+          "4.70.1"
+        ],
+        [
+          "traitlets",
+          "5.14.3"
+        ],
+        [
+          "transformers",
+          "4.53.3"
+        ],
+        [
+          "triton",
+          "3.0.0"
+        ],
+        [
+          "types-python-dateutil",
+          "2.9.0.20240906"
+        ],
+        [
+          "typing_extensions",
+          "4.9.0"
+        ],
+        [
+          "uri-template",
+          "1.3.0"
+        ],
+        [
+          "urllib3",
+          "2.2.3"
+        ],
+        [
+          "wadllib",
+          "1.3.6"
+        ],
+        [
+          "wcwidth",
+          "0.2.13"
+        ],
+        [
+          "webcolors",
+          "24.8.0"
+        ],
+        [
+          "webencodings",
+          "0.5.1"
+        ],
+        [
+          "websocket-client",
+          "1.8.0"
+        ],
+        [
+          "wheel",
+          "0.44.0"
+        ],
+        [
+          "widgetsnbextension",
+          "4.0.13"
+        ],
+        [
+          "zipp",
+          "1.0.0"
+        ]
+      ]
+    },
+    "preflight": {
+      "ok": true,
+      "checks": [
+        {
+          "id": "data",
+          "ok": true,
+          "actual": 256,
+          "expected": 256
+        },
+        {
+          "id": "hooks",
+          "ok": true,
+          "actual": 1e-05,
+          "expected": 1e-05
+        },
+        {
+          "id": "pilot",
+          "ok": true,
+          "actual": 0.05,
+          "expected": 0.05
+        },
+        {
+          "id": "accounting",
+          "ok": true,
+          "actual": 128,
+          "expected": 128
+        },
+        {
+          "id": "restart",
+          "ok": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "id": "scheduled_forward",
+          "ok": true,
+          "actual": 128,
+          "expected_maximum": 128
+        },
+        {
+          "id": "scheduled_backward",
+          "ok": true,
+          "actual": 0,
+          "expected_maximum": 0
+        }
+      ]
+    }
+  },
+  "snapshot_sha256": "19d639725ecbee263873c3e9616621c6eb2f541c384bcfd33dd4e333c94bf14c",
+  "created_utc": "2026-11-28T14:15:22.165548+00:00"
+}

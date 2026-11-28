@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "snapshot_sha256": "64393032e16303bf77a21bbef0b98d7f845b86f7a099b1236914554bbef242c2",
+  "reviewer_id": "/root/astra_b_v31_new_review",
+  "independent": true,
+  "verdict": "approved",
+  "topics_checked": [
+    "design",
+    "implementation",
+    "data",
+    "cost",
+    "claims"
+  ],
+  "findings": [
+    {
+      "id": "cohort",
+      "severity": "medium",
+      "status": "resolved",
+      "evidence": "Recomputed snapshot digest and all 37 bound file hashes. Verified 1024 ordered historical TEST contexts, 256 complete contiguous reciprocal-donor blocks, two so and two when per block.",
+      "resolution": "Paired 4999-draw bootstrap resamples the same whole blocks across arms and predictors. Interpret as post hoc path diagnostic on the known primary cohort."
+    },
+    {
+      "id": "operator",
+      "severity": "medium",
+      "status": "resolved",
+      "evidence": "Matches independently reviewed DEV operator, recipient residual bypass, native endpoint tensors and with-gain transcoder. Clean-site direction is chord or JVP through pre-FFN RMSNorm. Intermediate readouts are path-specific.",
+      "resolution": "Full-patch native and TC margins checked within 1e-5; gain-free norms reconstructed from actual pre-normalization residuals."
+    },
+    {
+      "id": "resources",
+      "severity": "low",
+      "status": "accepted",
+      "evidence": "Reconstructed schedule: two baseline forwards plus three doses by two operators by three readouts = 20 forwards per 16 rows, 64 groups, 1280 clean-run forwards. DEV scaling gives 36.20 min.",
+      "resolution": "4 GiB startup, 2 GiB reserve and 90 min checked on group boundaries. Attempt receipts allocate scheduled calls; the completion count is derived from finished groups, not a per-forward executed counter."
+    }
+  ],
+  "limitations": "Pre-run code, data and artifact review without model execution. Runtime is an estimate. Interrupted partial groups can add work. Numeric intervals apply to these lexical blocks, one model, one layer and two primary templates."
+}

@@ -1,0 +1,1 @@
+- 24.11 11:39 pilot_gate[B_wide_T3]: PASS — pilot in-run: 520.2 s/jedn, pozostało 36, ETA 5.20 h vs limit 8.0 h ×1.5 = 12.00 h

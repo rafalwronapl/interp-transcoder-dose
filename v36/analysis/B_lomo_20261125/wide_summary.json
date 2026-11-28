@@ -1,0 +1,87 @@
+{
+ "taylor_lt_tc_c005": {
+  "k": 12,
+  "n": 12,
+  "N": 28,
+  "pct": 100.0,
+  "ci95_wilson_pct": [
+   75.7,
+   100.0
+  ],
+  "pct_of_N": 42.9
+ },
+ "tc_lt_taylor_c1": {
+  "k": 11,
+  "n": 12,
+  "N": 28,
+  "pct": 91.7,
+  "ci95_wilson_pct": [
+   64.6,
+   98.5
+  ],
+  "pct_of_N": 39.3
+ },
+ "tc_lt_zero_c1": {
+  "k": 12,
+  "n": 12,
+  "N": 28,
+  "pct": 100.0,
+  "ci95_wilson_pct": [
+   75.7,
+   100.0
+  ],
+  "pct_of_N": 42.9
+ },
+ "ridge_lt_tc_c1": {
+  "k": 4,
+  "n": 12,
+  "N": 28,
+  "pct": 33.3,
+  "ci95_wilson_pct": [
+   13.8,
+   60.9
+  ],
+  "pct_of_N": 14.3
+ },
+ "R_TAK": {
+  "k": 11,
+  "n": 12,
+  "N": 28,
+  "pct": 91.7,
+  "ci95_wilson_pct": [
+   64.6,
+   98.5
+  ],
+  "pct_of_N": 39.3
+ },
+ "P_TAK": {
+  "k": 7,
+  "n": 12,
+  "N": 28,
+  "pct": 58.3,
+  "ci95_wilson_pct": [
+   32.0,
+   80.7
+  ],
+  "pct_of_N": 25.0
+ },
+ "U_TAK": {
+  "k": 11,
+  "n": 12,
+  "N": 28,
+  "pct": 91.7,
+  "ci95_wilson_pct": [
+   64.6,
+   98.5
+  ],
+  "pct_of_N": 39.3
+ },
+ "median_tc_c1": 0.295,
+ "median_taylor_c005": 0.059,
+ "median_rule_mean": 0.272,
+ "untestable_reasons": {
+  "G2-FIT": 1,
+  "G3-FIT": 1,
+  "G3-TEST": 14
+ }
+}

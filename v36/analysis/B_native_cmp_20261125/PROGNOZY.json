@@ -1,0 +1,3 @@
+{"zapisane":"2026-11-25, przed jakimkolwiek pomiarem IG/HVP na modelu (tylko selftest zabawkowy)",
+ "p_cell":{"ig4-tc@1.0":0.85,"ig8-tc@1.0":0.9,"hvp2-tc@1.0":0.55},
+ "oczekiwanie":"IG4 i IG8 bija TC przy c=1 w 6/6 (sciezka gladka, MLP jednej warstwy); HVP2 niepewny (GELU/SiLU, duze v); przy c=0,05 IG4 ~ Taylor; koszt IG k = k JVP ~ 2k przejsc f, TC ~ 0 przejsc f."}

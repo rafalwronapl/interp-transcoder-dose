@@ -1,0 +1,104 @@
+{
+ "seed": 20261127,
+ "tokenizer_sha256": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+ "tasks": {
+  "pronoun": {
+   "FIT": {
+    "blocks": 32,
+    "records": 128,
+    "historically_seen_blocks": []
+   },
+   "TEST": {
+    "blocks": 64,
+    "records": 256,
+    "historically_seen_blocks": []
+   }
+  },
+  "sva": {
+   "FIT": {
+    "blocks": 16,
+    "records": 128,
+    "historically_seen_blocks": [
+     "baker",
+     "broker",
+     "child",
+     "clerk",
+     "engineer",
+     "girl",
+     "juror",
+     "potter",
+     "scholar",
+     "singer",
+     "swimmer",
+     "teacher"
+    ]
+   },
+   "TEST": {
+    "blocks": 32,
+    "records": 256,
+    "historically_seen_blocks": [
+     "author",
+     "banker",
+     "bishop",
+     "boxer",
+     "boy",
+     "climber",
+     "cook",
+     "cyclist",
+     "designer",
+     "diver",
+     "doctor",
+     "editor",
+     "farmer",
+     "guard",
+     "hiker",
+     "knight",
+     "librarian",
+     "neighbor",
+     "nurse",
+     "officer",
+     "painter",
+     "player",
+     "reporter",
+     "soldier",
+     "tourist",
+     "trainer",
+     "worker"
+    ]
+   }
+  },
+  "capital": {
+   "FIT": {
+    "blocks": 32,
+    "records": 128,
+    "historically_seen_blocks": [
+     "Ireland|New Zealand",
+     "Kuwait|New Zealand"
+    ]
+   },
+   "TEST": {
+    "blocks": 64,
+    "records": 256,
+    "historically_seen_blocks": [
+     "Canada|Monaco",
+     "Chile|Spain",
+     "Germany|Portugal",
+     "Guatemala|Singapore",
+     "Luxembourg|Sweden"
+    ]
+   }
+  },
+  "ioi": {
+   "FIT": {
+    "blocks": 16,
+    "records": 128,
+    "historically_seen_blocks": []
+   },
+   "TEST": {
+    "blocks": 32,
+    "records": 256,
+    "historically_seen_blocks": []
+   }
+  }
+ }
+}

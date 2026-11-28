@@ -1,0 +1,1263 @@
+{
+ "cells": [
+  {
+   "model": "gemma-2-2b",
+   "L": 13,
+   "readout": "capital",
+   "native_acc": 1.0,
+   "median_abs_dy": 0.30104732513427734,
+   "G2": true,
+   "G3": false,
+   "testable": false,
+   "why": "G3 brak sygnalu (brak mocy, nie przegrana)",
+   "rel_rms": {
+    "0.05": {
+     "taylor": 0.024106310310896994,
+     "tc": 1.631947231258858,
+     "ridge": 0.7493241611353065,
+     "zero": 1.0
+    },
+    "0.1": {
+     "taylor": 0.04889186452677789,
+     "tc": 1.2233802103341604,
+     "ridge": 0.748656472935397,
+     "zero": 1.0
+    },
+    "0.25": {
+     "taylor": 0.12896277854861257,
+     "tc": 1.0192968791575838,
+     "ridge": 0.7451790742967148,
+     "zero": 1.0
+    },
+    "0.5": {
+     "taylor": 0.29778320850985207,
+     "tc": 0.8278061653225347,
+     "ridge": 0.7334899941261169,
+     "zero": 1.0
+    },
+    "1.0": {
+     "taylor": 0.7956676298547445,
+     "tc": 0.747809801327069,
+     "ridge": 0.6989430850508217,
+     "zero": 1.0
+    },
+    "2.0": {
+     "taylor": 1.261607411884647,
+     "tc": 0.7698038373849969,
+     "ridge": 0.6725408368271666,
+     "zero": 1.0
+    }
+   }
+  },
+  {
+   "model": "gemma-2-2b",
+   "L": 13,
+   "readout": "ioi",
+   "native_acc": 1.0,
+   "median_abs_dy": 0.07021713256835938,
+   "G2": true,
+   "G3": false,
+   "testable": false,
+   "why": "G3 brak sygnalu (brak mocy, nie przegrana)",
+   "rel_rms": {
+    "0.05": {
+     "taylor": 0.031189445399851662,
+     "tc": 3.067311112993264,
+     "ridge": 0.3295381833273874,
+     "zero": 1.0
+    },
+    "0.1": {
+     "taylor": 0.06392243502222844,
+     "tc": 2.158904289912518,
+     "ridge": 0.334419452170714,
+     "zero": 1.0
+    },
+    "0.25": {
+     "taylor": 0.17293990002563991,
+     "tc": 1.6762984985202638,
+     "ridge": 0.35114499220447865,
+     "zero": 1.0
+    },
+    "0.5": {
+     "taylor": 0.3961825538434337,
+     "tc": 1.455206673603238,
+     "ridge": 0.3839311298974866,
+     "zero": 1.0
+    },
+    "1.0": {
+     "taylor": 0.9752138837410084,
+     "tc": 1.189525284299776,
+     "ridge": 0.44615314552236734,
+     "zero": 1.0
+    },
+    "2.0": {
+     "taylor": 1.3415330650708697,
+     "tc": 1.0001524605592904,
+     "ridge": 0.34538195142147976,
+     "zero": 1.0
+    }
+   }
+  },
+  {
+   "model": "gemma-2-2b",
+   "L": 13,
+   "readout": "pronoun",
+   "native_acc": 0.9296875,
+   "median_abs_dy": 0.032927513122558594,
+   "G2": true,
+   "G3": false,
+   "testable": false,
+   "why": "G3 brak sygnalu (brak mocy, nie przegrana)",
+   "rel_rms": {
+    "0.05": {
+     "taylor": 0.06396354494111142,
+     "tc": 1.783887494272951,
+     "ridge": 0.6785751588177975,
+     "zero": 1.0
+    },
+    "0.1": {
+     "taylor": 0.12936833324807073,
+     "tc": 1.423516694383805,
+     "ridge": 0.6765278098509497,
+     "zero": 1.0
+    },
+    "0.25": {
+     "taylor": 0.32795705742681286,
+     "tc": 1.2131282359283941,
+     "ridge": 0.6593666498929893,
+     "zero": 1.0
+    },
+    "0.5": {
+     "taylor": 0.6358093209544353,
+     "tc": 1.081735293037789,
+     "ridge": 0.6251485340265744,
+     "zero": 1.0
+    },
+    "1.0": {
+     "taylor": 1.1249284703078977,
+     "tc": 0.9411311140080227,
+     "ridge": 0.587022111506227,
+     "zero": 1.0
+    },
+    "2.0": {
+     "taylor": 1.5982039284488456,
+     "tc": 0.964762887915066,
+     "ridge": 0.7679755632505975,
+     "zero": 1.0
+    }
+   }
+  },
+  {
+   "model": "gemma-2-2b",
+   "L": 13,
+   "readout": "sva",
+   "native_acc": 0.984375,
+   "median_abs_dy": 0.15516376495361328,
+   "G2": true,
+   "G3": false,
+   "testable": false,
+   "why": "G3 brak sygnalu (brak mocy, nie przegrana)",
+   "rel_rms": {
+    "0.05": {
+     "taylor": 0.054861805851519854,
+     "tc": 1.3025458645639967,
+     "ridge": 0.677572388514802,
+     "zero": 1.0
+    },
+    "0.1": {
+     "taylor": 0.11270895025103314,
+     "tc": 1.126031133609737,
+     "ridge": 0.6881080322663975,
+     "zero": 1.0
+    },
+    "0.25": {
+     "taylor": 0.3008885870451138,
+     "tc": 0.9616338745296981,
+     "ridge": 0.7065876255036424,
+     "zero": 1.0
+    },
+    "0.5": {
+     "taylor": 0.609611501665097,
+     "tc": 0.8496671272469897,
+     "ridge": 0.7044358746041587,
+     "zero": 1.0
+    },
+    "1.0": {
+     "taylor": 0.8481868859137913,
+     "tc": 0.8110180591867958,
+     "ridge": 0.6685876053078736,
+     "zero": 1.0
+    },
+    "2.0": {
+     "taylor": 1.1800114285702066,
+     "tc": 0.9225800380851338,
+     "ridge": 0.7013816285150708,
+     "zero": 1.0
+    }
+   }
+  },
+  {
+   "model": "gemma-2-2b",
+   "L": 22,
+   "readout": "capital",
+   "native_acc": 1.0,
+   "median_abs_dy": 2.3641743659973145,
+   "G2": true,
+   "G3": true,
+   "testable": true,
+   "why": null,
+   "rel_rms": {
+    "0.05": {
+     "taylor": 0.024664390622592094,
+     "tc": 0.8803687529506465,
+     "ridge": 0.708213188559262,
+     "zero": 1.0
+    },
+    "0.1": {
+     "taylor": 0.04998775951993591,
+     "tc": 0.8156942507042771,
+     "ridge": 0.7116443125197567,
+     "zero": 1.0
+    },
+    "0.25": {
+     "taylor": 0.1328323062395513,
+     "tc": 0.7317600445325488,
+     "ridge": 0.7272406573432837,
+     "zero": 1.0
+    },
+    "0.5": {
+     "taylor": 0.27991255082510147,
+     "tc": 0.611860059952992,
+     "ridge": 0.774071204157958,
+     "zero": 1.0
+    },
+    "1.0": {
+     "taylor": 0.5443346123979298,
+     "tc": 0.42789436519148255,
+     "ridge": 0.8993164244750317,
+     "zero": 1.0
+    },
+    "2.0": {
+     "taylor": 1.2618241339107337,
+     "tc": 0.6775647996784406,
+     "ridge": 1.1170403960400257,
+     "zero": 1.0
+    }
+   },
+   "ci_large_tc_taylor": {
+    "lo": -0.20837781514177098,
+    "hi": -0.02782240112132731,
+    "n": 4999
+   },
+   "ci_large_tc_zero": {
+    "lo": -0.6282903250134341,
+    "hi": -0.5099602318119266,
+    "n": 4999
+   },
+   "ci_large_tc_ridge": {
+    "lo": -0.5259323146643078,
+    "hi": -0.41395272974461206,
+    "n": 4999
+   },
+   "ci_small_taylor_tc": {
+    "lo": -0.9944647138839144,
+    "hi": -0.7429564929450099,
+    "n": 4999
+   },
+   "ci_small_tc_zero": {
+    "lo": -0.23349640108687325,
+    "hi": 0.020146351701133717,
+    "n": 4999
+   },
+   "R_cls": "TAK",
+   "P_cls": "TAK",
+   "R": true,
+   "P": true,
+   "fit_choice": {
+    "0.05": "taylor",
+    "0.1": "taylor",
+    "0.25": "taylor",
+    "0.5": "taylor",
+    "1.0": "taylor",
+    "2.0": "tc"
+   },
+   "ci_rule_minus_fixed": {
+    "tc": {
+     "lo": -0.4711473832362647,
+     "hi": -0.34798568444641115,
+     "n": 4999
+    },
+    "taylor": {
+     "lo": -0.12172425607608896,
+     "hi": -0.0733519817112517,
+     "n": 4999
+    },
+    "ridge": {
+     "lo": -0.5950865312695003,
+     "hi": -0.4829381425657745,
+     "n": 4999
+    }
+   },
+   "U_cls": "TAK",
+   "U": true,
+   "test_mean_rel_rms": {
+    "rule": 0.28488273654725854,
+    "taylor": 0.38225929225264066,
+    "tc": 0.6908570455017312,
+    "ridge": 0.8229210305158864,
+    "zero": 1.0
+   },
+   "perm_p_rank": 1.0
+  },
+  {
+   "model": "gemma-2-2b",
+   "L": 22,
+   "readout": "ioi",
+   "native_acc": 1.0,
+   "median_abs_dy": 0.15947341918945312,
+   "G2": true,
+   "G3": false,
+   "testable": false,
+   "why": "G3 brak sygnalu (brak mocy, nie przegrana)",
+   "rel_rms": {
+    "0.05": {
+     "taylor": 0.029247125954932163,
+     "tc": 1.3996405736607342,
+     "ridge": 0.9258409041792236,
+     "zero": 1.0
+    },
+    "0.1": {
+     "taylor": 0.05953584539152201,
+     "tc": 1.0548902298180989,
+     "ridge": 0.9275855511723525,
+     "zero": 1.0
+    },
+    "0.25": {
+     "taylor": 0.15500709844021676,
+     "tc": 0.9264792670623401,
+     "ridge": 0.9325211681074228,
+     "zero": 1.0
+    },
+    "0.5": {
+     "taylor": 0.31477384296234645,
+     "tc": 0.773779247906297,
+     "ridge": 0.938450587288564,
+     "zero": 1.0
+    },
+    "1.0": {
+     "taylor": 0.5777045495619595,
+     "tc": 0.5881081791107144,
+     "ridge": 0.9518077514916228,
+     "zero": 1.0
+    },
+    "2.0": {
+     "taylor": 0.8347040644442588,
+     "tc": 0.6987165226059407,
+     "ridge": 0.9732498307285248,
+     "zero": 1.0
+    }
+   }
+  },
+  {
+   "model": "gemma-2-2b",
+   "L": 22,
+   "readout": "pronoun",
+   "native_acc": 0.9296875,
+   "median_abs_dy": 1.1911144256591797,
+   "G2": true,
+   "G3": true,
+   "testable": true,
+   "why": null,
+   "rel_rms": {
+    "0.05": {
+     "taylor": 0.09949049170689814,
+     "tc": 0.5653712330910273,
+     "ridge": 0.4382585607171857,
+     "zero": 1.0
+    },
+    "0.1": {
+     "taylor": 0.21889798533005034,
+     "tc": 0.4574842892057393,
+     "ridge": 0.43518909897399205,
+     "zero": 1.0
+    },
+    "0.25": {
+     "taylor": 0.6640192372954968,
+     "tc": 0.2938377898225395,
+     "ridge": 0.407235378604248,
+     "zero": 1.0
+    },
+    "0.5": {
+     "taylor": 1.2073000165203343,
+     "tc": 0.5062170918651376,
+     "ridge": 0.3092145477544672,
+     "zero": 1.0
+    },
+    "1.0": {
+     "taylor": 1.3954549129631175,
+     "tc": 0.2694028361079417,
+     "ridge": 0.15683211907759567,
+     "zero": 1.0
+    },
+    "2.0": {
+     "taylor": 2.263033985776726,
+     "tc": 1.0087368660176173,
+     "ridge": 0.6038386152931613,
+     "zero": 1.0
+    }
+   },
+   "ci_large_tc_taylor": {
+    "lo": -1.176592906455623,
+    "hi": -1.0708685362737267,
+    "n": 4999
+   },
+   "ci_large_tc_zero": {
+    "lo": -0.759641670486101,
+    "hi": -0.6967881831936494,
+    "n": 4999
+   },
+   "ci_large_tc_ridge": {
+    "lo": 0.07678212495696325,
+    "hi": 0.1507180135145533,
+    "n": 4999
+   },
+   "ci_small_taylor_tc": {
+    "lo": -0.5162451605464599,
+    "hi": -0.4120192338440181,
+    "n": 4999
+   },
+   "ci_small_tc_zero": {
+    "lo": -0.4840991329531767,
+    "hi": -0.3887387750139053,
+    "n": 4999
+   },
+   "R_cls": "TAK",
+   "P_cls": "PRZEGRANA",
+   "R": true,
+   "P": false,
+   "fit_choice": {
+    "0.05": "taylor",
+    "0.1": "taylor",
+    "0.25": "tc",
+    "0.5": "ridge",
+    "1.0": "ridge",
+    "2.0": "ridge"
+   },
+   "ci_rule_minus_fixed": {
+    "tc": {
+     "lo": -0.25825912816798263,
+     "hi": -0.21143978331355526,
+     "n": 4999
+    },
+    "taylor": {
+     "lo": -0.73092729499603,
+     "hi": -0.6519835395695499,
+     "n": 4999
+    },
+    "ridge": {
+     "lo": -0.13424709219393327,
+     "hi": -0.08234915734882524,
+     "n": 4999
+    }
+   },
+   "U_cls": "TAK",
+   "U": true,
+   "test_mean_rel_rms": {
+    "rule": 0.28035192483078536,
+    "taylor": 0.9746994382654371,
+    "tc": 0.5168416843516671,
+    "ridge": 0.391761386736775,
+    "zero": 1.0
+   },
+   "perm_p_rank": 0.030303030303030304
+  },
+  {
+   "model": "gemma-2-2b",
+   "L": 22,
+   "readout": "sva",
+   "native_acc": 0.984375,
+   "median_abs_dy": 0.9801120758056641,
+   "G2": true,
+   "G3": true,
+   "testable": true,
+   "why": null,
+   "rel_rms": {
+    "0.05": {
+     "taylor": 0.05855102396651571,
+     "tc": 1.0664393784261263,
+     "ridge": 0.34905096066736574,
+     "zero": 1.0
+    },
+    "0.1": {
+     "taylor": 0.11220938357937787,
+     "tc": 0.7555121195326128,
+     "ridge": 0.330450968797824,
+     "zero": 1.0
+    },
+    "0.25": {
+     "taylor": 0.24376958115579844,
+     "tc": 0.5430286107565636,
+     "ridge": 0.28537301529462383,
+     "zero": 1.0
+    },
+    "0.5": {
+     "taylor": 0.37516282222338737,
+     "tc": 0.4098818139305942,
+     "ridge": 0.24929090496751402,
+     "zero": 1.0
+    },
+    "1.0": {
+     "taylor": 0.4522906332314012,
+     "tc": 0.18668746065970845,
+     "ridge": 0.2349425860459752,
+     "zero": 1.0
+    },
+    "2.0": {
+     "taylor": 0.8360280051261768,
+     "tc": 0.4554738013772455,
+     "ridge": 0.4237818993529777,
+     "zero": 1.0
+    }
+   },
+   "ci_large_tc_taylor": {
+    "lo": -0.3139857938251527,
+    "hi": -0.2113650795245632,
+    "n": 4999
+   },
+   "ci_large_tc_zero": {
+    "lo": -0.8366374914163169,
+    "hi": -0.7890251048500594,
+    "n": 4999
+   },
+   "ci_large_tc_ridge": {
+    "lo": -0.10898960038626884,
+    "hi": 0.0035603659321685865,
+    "n": 4999
+   },
+   "ci_small_taylor_tc": {
+    "lo": -1.2440885407103426,
+    "hi": -0.792165031126092,
+    "n": 4999
+   },
+   "ci_small_tc_zero": {
+    "lo": -0.14849619572668085,
+    "hi": 0.3024892284664969,
+    "n": 4999
+   },
+   "R_cls": "TAK",
+   "P_cls": "BRAK_MOCY",
+   "R": true,
+   "P": false,
+   "fit_choice": {
+    "0.05": "taylor",
+    "0.1": "taylor",
+    "0.25": "taylor",
+    "0.5": "ridge",
+    "1.0": "tc",
+    "2.0": "tc"
+   },
+   "ci_rule_minus_fixed": {
+    "tc": {
+     "lo": -0.40185093087982654,
+     "hi": -0.304044413474149,
+     "n": 4999
+    },
+    "taylor": {
+     "lo": -0.14554753956538646,
+     "hi": -0.10980212885404887,
+     "n": 4999
+    },
+    "ridge": {
+     "lo": -0.1341650027497602,
+     "hi": -0.06015404374268182,
+     "n": 4999
+    }
+   },
+   "U_cls": "TAK",
+   "U": true,
+   "test_mean_rel_rms": {
+    "rule": 0.21766369261769333,
+    "taylor": 0.34633524154710954,
+    "tc": 0.5695038641138085,
+    "ridge": 0.3121483891877134,
+    "zero": 1.0
+   },
+   "perm_p_rank": 0.030303030303030304
+  }
+ ],
+ "verdict": {
+  "R": {
+   "kryterium": "R",
+   "k": 3,
+   "n_testowalne": 3,
+   "N_zaplanowane": 8,
+   "przegrane": 0,
+   "brak_mocy": 0,
+   "regula_stala": 0,
+   "nietestowalne": 5,
+   "niepoliczone": 0,
+   "werdykt": "NIEROZSTRZYGNIĘTE",
+   "rodziny_z_TAK": [
+    "gemma-2"
+   ],
+   "odczyty_z_TAK": [
+    "capital",
+    "sva"
+   ],
+   "nietestowalne_powody": [
+    [
+     "gemma-2-2b",
+     13,
+     "capital",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "pronoun",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "sva",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     22,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ]
+   ]
+  },
+  "P": {
+   "kryterium": "P",
+   "k": 1,
+   "n_testowalne": 3,
+   "N_zaplanowane": 8,
+   "przegrane": 1,
+   "brak_mocy": 1,
+   "regula_stala": 0,
+   "nietestowalne": 5,
+   "niepoliczone": 0,
+   "werdykt": "NIEROZSTRZYGNIĘTE",
+   "rodziny_z_TAK": [
+    "gemma-2"
+   ],
+   "odczyty_z_TAK": [
+    "capital"
+   ],
+   "nietestowalne_powody": [
+    [
+     "gemma-2-2b",
+     13,
+     "capital",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "pronoun",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "sva",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     22,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ]
+   ]
+  },
+  "U": {
+   "kryterium": "U",
+   "k": 3,
+   "n_testowalne": 3,
+   "N_zaplanowane": 8,
+   "przegrane": 0,
+   "brak_mocy": 0,
+   "regula_stala": 0,
+   "nietestowalne": 5,
+   "niepoliczone": 0,
+   "werdykt": "NIEROZSTRZYGNIĘTE",
+   "rodziny_z_TAK": [
+    "gemma-2"
+   ],
+   "odczyty_z_TAK": [
+    "capital",
+    "sva"
+   ],
+   "nietestowalne_powody": [
+    [
+     "gemma-2-2b",
+     13,
+     "capital",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "pronoun",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "sva",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     22,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ]
+   ]
+  }
+ },
+ "verdict_bez_replikacji": {
+  "R": {
+   "kryterium": "R",
+   "k": 3,
+   "n_testowalne": 3,
+   "N_zaplanowane": 7,
+   "przegrane": 0,
+   "brak_mocy": 0,
+   "regula_stala": 0,
+   "nietestowalne": 5,
+   "niepoliczone": -1,
+   "werdykt": "NIEROZSTRZYGNIĘTE",
+   "rodziny_z_TAK": [
+    "gemma-2"
+   ],
+   "odczyty_z_TAK": [
+    "capital",
+    "sva"
+   ],
+   "nietestowalne_powody": [
+    [
+     "gemma-2-2b",
+     13,
+     "capital",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "pronoun",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "sva",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     22,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ]
+   ]
+  },
+  "P": {
+   "kryterium": "P",
+   "k": 1,
+   "n_testowalne": 3,
+   "N_zaplanowane": 7,
+   "przegrane": 1,
+   "brak_mocy": 1,
+   "regula_stala": 0,
+   "nietestowalne": 5,
+   "niepoliczone": -1,
+   "werdykt": "NIEROZSTRZYGNIĘTE",
+   "rodziny_z_TAK": [
+    "gemma-2"
+   ],
+   "odczyty_z_TAK": [
+    "capital"
+   ],
+   "nietestowalne_powody": [
+    [
+     "gemma-2-2b",
+     13,
+     "capital",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "pronoun",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "sva",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     22,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ]
+   ]
+  },
+  "U": {
+   "kryterium": "U",
+   "k": 3,
+   "n_testowalne": 3,
+   "N_zaplanowane": 7,
+   "przegrane": 0,
+   "brak_mocy": 0,
+   "regula_stala": 0,
+   "nietestowalne": 5,
+   "niepoliczone": -1,
+   "werdykt": "NIEROZSTRZYGNIĘTE",
+   "rodziny_z_TAK": [
+    "gemma-2"
+   ],
+   "odczyty_z_TAK": [
+    "capital",
+    "sva"
+   ],
+   "nietestowalne_powody": [
+    [
+     "gemma-2-2b",
+     13,
+     "capital",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "pronoun",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     13,
+     "sva",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ],
+    [
+     "gemma-2-2b",
+     22,
+     "ioi",
+     "G3 brak sygnalu (brak mocy, nie przegrana)"
+    ]
+   ]
+  }
+ },
+ "prognozy": [
+  {
+   "cell": "gemma-3-270m|L15|pronoun",
+   "prognoza": {
+    "p_R": 0.6,
+    "p_P": 0.45,
+    "p_U": 0.6,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "tc"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-270m|L15|sva",
+   "prognoza": {
+    "p_R": 0.6,
+    "p_P": 0.45,
+    "p_U": 0.6,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "tc"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-270m|L15|capital",
+   "prognoza": {
+    "p_R": 0.5,
+    "p_P": 0.35,
+    "p_U": 0.6,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "tc"
+    },
+    "prospektywny_glowny": true
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-270m|L15|ioi",
+   "prognoza": {
+    "p_R": 0.5,
+    "p_P": 0.35,
+    "p_U": 0.6,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "tc"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-1b-pt|L13|pronoun",
+   "prognoza": {
+    "p_R": 0.35,
+    "p_P": 0.2,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-1b-pt|L13|sva",
+   "prognoza": {
+    "p_R": 0.35,
+    "p_P": 0.2,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-1b-pt|L13|capital",
+   "prognoza": {
+    "p_R": 0.25,
+    "p_P": 0.1,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": true
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-1b-pt|L13|ioi",
+   "prognoza": {
+    "p_R": 0.25,
+    "p_P": 0.1,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-1b-pt|L22|pronoun",
+   "prognoza": {
+    "p_R": 0.2,
+    "p_P": 0.1,
+    "p_U": 0.4,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-1b-pt|L22|sva",
+   "prognoza": {
+    "p_R": 0.2,
+    "p_P": 0.1,
+    "p_U": 0.4,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-1b-pt|L22|capital",
+   "prognoza": {
+    "p_R": 0.1,
+    "p_P": 0.05,
+    "p_U": 0.4,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": true
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-3-1b-pt|L22|ioi",
+   "prognoza": {
+    "p_R": 0.1,
+    "p_P": 0.05,
+    "p_U": 0.4,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": null
+  },
+  {
+   "cell": "gemma-2-2b|L13|pronoun",
+   "prognoza": {
+    "p_R": 0.35,
+    "p_P": 0.2,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": {
+    "testable": false,
+    "R": null,
+    "P": null,
+    "U": null,
+    "fit_choice": null
+   }
+  },
+  {
+   "cell": "gemma-2-2b|L13|sva",
+   "prognoza": {
+    "p_R": 0.35,
+    "p_P": 0.2,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": {
+    "testable": false,
+    "R": null,
+    "P": null,
+    "U": null,
+    "fit_choice": null
+   }
+  },
+  {
+   "cell": "gemma-2-2b|L13|capital",
+   "prognoza": {
+    "p_R": 0.25,
+    "p_P": 0.1,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": true
+   },
+   "wynik": {
+    "testable": false,
+    "R": null,
+    "P": null,
+    "U": null,
+    "fit_choice": null
+   }
+  },
+  {
+   "cell": "gemma-2-2b|L13|ioi",
+   "prognoza": {
+    "p_R": 0.25,
+    "p_P": 0.1,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": {
+    "testable": false,
+    "R": null,
+    "P": null,
+    "U": null,
+    "fit_choice": null
+   }
+  },
+  {
+   "cell": "gemma-2-2b|L22|pronoun",
+   "prognoza": {
+    "p_R": 0.3,
+    "p_P": 0.2,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": {
+    "testable": true,
+    "R": true,
+    "P": false,
+    "U": true,
+    "fit_choice": {
+     "0.05": "taylor",
+     "0.1": "taylor",
+     "0.25": "tc",
+     "0.5": "ridge",
+     "1.0": "ridge",
+     "2.0": "ridge"
+    }
+   }
+  },
+  {
+   "cell": "gemma-2-2b|L22|sva",
+   "prognoza": {
+    "p_R": 0.3,
+    "p_P": 0.2,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": {
+    "testable": true,
+    "R": true,
+    "P": false,
+    "U": true,
+    "fit_choice": {
+     "0.05": "taylor",
+     "0.1": "taylor",
+     "0.25": "taylor",
+     "0.5": "ridge",
+     "1.0": "tc",
+     "2.0": "tc"
+    }
+   }
+  },
+  {
+   "cell": "gemma-2-2b|L22|capital",
+   "prognoza": {
+    "p_R": 0.2,
+    "p_P": 0.1,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": true
+   },
+   "wynik": {
+    "testable": true,
+    "R": true,
+    "P": true,
+    "U": true,
+    "fit_choice": {
+     "0.05": "taylor",
+     "0.1": "taylor",
+     "0.25": "taylor",
+     "0.5": "taylor",
+     "1.0": "taylor",
+     "2.0": "tc"
+    }
+   }
+  },
+  {
+   "cell": "gemma-2-2b|L22|ioi",
+   "prognoza": {
+    "p_R": 0.2,
+    "p_P": 0.1,
+    "p_U": 0.45,
+    "fit_choice_pred": {
+     "0.05": "taylor",
+     "1.0": "ridge"
+    },
+    "prospektywny_glowny": false
+   },
+   "wynik": {
+    "testable": false,
+    "R": null,
+    "P": null,
+    "U": null,
+    "fit_choice": null
+   }
+  }
+ ],
+ "prognozy_ocena": {
+  "n": 3,
+  "nietestowalne": 5,
+  "niepoliczone": 12,
+  "brier": {
+   "R": 0.54,
+   "P": 0.2966666666666667,
+   "U": 0.30250000000000005
+  },
+  "brier_capital": {
+   "R": 0.6400000000000001,
+   "P": 0.81,
+   "U": 0.30250000000000005
+  },
+  "zgodnosc_wyboru": 0.6666666666666666
+ }
+}

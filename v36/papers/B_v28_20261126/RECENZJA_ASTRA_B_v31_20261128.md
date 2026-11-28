@@ -1,0 +1,11 @@
+# Artykuł B, niezależna recenzja końcowa v31
+
+28 listopada 2026. **Akceptuję korektę redakcyjną v31.** Czytelnik dowiaduje się już ze streszczenia, co zmienia dawka .05 i jak przewidywana zmiana wyjścia MLP przekłada się na oceniany odczyt. Wstęp kieruje do rysunku i konkretnych pytań, bez ponownego wyliczania wkładów. Największą poprawę widać przy większych Gemmach. Wyjaśnienie, dlaczego tabela ma cztery wiersze, a podsumowanie obejmuje trzy przypadki, znajduje się teraz przy pierwszym opisie tej próby.
+
+Porównałem z v30 wszystkie zmiany w czterech źródłach TeX. Na sąsiednich warstwach Taylor nadal wygrywa w 17/17 komórek przy małej dawce, transkoder w 14/17 przy pełnej podmianie, a ścisłe kryterium odwrócenia spełnia 12/17. Werdykt prerejestrowanej replikacji pozostaje nierozstrzygający. Dodatek poprawnie odróżnia 20 prerejestrowanych przypadków Gemmy od ośmiu przypadków Llamy i Qwena zaplanowanych po poznaniu wyników Gemmy. W badaniu pojedynczej komórki zachowano wybór najkorzystniejszego przypadku oraz warunek dostępu do rzeczywistego błędu przy naprawie oracle.
+
+W tabeli 4 znak różnicy można odczytać z nagłówka. Przedziały, dawki, kierunki porównań i wyłączenie 4B capital z głównego licznika pozostały zgodne z v30. W dodatku zachowano progi, precyzję obliczeń, współdzielone bloki i ograniczenie związane z brakiem potwierdzenia wspólnego zamrożenia protokołu. Pomiar czasu na CPU nadal obejmuje obliczenie przewidywanego wektora, z pominięciem wspólnego dalszego przebiegu sieci.
+
+Źródła czterech redagowanych plików w katalogu składu zgadzają się z kopią roboczą. W każdym sprawdziłem zgodność zbiorów kluczy cytowań, etykiet i celów odsyłaczy z v30. Wiersze danych pozostały bez zmian, podobnie jak pozostałe dołączone tabele i bibliografia. Sprawdziłem tekst wszystkich 31 stron PDF oraz wygląd stron 1, 2, 7, 8, 13 i 31. Tabela 4 mieści się na stronie i ma czytelne dwuwierszowe nagłówki. W logu nie znalazłem przepełnionych wierszy ani nierozwiązanych odsyłaczy. Wersja v30 liczyła 32 strony. Na s. 13 pozostaje zapowiedziane już w v30 miejsce na publiczny adres repozytorium, do uzupełnienia przy wydaniu.
+
+SHA-256 sprawdzonego PDF v31 wynosi `1cbc2e7b42d3f4b63e8b73d7bc030186415c3fad06d0ce21a8953ab0265ad44b`. Recenzja obejmowała zachowanie treści naukowej względem v30 oraz czytelność nowego składu. Nie wykonywałem ponownych pomiarów.

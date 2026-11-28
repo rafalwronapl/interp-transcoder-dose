@@ -1,0 +1,871 @@
+{
+  "payload": {
+    "schema_version": 1,
+    "contract": "admission_v2/contract.json",
+    "phase": "pre_run",
+    "primary_agent": "/root",
+    "files": {
+      "AGENTS.md": "3e8ecba12de16249642e560a724282ae5233480946d6085d60b4e05a92bdf5bd",
+      "admission_v2/contract.json": "1f8338dc39d603d4f51f22ce5d03f60894b1662e9f64d502a98923cee50b17e5",
+      "admission_v2/evidence.json": "3c32bff02fa6a998903bce43923f8b24578d15521c70c533881d3c6cc567248a",
+      "admission_v2/inputs.json": "c52ee38491a8ebb562daa09a9e91b7705ff779399cc12be2c82a398dd748cb16",
+      "admission_v2/schedule.json": "9bf590e1ec60582cb953bfaf3ef896cbbc99464fb65560dd1affd0f476e9d351",
+      "analysis/B_large_gemma_plan/GPU_BF16_ANEKS_20261128.md": "7b182b4c78df2735e7e78dc1384cf79e6e6c0fbb3d8b45561241af37caf4317e",
+      "analysis/B_large_gemma_plan/PLAN.md": "96870f0794aa193983a961619ffc12422dc4d37b6739732e8a21524d0352db3a",
+      "analysis/B_large_gemma_plan/PREREG_DRAFT.md": "d990070a4aaa0b0037cc9bbc5bc4de4251aff2014a0b1769eba8cb0431346489",
+      "analysis/B_large_gemma_plan/gpu_admit.py": "3c46ee42e97b3739b7301ac1ed5850afedd841e2efa767172bd59a5d957318e7",
+      "analysis/B_large_gemma_plan/gpu_campaign.py": "ea51e125d4ebff0ca326b9bc5c682ec38e8f60b0475a3e96771d375a9326cb6f",
+      "analysis/B_large_gemma_plan/gpu_campaign_test.py": "23011a1d8b69b84196f3733a51801f5ca9a5463b3ef8fda34423d53ce19c68b7",
+      "analysis/B_large_gemma_plan/gpu_campaign_timing.py": "86b690dd2cc18b2c9ff80e21aa0c0807b9ec2d94eb6cf35521346067563ce62c",
+      "campaign/fit.json": "668af6fe9d3801a9af3bf023202af1d8bc51868a9f0198873f9565c7b0529e85",
+      "campaign/fit_capital_22/0000.json": "c80e6115e8949b864a7d4e3414fb3141bf8f9a247ddaafc7a7c09d24d1714100",
+      "campaign/fit_capital_22/0008.json": "65b3dddf5e82dfa9e1bbad44f839283d9e46372f7977111723cc57a23155953a",
+      "campaign/fit_capital_22/0016.json": "cb2590d1172dc6c0736837a33c026c94bb129eace388ef55be4ef1344eefc459",
+      "campaign/fit_capital_22/0024.json": "1cc05cee84e806b748eaed8f9f8b67f7110e1b415ddffac5d22fe7cddc68021c",
+      "campaign/fit_capital_22/0032.json": "54d346b19f319df046235fdc9ed24a2b75a1b369961a25ffcb7bcfa33931f928",
+      "campaign/fit_capital_22/0040.json": "0734ddc4ee8c0c2d77d0d53f990b4ea2f49ae0167fe276de8d81b5b059a391f0",
+      "campaign/fit_capital_22/0048.json": "b1c3300f0095c9d1f4bc25e8d4169ef2b66d44b650a1dcc9e35f88b5bf1ae13f",
+      "campaign/fit_capital_22/0056.json": "37165beff638614aa3c94a0a7728034ec02d232d0dbdb80afddfc06e7519149d",
+      "campaign/fit_capital_22/0064.json": "0b1182d161ad4a088b62fb8ac5e390cb4b04faac9e0adba0e8f6a6013629a617",
+      "campaign/fit_capital_22/0072.json": "248b5231992f17d845111e84309c7cad8ebdc6dd4fe16b03c7d57274227bdd86",
+      "campaign/fit_capital_22/0080.json": "9c13ab8f23e7670e31eddb1d3e946872010fb85e14e814837840f10bb55cdd7b",
+      "campaign/fit_capital_22/0088.json": "48ec0637720ebf6bb2839a2985d1ed7741dc8bde66f55c5ea6334c040fa00450",
+      "campaign/fit_capital_22/0096.json": "6135c2b2c6e4e8a37e6ab660a6ccd069791617c73d3708c16e607c8319fa5631",
+      "campaign/fit_capital_22/0104.json": "ccc89d0b2bb13c77de61e83b4d05c4f362830c2c72beb06fec0d2ae1d2ca4a9b",
+      "campaign/fit_capital_22/0112.json": "e835d160f3dfe83e53fb5f60c2d2bc6f5efed73db73c59233566a2f2bec5c457",
+      "campaign/fit_capital_22/0120.json": "f44f2c002250c18d40af191dae4214508b86308828e23e5ea9df1df30e747844",
+      "campaign/fit_ioi_17/0000.json": "f237c9e489712436489291b26474897ee36298db671121d8317f240dfd86095f",
+      "campaign/fit_ioi_17/0008.json": "a9b576260cdbb5d0a62affeb8e8dbed2f0ef454d5d1f8ea1859d37c5287b54d6",
+      "campaign/fit_ioi_17/0016.json": "347e538e86b2563b63f9ef8a5a87f2564d2462deebb6a70265aac84ce651945c",
+      "campaign/fit_ioi_17/0024.json": "941f93097e2413f5f377cfd62bae0d26a73ffd95ce2c7ad53d9d229108aad5a5",
+      "campaign/fit_ioi_17/0032.json": "32078402fc8588900dc17c106c019e89f5b9328218474610b63b5ac631db904b",
+      "campaign/fit_ioi_17/0040.json": "77c3b0735298630c4f27b993dfd9842ede81ef2a497ebfb446b8096ec433a713",
+      "campaign/fit_ioi_17/0048.json": "fa8b69b0ca6891bef0841111160bcb17d9f47c2d61889e3b63e0035bdaf3a9fd",
+      "campaign/fit_ioi_17/0056.json": "987591c2224ede9dbd7ee5a46780e7693eba0179b99a6408869856d1f9efcbf2",
+      "campaign/fit_ioi_17/0064.json": "801f19d2c917a9bdcf1146c8ff2547468c643aad96e592643d39bd672ffa261f",
+      "campaign/fit_ioi_17/0072.json": "6e5b888e64f9da686ec27f9f39d304404af1ac2ad210973b3e69f937696ba296",
+      "campaign/fit_ioi_17/0080.json": "e29eb768885ed0db2a009132aeddc6fdb74e3b3247623b8d4c4822d1cff1bfb1",
+      "campaign/fit_ioi_17/0088.json": "6bcb24ea4ba5bea031443617dc4de78a97392a32095a1eaa536516f6af545fcd",
+      "campaign/fit_ioi_17/0096.json": "e60d913edfde5e040b2461fb8d844531478795031400e90d155e9dde0f3e607b",
+      "campaign/fit_ioi_17/0104.json": "4c48e47fe205ea523a21b73f66422eb947a18d37e63da94046f66d783572ffaa",
+      "campaign/fit_ioi_17/0112.json": "87bc5a93fad5d732d917b65587dfabc9142d9baea7626882a05e1de340930690",
+      "campaign/fit_ioi_17/0120.json": "ed4a69a70a8046b09a0300936dd1249eb8f3e73b496a4439cc44404752e88ebd",
+      "campaign/fit_ioi_29/0000.json": "4029b567a8bf03b83e1e35d6d6f99c459e4f61bb60014f956cb5e00eae45e895",
+      "campaign/fit_ioi_29/0008.json": "6201058fd96b0ed5c43b4db4239f656d315847f2a83f94f0c1835a162ddda0a0",
+      "campaign/fit_ioi_29/0016.json": "58da1fabdaf993148be6dee5f021f739a589f91a7c123fecee987744320c9ad3",
+      "campaign/fit_ioi_29/0024.json": "4460d118072cc12ff74350642885fe911a43680fcf86674fbf0d9ff67216ab20",
+      "campaign/fit_ioi_29/0032.json": "eab0b138e519586b6530af08d7df7c37bc47eda5ac9d0d0b1c3775eaa5272983",
+      "campaign/fit_ioi_29/0040.json": "d0f59931a609fe138af1b3439b488af9b04ad01549fc1402bf83e9fce10d11c7",
+      "campaign/fit_ioi_29/0048.json": "48a183536f2920d568b167517582b8dfd7ac6da92975582e090005195ba4b274",
+      "campaign/fit_ioi_29/0056.json": "3c88568d781ab44fbbddd428519bcb11bfc02cd68f2e87c4b871eea0ef07a457",
+      "campaign/fit_ioi_29/0064.json": "0f23dc6b9609acc29c0f8ac06da8fac841836bbd74b77b94b0de5422f232ccac",
+      "campaign/fit_ioi_29/0072.json": "10c797596a24e33f260395b75a54e1c6ba25613959a2d0ff614718869c1b2786",
+      "campaign/fit_ioi_29/0080.json": "a37d1365606e8535832b0529743ea2862021b496176459e0c10f4e896bebccde",
+      "campaign/fit_ioi_29/0088.json": "754122a278990e6613c19c8973fcb34b2d82ea7aef8226d0c492d659ff10ac91",
+      "campaign/fit_ioi_29/0096.json": "bfe60b562fc3ff60280687c970f1946fa25cc0140c95f48a3e37c23d16613047",
+      "campaign/fit_ioi_29/0104.json": "895098991bce2ef10c93858d1946e648e228cc985cbf109f573d6dd871b69354",
+      "campaign/fit_ioi_29/0112.json": "3a248f2ed309585691c40a4dc0fc3cdde2b7c7745f4dad5c811e434b8d3fe638",
+      "campaign/fit_ioi_29/0120.json": "247dad561a4048465a49c3cef27af53a4cee30ed85bb6039fc81c5c6335fe66c",
+      "campaign/fit_pronoun_22/0000.json": "af8236b0c8175351d6c694abb1a44d4ad1c06b9642e06bbe2bf8f63d347afba3",
+      "campaign/fit_pronoun_22/0008.json": "085123ab978cc5edf9c353d8b3e9f346bb27d5874f382b5981883d63c16975ae",
+      "campaign/fit_pronoun_22/0016.json": "55dcbeeb375dbc70173df11c10e372035949d705f9f1f089c2aea92d143963f0",
+      "campaign/fit_pronoun_22/0024.json": "481e609b77155d250213a9821e55c25bc27f6893a2560556e258624f8fccdd95",
+      "campaign/fit_pronoun_22/0032.json": "14936ea0f45c328f1f40c24e4a2c22d7f3b8b7e969dc2930d0fdd6693c4bb7c3",
+      "campaign/fit_pronoun_22/0040.json": "af246a4daf6c6e47aa8adf9b146f1dfa29814249a41be5268f064bfb73fc4c19",
+      "campaign/fit_pronoun_22/0048.json": "96b15491ad03b3555cdd2f670e1fb2ca4030fa43158d3924238e66a0f403e867",
+      "campaign/fit_pronoun_22/0056.json": "54c2ab05eccd3f834de26afd6d988f7207d4df0f4f8a2b1bf413093492229a5e",
+      "campaign/fit_pronoun_22/0064.json": "43e49c5a30e9f5cdc4e3bff7a1cf6d4add74641d3148f1e27b9ade294176b91e",
+      "campaign/fit_pronoun_22/0072.json": "a3d64627206fd69024be7e19815246fc9f4c31060c5a542eb90562506f4d4854",
+      "campaign/fit_pronoun_22/0080.json": "5ef93a7b0bfafa3e08c7f5d186e02c1633f0a2ffd67a56ce4d084aa476b860e7",
+      "campaign/fit_pronoun_22/0088.json": "257e6c20bbd8f0d8c18ffd734876d43b29555d3f7ec5ba70ca0b61f65c9b66c0",
+      "campaign/fit_pronoun_22/0096.json": "0d7ec4bbcc27e49bb1ac2a262edbbcc1e4dbb0a516bffafbd9a3b12de14f5376",
+      "campaign/fit_pronoun_22/0104.json": "1b198c3b8ecb202c96405bad000d2dcc2f899a62cf0b3ac1fb4f13a7433a2c34",
+      "campaign/fit_pronoun_22/0112.json": "384a224782583254a28bd459bb2cf87dcbfc7215bbfcc35bd869813df11a2013",
+      "campaign/fit_pronoun_22/0120.json": "73d6b23e43dbf7777ad99ba50ec0bdfdaca57b656ce01751284e1a3698bbbb2b",
+      "campaign/fit_pronoun_29/0000.json": "fa133b3c5281bc34140e3715c73ef10f0e7d90f057da99a806920d28337bc24b",
+      "campaign/fit_pronoun_29/0008.json": "459e1e6cc23a10a4d3030ec01c384afa65902cf7ab7d6418857448954cb835ad",
+      "campaign/fit_pronoun_29/0016.json": "07c24d2fb1b69c157fcfafc9a1c71b28d715708a5a2a12c694d3211d37dbcba3",
+      "campaign/fit_pronoun_29/0024.json": "bf48cd61cda96a8e1b97f0ae3550e6d28ddbd9670415dba7dabfefa2ff40c1a7",
+      "campaign/fit_pronoun_29/0032.json": "759d873966fd87a321064f4da5cbe07699424fbba6cba5e7f1f2ea08e07f0950",
+      "campaign/fit_pronoun_29/0040.json": "975bc0978e21cf1bcf9975cea72aaf608f43a8764f504389d274d5eace0721b2",
+      "campaign/fit_pronoun_29/0048.json": "506affd058e11e9590892dfc191abe047f99dec7a7cdeb4cc22f91ea8516654c",
+      "campaign/fit_pronoun_29/0056.json": "4a6883863104367044b0c1eb6868f19b4ad5751158db283a727bd26e47bdd942",
+      "campaign/fit_pronoun_29/0064.json": "dac7ca6ddf5fc90013db8acf849eeefe7c1845ba630b4a88ca7324605ba9d2d2",
+      "campaign/fit_pronoun_29/0072.json": "bf5116cce4cc335cbbd3f6686683ce93efba30a7f1f44cd356d0ff63a9eb413b",
+      "campaign/fit_pronoun_29/0080.json": "85d329f575162a3c533bdabdd78b042df651fec37d2219f1dab641e94ce55b7b",
+      "campaign/fit_pronoun_29/0088.json": "69e03065e011ef1263904e35673126aa8d4b6a825bb741deda892e68df156d4c",
+      "campaign/fit_pronoun_29/0096.json": "3cb44950fbbc7d64590b3f92050db29121e26cf4a65725f78a46e6b81303d0d7",
+      "campaign/fit_pronoun_29/0104.json": "179da88236ba8218b2a2b2e2078e033651a5b5270aca3eb272e8212d7e0edce0",
+      "campaign/fit_pronoun_29/0112.json": "1c331df34882d828a58ef0018c1fb269e803e83c866be4b0d84fdf4f514ef5b6",
+      "campaign/fit_pronoun_29/0120.json": "ae957b02c34a4306cb5dbe4ded9ec281c8b408a8b8c87ca0f8b8b7bd6714018e",
+      "campaign/fit_sva_17/0000.json": "1c7d197654dda8236df6d28437b46889916f85daa38cd8c7e00306453138f4ed",
+      "campaign/fit_sva_17/0008.json": "f58c2dea0f733b94c34bbe5b6b80762b1fec912080f579009f2ab20eb5624f80",
+      "campaign/fit_sva_17/0016.json": "2913fc4bed78f2959bf400d5b1b081b4960ef10a6860966d5b63017d51eb0ffe",
+      "campaign/fit_sva_17/0024.json": "4500ab034069575a67e90d4e42b35f7e6ba7ab8d370e6a2781ee65fc16b94037",
+      "campaign/fit_sva_17/0032.json": "a250e2cf70c7f900ef71c280fd79478278a16807a6843aecc7067d56bb1000f9",
+      "campaign/fit_sva_17/0040.json": "f52e3effdffbe54f81b52e6f6afc97a2111d956debece5a484b829c918b54cc6",
+      "campaign/fit_sva_17/0048.json": "9f8d308c4cf9fa8383a8e7f84122a9fd30300c1f794e3a98b368d5b9c773e494",
+      "campaign/fit_sva_17/0056.json": "780575ee43c983388d310aba9aa82c34e61bfc0f65224abec1139683a98e0d34",
+      "campaign/fit_sva_17/0064.json": "76e9f67aa06a7a9810e3b2ac633ddcea5a6b964b2cba447256547c1b41140eb5",
+      "campaign/fit_sva_17/0072.json": "09ebca00cbf80c7bdf17ca8fffcf8c958be25f07d54083a615bc089639bf6c09",
+      "campaign/fit_sva_17/0080.json": "66df98db1fa4b796f96c4846585d9d4199732a86a0c6dfe308d54d256961cf74",
+      "campaign/fit_sva_17/0088.json": "8d5be75e66a64096d17c66c63f7e7bcca1401fc222f087573ed42011faa19eaa",
+      "campaign/fit_sva_17/0096.json": "ef7b41898c68279e4c19d105fd0d1192eddc3a2c6224c184f62752391ba4a5d3",
+      "campaign/fit_sva_17/0104.json": "e69b28c01629b617b312c651a19f8dae67a04763452aecfb9c1efa5b32bbf1fd",
+      "campaign/fit_sva_17/0112.json": "190b325c1b8c4b1430506f3ed29d1e712fb99674e6e9087f4e8abb1ddeb835d8",
+      "campaign/fit_sva_17/0120.json": "aa7e785879cfd4f7bd03f1d9233ea6b3425b5e3d47fa8734e4dfe6a720232672",
+      "campaign/fit_sva_22/0000.json": "b04a09c6d8189b15526ed08456b4e0d906ee3e246b633a1927d26859228a8832",
+      "campaign/fit_sva_22/0008.json": "a7a7b5f91c6e2afaa30241ab4f222ec514fba446ed0a8f982a15d2144dee075f",
+      "campaign/fit_sva_22/0016.json": "fa9558085db992a2d55a9740373cc2788c7e679fe27f29bc4b9b559289373ff4",
+      "campaign/fit_sva_22/0024.json": "6a6d5fcca3781c3d5e663d7c0a8e753c197654452dc8aae0be877263ccd21968",
+      "campaign/fit_sva_22/0032.json": "b3e95a40e6a3ee2c6c863b4d5f346c0019fc05922587b7dc0324d6f488032521",
+      "campaign/fit_sva_22/0040.json": "a25d84ea3ebd6c406a4359d141af334e325b07e00c9075637c74338dfa2bb010",
+      "campaign/fit_sva_22/0048.json": "8d9a8680ad30233c56f2c7d5963d56c7be99f9aa9b3cf5e3a523bc79fa1c59e7",
+      "campaign/fit_sva_22/0056.json": "848e00f1218295dcb2eaf93c3278bf43d6051030bfcd283e78c28767a7af7807",
+      "campaign/fit_sva_22/0064.json": "13f24072573c7344cb92d1420bca489b4855ad44c1b6c8e91fc2998023400dfd",
+      "campaign/fit_sva_22/0072.json": "1424fe2ade88b405a0f7c3561157bc16ea466a8ac34f9a636487e58f541c118c",
+      "campaign/fit_sva_22/0080.json": "da4daa5d720d90ece6dd65d9a2a3412d5a7d5a2a75276609c90801e34744a2a6",
+      "campaign/fit_sva_22/0088.json": "2c581b3a7060823687eb4127fb882f864851a144cf84f3657dc89fd5e1d2a7f2",
+      "campaign/fit_sva_22/0096.json": "0a097f81d37265eae4779933ffe4efef0db5cd9378ef1b60a075dc505acd1b3d",
+      "campaign/fit_sva_22/0104.json": "c9f807ec46156613ec9f871939c430f5f02b5fec71022df2801cabbe524460cd",
+      "campaign/fit_sva_22/0112.json": "c44d60046502737122d821223edd54eb4fde18fe2286db9c31b00d2fdb93a983",
+      "campaign/fit_sva_22/0120.json": "c58fad193155d82a128396ce76a0d9f921a9b6d420ede194d69dd6a4900f697c",
+      "campaign/test_timing.json": "37c37b4c8f1a57ec5dfaa3b4bad05dd64eaf5c4cda753cfd927365ffbc066a9d",
+      "gpu_data_audit.json": "4d4c1568e882af375bf158528c7fda6b6c2bd71613f326ba412081a4ff10ef8b",
+      "gpu_data_fit.json": "2517e30b95df9ead091ec5e7b2af43b48c373c4a8a733b91ae4e73f468dbaf0f",
+      "gpu_data_test.json": "0afbf5a8938af16d9426a3a31a866571474234d051229051a73bf3c9d7b81178",
+      "hf_metadata.json": "6ee92a7c5a0e32081b19a82d41a93ac127560ab9e120a2ca11f266a6304cc370",
+      "model/config.json": "ae75620513f4a95fb36bcf6c09eeab02938e58051871cfe47ead2a7e79a43848",
+      "model/model-00001-of-00002.safetensors": "8f5b423a203c41b5655b2e1b4c58be262cb0e403048c8116e100bdac91318320",
+      "model/model-00002-of-00002.safetensors": "d3d22b1ab51a03678f95f7d5e60f703a50e6554e4c731c884fc0fbf05e6e3f47",
+      "model/model.safetensors.index.json": "77f4b67de084c31c7bcd373b039908108eee6c6181607e6d53da730e5f0bc659",
+      "model/tokenizer.json": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+      "model/tokenizer_config.json": "351d94ef392afce9d2f914e31ed283217d6fd9353af9ef0b156eb1925b1e61b9",
+      "plans/RESEARCH_REVIEW_POLICY.md": "3861d3281b7a836573e1c519b46cf4f78ac52058e90304a02e25026222678ff3",
+      "research_checks/__init__.py": "ba6772943ec8209c6b33d2d332ccf48c92db807607443635d4c93d0fdf04dde4",
+      "research_checks/__main__.py": "dc695de063db734c1351fa293dd3911c9a6c17d21f4e1c8a14f158f6cd4f5c66",
+      "research_checks/_worker.py": "dfc057b864e6fe1687d8855d8febbe561f1a9e057326b2d2973cd130b8a7456b",
+      "research_checks/gate.py": "e2487ec274c6d2e39daddc1542d4cce790e0d154637c5acefcbeb86f0dcac523",
+      "research_checks/persistence.py": "95b730c714692c8b269ea177bdcb852dd59e92203648a8abcf705d87be715fde",
+      "research_checks/reachability.py": "0b711f549bff9a14872a70a3c6393b692210e0b5db58770ac118a086300d892d",
+      "tc/layer_22/params.safetensors": "59949de6850b4dda5fb8433f6c59b4794e08be4d6b0fe6542bf33d8090e7ca2a"
+    },
+    "environment": {
+      "executable": "/usr/bin/python3.11",
+      "executable_sha256": "45c68b7ca1e3765a06756734c15af204ca9c0588a3f6d7a6d8bb8ed58e3e2a1a",
+      "python": "3.11.10 (main, Sep  7 2024, 18:35:41) [GCC 11.4.0]",
+      "implementation": "cpython",
+      "prefix": "/usr",
+      "platform": "linux",
+      "machine": "x86_64",
+      "optimize": 0,
+      "flags": {
+        "debug": 0,
+        "inspect": 0,
+        "interactive": 0,
+        "optimize": 0,
+        "dont_write_bytecode": 0,
+        "no_user_site": 0,
+        "no_site": 0,
+        "ignore_environment": 0,
+        "verbose": 0,
+        "bytes_warning": 0,
+        "quiet": 0,
+        "hash_randomization": 1,
+        "isolated": 0,
+        "dev_mode": false,
+        "utf8_mode": 1,
+        "warn_default_encoding": 0,
+        "safe_path": false,
+        "int_max_str_digits": -1
+      },
+      "distributions": [
+        [
+          "Jinja2",
+          "3.1.3"
+        ],
+        [
+          "MarkupSafe",
+          "2.1.5"
+        ],
+        [
+          "PyGObject",
+          "3.42.1"
+        ],
+        [
+          "PyJWT",
+          "2.3.0"
+        ],
+        [
+          "PyYAML",
+          "6.0.2"
+        ],
+        [
+          "Pygments",
+          "2.18.0"
+        ],
+        [
+          "SecretStorage",
+          "3.3.1"
+        ],
+        [
+          "Send2Trash",
+          "1.8.3"
+        ],
+        [
+          "accelerate",
+          "1.9.0"
+        ],
+        [
+          "anyio",
+          "4.6.0"
+        ],
+        [
+          "argon2-cffi",
+          "23.1.0"
+        ],
+        [
+          "argon2-cffi-bindings",
+          "21.2.0"
+        ],
+        [
+          "arrow",
+          "1.3.0"
+        ],
+        [
+          "asttokens",
+          "2.4.1"
+        ],
+        [
+          "async-lru",
+          "2.0.4"
+        ],
+        [
+          "attrs",
+          "24.2.0"
+        ],
+        [
+          "babel",
+          "2.16.0"
+        ],
+        [
+          "beautifulsoup4",
+          "4.12.3"
+        ],
+        [
+          "bleach",
+          "6.1.0"
+        ],
+        [
+          "blinker",
+          "1.4"
+        ],
+        [
+          "certifi",
+          "2024.8.30"
+        ],
+        [
+          "cffi",
+          "1.17.1"
+        ],
+        [
+          "charset-normalizer",
+          "3.3.2"
+        ],
+        [
+          "comm",
+          "0.2.2"
+        ],
+        [
+          "cryptography",
+          "3.4.8"
+        ],
+        [
+          "dbus-python",
+          "1.2.18"
+        ],
+        [
+          "debugpy",
+          "1.8.5"
+        ],
+        [
+          "decorator",
+          "5.1.1"
+        ],
+        [
+          "defusedxml",
+          "0.7.1"
+        ],
+        [
+          "distro",
+          "1.7.0"
+        ],
+        [
+          "entrypoints",
+          "0.4"
+        ],
+        [
+          "executing",
+          "2.1.0"
+        ],
+        [
+          "fastjsonschema",
+          "2.20.0"
+        ],
+        [
+          "filelock",
+          "3.13.1"
+        ],
+        [
+          "fqdn",
+          "1.5.1"
+        ],
+        [
+          "fsspec",
+          "2024.2.0"
+        ],
+        [
+          "h11",
+          "0.14.0"
+        ],
+        [
+          "hf-xet",
+          "1.8.0"
+        ],
+        [
+          "httpcore",
+          "1.0.5"
+        ],
+        [
+          "httplib2",
+          "0.20.2"
+        ],
+        [
+          "httpx",
+          "0.27.2"
+        ],
+        [
+          "huggingface_hub",
+          "0.36.2"
+        ],
+        [
+          "idna",
+          "3.10"
+        ],
+        [
+          "importlib-metadata",
+          "4.6.4"
+        ],
+        [
+          "ipykernel",
+          "6.29.5"
+        ],
+        [
+          "ipython",
+          "8.27.0"
+        ],
+        [
+          "ipython-genutils",
+          "0.2.0"
+        ],
+        [
+          "ipywidgets",
+          "8.1.5"
+        ],
+        [
+          "isoduration",
+          "20.11.0"
+        ],
+        [
+          "jedi",
+          "0.19.1"
+        ],
+        [
+          "jeepney",
+          "0.7.1"
+        ],
+        [
+          "json5",
+          "0.9.25"
+        ],
+        [
+          "jsonpointer",
+          "3.0.0"
+        ],
+        [
+          "jsonschema",
+          "4.23.0"
+        ],
+        [
+          "jsonschema-specifications",
+          "2023.12.1"
+        ],
+        [
+          "jupyter-archive",
+          "3.4.0"
+        ],
+        [
+          "jupyter-events",
+          "0.10.0"
+        ],
+        [
+          "jupyter-highlight-selected-word",
+          "0.2.0"
+        ],
+        [
+          "jupyter-lsp",
+          "2.2.5"
+        ],
+        [
+          "jupyter_client",
+          "7.4.9"
+        ],
+        [
+          "jupyter_contrib_core",
+          "0.4.2"
+        ],
+        [
+          "jupyter_contrib_nbextensions",
+          "0.7.0"
+        ],
+        [
+          "jupyter_core",
+          "5.7.2"
+        ],
+        [
+          "jupyter_nbextensions_configurator",
+          "0.6.4"
+        ],
+        [
+          "jupyter_server",
+          "2.14.2"
+        ],
+        [
+          "jupyter_server_terminals",
+          "0.5.3"
+        ],
+        [
+          "jupyterlab",
+          "4.2.5"
+        ],
+        [
+          "jupyterlab_pygments",
+          "0.3.0"
+        ],
+        [
+          "jupyterlab_server",
+          "2.27.3"
+        ],
+        [
+          "jupyterlab_widgets",
+          "3.0.13"
+        ],
+        [
+          "keyring",
+          "23.5.0"
+        ],
+        [
+          "launchpadlib",
+          "1.10.16"
+        ],
+        [
+          "lazr.restfulclient",
+          "0.14.4"
+        ],
+        [
+          "lazr.uri",
+          "1.0.6"
+        ],
+        [
+          "lxml",
+          "5.3.0"
+        ],
+        [
+          "matplotlib-inline",
+          "0.1.7"
+        ],
+        [
+          "mistune",
+          "3.0.2"
+        ],
+        [
+          "more-itertools",
+          "8.10.0"
+        ],
+        [
+          "mpmath",
+          "1.3.0"
+        ],
+        [
+          "nbclassic",
+          "1.1.0"
+        ],
+        [
+          "nbclient",
+          "0.10.0"
+        ],
+        [
+          "nbconvert",
+          "7.16.4"
+        ],
+        [
+          "nbformat",
+          "5.10.4"
+        ],
+        [
+          "nest-asyncio",
+          "1.6.0"
+        ],
+        [
+          "networkx",
+          "3.2.1"
+        ],
+        [
+          "notebook",
+          "6.5.5"
+        ],
+        [
+          "notebook_shim",
+          "0.2.4"
+        ],
+        [
+          "numpy",
+          "1.26.3"
+        ],
+        [
+          "nvidia-cublas-cu12",
+          "12.4.2.65"
+        ],
+        [
+          "nvidia-cuda-cupti-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-cuda-nvrtc-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-cuda-runtime-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-cudnn-cu12",
+          "9.1.0.70"
+        ],
+        [
+          "nvidia-cufft-cu12",
+          "11.2.0.44"
+        ],
+        [
+          "nvidia-curand-cu12",
+          "10.3.5.119"
+        ],
+        [
+          "nvidia-cusolver-cu12",
+          "11.6.0.99"
+        ],
+        [
+          "nvidia-cusparse-cu12",
+          "12.3.0.142"
+        ],
+        [
+          "nvidia-nccl-cu12",
+          "2.20.5"
+        ],
+        [
+          "nvidia-nvjitlink-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-nvtx-cu12",
+          "12.4.99"
+        ],
+        [
+          "oauthlib",
+          "3.2.0"
+        ],
+        [
+          "overrides",
+          "7.7.0"
+        ],
+        [
+          "packaging",
+          "24.1"
+        ],
+        [
+          "pandocfilters",
+          "1.5.1"
+        ],
+        [
+          "parso",
+          "0.8.4"
+        ],
+        [
+          "pexpect",
+          "4.9.0"
+        ],
+        [
+          "pillow",
+          "10.2.0"
+        ],
+        [
+          "pip",
+          "24.2"
+        ],
+        [
+          "platformdirs",
+          "4.3.6"
+        ],
+        [
+          "prometheus_client",
+          "0.21.0"
+        ],
+        [
+          "prompt_toolkit",
+          "3.0.47"
+        ],
+        [
+          "psutil",
+          "6.0.0"
+        ],
+        [
+          "ptyprocess",
+          "0.7.0"
+        ],
+        [
+          "pure_eval",
+          "0.2.3"
+        ],
+        [
+          "pycparser",
+          "2.22"
+        ],
+        [
+          "pyparsing",
+          "2.4.7"
+        ],
+        [
+          "python-apt",
+          "2.4.0+ubuntu4"
+        ],
+        [
+          "python-dateutil",
+          "2.9.0.post0"
+        ],
+        [
+          "python-json-logger",
+          "2.0.7"
+        ],
+        [
+          "pyzmq",
+          "24.0.1"
+        ],
+        [
+          "referencing",
+          "0.35.1"
+        ],
+        [
+          "regex",
+          "2026.11.25"
+        ],
+        [
+          "requests",
+          "2.32.3"
+        ],
+        [
+          "rfc3339-validator",
+          "0.1.4"
+        ],
+        [
+          "rfc3986-validator",
+          "0.1.1"
+        ],
+        [
+          "rpds-py",
+          "0.20.0"
+        ],
+        [
+          "safetensors",
+          "0.5.3"
+        ],
+        [
+          "setuptools",
+          "75.1.0"
+        ],
+        [
+          "six",
+          "1.16.0"
+        ],
+        [
+          "sniffio",
+          "1.3.1"
+        ],
+        [
+          "soupsieve",
+          "2.6"
+        ],
+        [
+          "stack-data",
+          "0.6.3"
+        ],
+        [
+          "sympy",
+          "1.12"
+        ],
+        [
+          "terminado",
+          "0.18.1"
+        ],
+        [
+          "tinycss2",
+          "1.3.0"
+        ],
+        [
+          "tokenizers",
+          "0.21.4"
+        ],
+        [
+          "torch",
+          "2.4.1+cu124"
+        ],
+        [
+          "torchaudio",
+          "2.4.1+cu124"
+        ],
+        [
+          "torchvision",
+          "0.19.1+cu124"
+        ],
+        [
+          "tornado",
+          "6.4.1"
+        ],
+        [
+          "tqdm",
+          "4.70.1"
+        ],
+        [
+          "traitlets",
+          "5.14.3"
+        ],
+        [
+          "transformers",
+          "4.53.3"
+        ],
+        [
+          "triton",
+          "3.0.0"
+        ],
+        [
+          "types-python-dateutil",
+          "2.9.0.20240906"
+        ],
+        [
+          "typing_extensions",
+          "4.9.0"
+        ],
+        [
+          "uri-template",
+          "1.3.0"
+        ],
+        [
+          "urllib3",
+          "2.2.3"
+        ],
+        [
+          "wadllib",
+          "1.3.6"
+        ],
+        [
+          "wcwidth",
+          "0.2.13"
+        ],
+        [
+          "webcolors",
+          "24.8.0"
+        ],
+        [
+          "webencodings",
+          "0.5.1"
+        ],
+        [
+          "websocket-client",
+          "1.8.0"
+        ],
+        [
+          "wheel",
+          "0.44.0"
+        ],
+        [
+          "widgetsnbextension",
+          "4.0.13"
+        ],
+        [
+          "zipp",
+          "1.0.0"
+        ]
+      ]
+    },
+    "preflight": {
+      "ok": true,
+      "checks": [
+        {
+          "id": "data",
+          "ok": true,
+          "actual": {
+            "capital": 22,
+            "sva": 22
+          },
+          "expected": {
+            "capital": 22,
+            "sva": 22
+          }
+        },
+        {
+          "id": "hooks",
+          "ok": true,
+          "actual": {
+            "capital": 22,
+            "sva": 22
+          },
+          "expected": {
+            "capital": 22,
+            "sva": 22
+          }
+        },
+        {
+          "id": "pilot",
+          "ok": true,
+          "actual": 233.31385751173366,
+          "expected": 10800
+        },
+        {
+          "id": "accounting",
+          "ok": true,
+          "actual": 3456,
+          "expected": 3456
+        },
+        {
+          "id": "restart",
+          "ok": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "id": "scheduled_forward",
+          "ok": true,
+          "actual": 3456,
+          "expected_maximum": 3456
+        },
+        {
+          "id": "scheduled_backward",
+          "ok": true,
+          "actual": 0,
+          "expected_maximum": 0
+        }
+      ]
+    }
+  },
+  "snapshot_sha256": "03988ee4c0da1433dc4a210c3eda9eed662dbbc22adc21dea79babea695608fa",
+  "created_utc": "2026-11-28T05:31:52.776764+00:00"
+}

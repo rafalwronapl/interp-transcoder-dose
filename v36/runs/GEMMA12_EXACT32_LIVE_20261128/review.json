@@ -1,0 +1,38 @@
+{
+    "schema_version":  1,
+    "snapshot_sha256":  "19d639725ecbee263873c3e9616621c6eb2f541c384bcfd33dd4e333c94bf14c",
+    "reviewer_id":  "/root/astra_gemma12_live",
+    "independent":  true,
+    "verdict":  "approved",
+    "topics_checked":  [
+                           "design",
+                           "implementation",
+                           "data",
+                           "cost",
+                           "claims"
+                       ],
+    "findings":  [
+                     {
+                         "status":  "resolved",
+                         "evidence":  "Recomputed the RunPod snapshot digest and checked all locally mirrored code and admission file hashes. The shard manifest matches the pinned HF shard hashes.",
+                         "resolution":  "The launcher rechecks the actual host before measurement.",
+                         "id":  "identity",
+                         "severity":  "low"
+                     },
+                     {
+                         "status":  "resolved",
+                         "evidence":  "The 256 reference rows exactly match the 12B historical L31 SVA TEST records at dose .05 on native, TC, Taylor, IG4 and IG8. All 32 blocks have eight rows.",
+                         "resolution":  "Per-record historical native replay is checked before committing the batch.",
+                         "id":  "reference",
+                         "severity":  "low"
+                     },
+                     {
+                         "status":  "accepted",
+                         "evidence":  "32 batches with clean, donor, native and exact32, giving 128 uninterrupted native model forwards. Census counts prior invocations separately.",
+                         "resolution":  "Approve this clean invocation. If a batch is interrupted, reconcile its ledger and obtain a retry budget where needed before relaunch.",
+                         "id":  "accounting",
+                         "severity":  "low"
+                     }
+                 ],
+    "limitations":  "One historically selected 12B cell at one dose. The control measures the FP32 branch difference after BF16 reinjection through the native downstream, with paired block resampling. RMS components are not additive. Review verified the host manifest against expected hashes and did not independently stream remote shard bytes or execute GPU forwards."
+}

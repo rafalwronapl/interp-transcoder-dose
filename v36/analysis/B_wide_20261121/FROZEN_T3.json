@@ -1,0 +1,20 @@
+{
+ "name": "B_wide_T3",
+ "frozen": "2026-11-23 21:01:36",
+ "commit": "ec145bca84af6f3823eaed96ed4c9c181b6f4867",
+ "tag": "freeze/B_wide_T3/20261123",
+ "label": "TEST",
+ "files": [
+  "analysis/B_wide_20261121/tier3.py",
+  "analysis/B_wide_20261121/ANEKS_TIER3_20261123.md"
+ ],
+ "imports_frozen": [
+  "analysis/B_wide_20261121/run.py",
+  "analysis/ext_B_20261119/run.py",
+  "analysis/ext_B_20261119/extlib.py"
+ ],
+ "review": "analysis/B_wide_20261121/RECENZJA_T3_FABLE.md (Fable: PO_POPRAWKACH -> GOTOWE_DO_ZAMROŻENIA)",
+ "not_frozen": [
+  "tools/waiter_bwide3.py"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "data": "2026-11-25",
+ "autor": "Claude (Opus 5.5), przed selekcja i przed jakimkolwiek pomiarem B-WIDE2",
+ "podstawa": "B-WIDE: 12/28 testowalnych w warstwach z gory, T3 z selekcja FIT 6/8; tu selekcja tylko z reagujacych + dobor do 18",
+ "n_testowalne": {"punkt": 15, "przedzial_80": [11, 19]},
+ "n_zaplanowane_N": {"punkt": 21, "przedzial_80": [20, 24]},
+ "procent_punkt_i_przedzial_80": {
+  "R": [85, 65, 100],
+  "U": [85, 65, 100],
+  "UT": [75, 50, 95],
+  "P": [50, 25, 75],
+  "small_Taylor_lt_TC_c005": [100, 90, 100],
+  "full_TC_lt_Taylor_c1": [88, 70, 100],
+  "ridge_lt_TC_c1": [35, 10, 60]
+ },
+ "werdykty_prognozowane": {"H-R": "WSPARTE (p=0.75)", "H-U": "WSPARTE (p=0.75)", "H-UT": "WSPARTE (p=0.5)", "H-P": "NIEROZSTRZYGNIETE (p=0.7)"},
+ "domykajacy_llama": {"R_TAK_4_z_4": 0.75, "blad_TC_c005_nizszy_niz_w_T3_w_co_najmniej_3_z_4": 0.6},
+ "najslabsze_ogniwo": "ioi i sva w Gemma-3 (malo kandydatow, slaby sygnal) i Qwen ioi (TC bezuzyteczny na L22) — przegrane UT w takich komorkach"
+}

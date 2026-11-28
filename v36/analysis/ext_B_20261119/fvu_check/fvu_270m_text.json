@@ -1,0 +1,17 @@
+{
+ "model": "gemma-3-270m",
+ "L": 15,
+ "n_tokens": 101,
+ "n_dead_gain": 1,
+ "fvu": {
+  "with_gain": {
+   "centered_global": 0.17210452258586884,
+   "uncentered": 0.14493688941001892
+  },
+  "no_gain": {
+   "centered_global": 9.84360122680664,
+   "uncentered": 8.289735794067383
+  }
+ },
+ "gate": 0.65
+}

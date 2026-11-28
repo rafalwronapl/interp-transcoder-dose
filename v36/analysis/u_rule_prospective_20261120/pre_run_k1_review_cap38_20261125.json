@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "snapshot_sha256": "6b88fb794df30d5df71a09e336c5fe23068c700ef35e5217b729a39c08bfe128",
+  "reviewer_id": "/root/k1_gate",
+  "independent": true,
+  "verdict": "approved",
+  "topics_checked": [
+    "design",
+    "implementation",
+    "data",
+    "cost",
+    "claims"
+  ],
+  "findings": [
+    {
+      "id": "K1-FREEZE-ORDER",
+      "severity": "high",
+      "status": "resolved",
+      "evidence": "The earlier waiter ignored Git failures and could score if only the local freeze record existed. The reviewed waiter checks the SHA-256 against both the working prediction and the Git tag, and compares the tagged freeze record.",
+      "resolution": "Independently exercised the reviewed waiter in temporary Git repositories. Fresh commit and tag, interruption before the tag, preservation of unrelated staged changes, and rejection of a tampered prediction all passed."
+    },
+    {
+      "id": "K1-EXPOSURE",
+      "severity": "medium",
+      "status": "accepted",
+      "evidence": "The predictor and U1 annex tags are dated 2026-11-20 17:51 and 18:06 CET. EXT-B completed on 2026-11-22 at 12:43 CET, before K1 predictions were materialized. The frozen predictor uses native FIT and TEST inputs and skips evaluation of method-specific readout harm.",
+      "resolution": "Interpret the result as a prospectively specified, code-frozen rule against a readout outcome already available when predictions were produced. The waiter records that timing and prevents scientific changes to the frozen rule."
+    },
+    {
+      "id": "K1-TIME",
+      "severity": "low",
+      "status": "accepted",
+      "evidence": "The preflight estimate is 1296.42 s from inherited EXT-B primitives with a reserve of 300 s. An independent two-thread synthetic exact-shape benchmark took about 41 s for SVD, all ridge operations and Haar projections.",
+      "resolution": "The expected prediction-only run is below 30 minutes. Actual model wall time and host contention remain unmeasured for this K1 run."
+    },
+    {
+      "id": "K1-RESULT-CHECK",
+      "severity": "low",
+      "status": "accepted",
+      "evidence": "The frozen scorer saves vector-MSE values from both K1 and EXT-B. It does not itself emit the preregistered >1% difference flag.",
+      "resolution": "During result review, recompute the relative differences from the saved values and flag any >1%. Apply the U1 advantage condition and keep the six dependent doses scoped to one readout on one checkpoint."
+    }
+  ],
+  "limitations": "Independent checks used the actual local tokenizer and reproduced the disjoint 32 FIT and 64 TEST blocks, with matching last-token IDs on all 384 pairs and readout IDs 1284/693. The synthetic frozen-predictor/worker integration reproduced the cold 105 forward-unit cap and the resumed count with identical predictions except elapsed time. The frozen scorer self-test passed. I did not execute model forwards or inspect EXT-B outcome values. Real hook evidence is inherited from EXT-B at the same model/site, and this receipt authorizes K1 execution only."
+}

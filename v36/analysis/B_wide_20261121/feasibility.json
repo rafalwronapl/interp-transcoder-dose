@@ -1,0 +1,44 @@
+{
+ "LISTOPAD (v21)": {
+  "cells": 20,
+  "dose_points": 120,
+  "eta_h": 9.28,
+  "eta_h_bez_nulli": 5.33,
+  "eta_x1_5": 13.93,
+  "per_model_h": {
+   "gemma-3-270m": 0.24,
+   "gemma-2-2b": 6.87,
+   "gemma-3-1b": 2.18
+  }
+ },
+ "POZNIEJ (warstwy)": {
+  "cells": 50,
+  "dose_points": 300,
+  "eta_h": 18.15,
+  "eta_h_bez_nulli": 10.44,
+  "eta_x1_5": 27.22,
+  "per_model_h": {
+   "gemma-3-270m": 1.18,
+   "gemma-2-2b": 12.88,
+   "gemma-3-1b": 4.08
+  }
+ },
+ "s_per_32": {
+  "gemma-3-270m": [
+   3.379,
+   0.42,
+   0.163
+  ],
+  "gemma-2-2b": [
+   61.651,
+   1.336,
+   2.586
+  ],
+  "gemma-3-1b": [
+   18.108,
+   0.82,
+   0.807
+  ]
+ },
+ "uwaga": "gemma-3-1b interpolowane; pilot pilot_gate.py obowiazkowy"
+}

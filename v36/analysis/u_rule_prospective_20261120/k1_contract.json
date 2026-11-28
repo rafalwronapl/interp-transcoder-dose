@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "U_RULE_K1_GEMMA2",
+  "kind": "experiment",
+  "primary_agent": "/root",
+  "purpose": "Predict the best readout method at six doses without readout labels, using the frozen vector-FIT rule.",
+  "tracked_files": [
+    "analysis/u_rule_prospective_20261120/PREREG.md",
+    "analysis/u_rule_prospective_20261120/FROZEN.json",
+    "analysis/u_rule_prospective_20261120/ANEKS_U1.md",
+    "analysis/u_rule_prospective_20261120/predict.py",
+    "analysis/u_rule_prospective_20261120/score.py",
+    "analysis/u_rule_prospective_20261120/k1_worker.py",
+    "analysis/u_rule_prospective_20261120/prepare_k1.py",
+    "analysis/ext_B_20261119/run.py",
+    "analysis/ext_B_20261119/extlib.py",
+    "analysis/ext_B_20261119/FROZEN.json",
+    "analysis/ext_B_20261119/REVIEW_OPUS_R2.md",
+    "analysis/ext_B_20261119/pilot_gemma-2-2b.json",
+    "analysis/ext_B_20261119/result_gemma-2-2b.json",
+    "models/gemma_scope/gemma-2-2b/layer_22/width_16k/average_l0_68/params.npz",
+    "analysis/cheap_tests_20261118/common.py",
+    "tools/waiter_u_rule.py",
+    "analysis/ext_chain_20261119/B_gemma2_DONE",
+    "analysis/AB_confirmatory_execution_20261101/corpus/qualified_pools_v1.json",
+    "analysis/AB_confirmatory_execution_20261101/corpus/corpus_v1.json",
+    "models/gemma-2-2b/config.json",
+    "models/gemma-2-2b/generation_config.json",
+    "models/gemma-2-2b/model.safetensors.index.json",
+    "models/gemma-2-2b/special_tokens_map.json",
+    "models/gemma-2-2b/tokenizer.json",
+    "models/gemma-2-2b/tokenizer.model",
+    "models/gemma-2-2b/tokenizer_config.json",
+    "models/gemma-2-2b/DOWNLOAD_PROVENANCE.json"
+  ],
+  "tracked_trees": [],
+  "input_manifests": [
+    "analysis/u_rule_prospective_20261120/k1_weights.json"
+  ],
+  "circuits": [],
+  "gates": [
+    {
+      "id": "hooks",
+      "category": "hooks",
+      "evidence": "analysis/u_rule_prospective_20261120/k1_evidence.json",
+      "pointer": "/hooks/equiv_insert_vs_zpatch",
+      "op": "le",
+      "expected": 0.0001,
+      "reason": "Inherited EXT-B hook equivalence at Gemma-2 L22."
+    },
+    {
+      "id": "data",
+      "category": "data",
+      "evidence": "analysis/u_rule_prospective_20261120/k1_evidence.json",
+      "pointer": "/data/tokenizer_ok",
+      "op": "eq",
+      "expected": true,
+      "reason": "Local tokenizer and disjoint FIT/TEST checked."
+    },
+    {
+      "id": "pilot",
+      "category": "pilot",
+      "evidence": "analysis/u_rule_prospective_20261120/k1_evidence.json",
+      "pointer": "/pilot/projected_s",
+      "op": "le",
+      "expected": 1800,
+      "reason": "Prediction-only scope estimated below 30 minutes from EXT-B primitives."
+    },
+    {
+      "id": "accounting",
+      "category": "accounting",
+      "evidence": "analysis/u_rule_prospective_20261120/k1_evidence.json",
+      "pointer": "/accounting/forward_cap",
+      "op": "eq",
+      "expected": 107,
+      "reason": "Worker logs all calls against explicit caps."
+    },
+    {
+      "id": "restart",
+      "category": "restart",
+      "evidence": "analysis/u_rule_prospective_20261120/k1_evidence.json",
+      "pointer": "/restart/checkpoint_and_cap_selftest_ok",
+      "op": "eq",
+      "expected": true,
+      "reason": "Atomic capture checkpoints bound to reviewed inputs."
+    }
+  ],
+  "structural_scope": "No reduced circuit. K1 extracts L22 pre-FFN activation, predicts native post-FFN changes, and later scores against a separately frozen EXT-B outcome.",
+  "entrypoint": {
+    "module": "analysis.u_rule_prospective_20261120.k1_worker",
+    "args": []
+  },
+  "schedule": "analysis/u_rule_prospective_20261120/k1_schedule.json",
+  "budget": {
+    "forward": 107,
+    "backward": 0
+  }
+}

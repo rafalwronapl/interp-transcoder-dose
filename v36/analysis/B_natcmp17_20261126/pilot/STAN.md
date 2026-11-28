@@ -1,0 +1,2 @@
+- 26.11 18:14 pilot_gate[B_natcmp17]: PILOT_OVER — pilot in-run: 305.0 s/jedn, pozostało 102, ETA 8.64 h vs limit 5.5 h ×1.5 = 8.25 h. Pełny bieg NIE uruchomiony/zatrzymany; decyzja C (aneks: skrócenie albo zgoda na dłuższy bieg). Kolejka idzie dalej.
+- 26.11 20:23 pilot_gate[B_natcmp17]: PASS — pilot in-run: 370.0 s/jedn, pozostało 96, ETA 9.87 h vs limit 9.0 h ×1.5 = 13.50 h

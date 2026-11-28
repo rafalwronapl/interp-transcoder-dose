@@ -1,0 +1,116 @@
+[
+  {
+    "size": "12",
+    "layer": 24,
+    "config_url": "https://huggingface.co/google/gemma-scope-2-12b-pt/resolve/bbabd1e4a3964914f5bf0f5f99b56c2a2da09802/transcoder/layer_24_width_16k_l0_medium/config.json",
+    "config_sha256": "5ad9666be4598ab78f30396452beda4caefc7622f0da0b5c8741c707e5736674",
+    "config": {
+      "hf_hook_point_in": "model.layers.24.pre_feedforward_layernorm.output",
+      "hf_hook_point_out": "model.layers.24.post_feedforward_layernorm.output",
+      "width": 16384,
+      "model_name": "google/gemma-3-12b-pt",
+      "architecture": "jump_relu",
+      "l0": 60,
+      "affine_connection": false,
+      "type": "transcoder"
+    },
+    "params_path": "transcoder/layer_24_width_16k_l0_medium/params.safetensors",
+    "params_lfs_sha256": "49a63097c3fa053c51ebb8ab937cd849273ff4108c5cc865bc09a7a41a9c17ca",
+    "params_bytes": 503463296
+  },
+  {
+    "size": "12",
+    "layer": 31,
+    "config_url": "https://huggingface.co/google/gemma-scope-2-12b-pt/resolve/bbabd1e4a3964914f5bf0f5f99b56c2a2da09802/transcoder/layer_31_width_16k_l0_medium/config.json",
+    "config_sha256": "78ce3a0fc51574f031b9663d701a0a79d65979180650bd62b0a6c9f42620a390",
+    "config": {
+      "hf_hook_point_in": "model.layers.31.pre_feedforward_layernorm.output",
+      "hf_hook_point_out": "model.layers.31.post_feedforward_layernorm.output",
+      "width": 16384,
+      "model_name": "google/gemma-3-12b-pt",
+      "architecture": "jump_relu",
+      "l0": 60,
+      "affine_connection": false,
+      "type": "transcoder"
+    },
+    "params_path": "transcoder/layer_31_width_16k_l0_medium/params.safetensors",
+    "params_lfs_sha256": "e1ccf50343f97f8de27d643237e1b26e787f05a4ae19a381c04763f3889c71fb",
+    "params_bytes": 503463296
+  },
+  {
+    "size": "12",
+    "layer": 41,
+    "config_url": "https://huggingface.co/google/gemma-scope-2-12b-pt/resolve/bbabd1e4a3964914f5bf0f5f99b56c2a2da09802/transcoder/layer_41_width_16k_l0_medium/config.json",
+    "config_sha256": "d6779da6ffe63a7a94ca6bf2a66a9fcda817127bb2c09e65ea9f72524893cec9",
+    "config": {
+      "hf_hook_point_in": "model.layers.41.pre_feedforward_layernorm.output",
+      "hf_hook_point_out": "model.layers.41.post_feedforward_layernorm.output",
+      "width": 16384,
+      "model_name": "google/gemma-3-12b-pt",
+      "architecture": "jump_relu",
+      "l0": 60,
+      "affine_connection": false,
+      "type": "transcoder"
+    },
+    "params_path": "transcoder/layer_41_width_16k_l0_medium/params.safetensors",
+    "params_lfs_sha256": "50a9321ececc9e97f3e5712df4efebe6af609a6e2f5abc0c49821244b9f966f3",
+    "params_bytes": 503463296
+  },
+  {
+    "size": "27",
+    "layer": 31,
+    "config_url": "https://huggingface.co/google/gemma-scope-2-27b-pt/resolve/5bf702afc144f3ba57b65bb3f76b12616385a213/transcoder/layer_31_width_16k_l0_medium/config.json",
+    "config_sha256": "0601facd14e636ca2d2d35fd944aba6fb704d412ec2a6540d53defd701b70b57",
+    "config": {
+      "hf_hook_point_in": "model.layers.31.pre_feedforward_layernorm.output",
+      "hf_hook_point_out": "model.layers.31.post_feedforward_layernorm.output",
+      "width": 16384,
+      "model_name": "google/gemma-3-27b-pt",
+      "architecture": "jump_relu",
+      "l0": 60,
+      "affine_connection": false,
+      "type": "transcoder"
+    },
+    "params_path": "transcoder/layer_31_width_16k_l0_medium/params.safetensors",
+    "params_lfs_sha256": "c6f4af743bfbf76bf1a878df3321981d12959e68ddba044404f9a3748fc9dd33",
+    "params_bytes": 704796032
+  },
+  {
+    "size": "27",
+    "layer": 40,
+    "config_url": "https://huggingface.co/google/gemma-scope-2-27b-pt/resolve/5bf702afc144f3ba57b65bb3f76b12616385a213/transcoder/layer_40_width_16k_l0_medium/config.json",
+    "config_sha256": "fe5886da91440a3bbf227e8d35faac3f6a6b5b8968ca631496e496ab1e94c8f3",
+    "config": {
+      "hf_hook_point_in": "model.layers.40.pre_feedforward_layernorm.output",
+      "hf_hook_point_out": "model.layers.40.post_feedforward_layernorm.output",
+      "width": 16384,
+      "model_name": "google/gemma-3-27b-pt",
+      "architecture": "jump_relu",
+      "l0": 60,
+      "affine_connection": false,
+      "type": "transcoder"
+    },
+    "params_path": "transcoder/layer_40_width_16k_l0_medium/params.safetensors",
+    "params_lfs_sha256": "9d0cc350864bd890c6e963b55cc20dc745151ad0c44379bd31a2a5be736afdb5",
+    "params_bytes": 704796032
+  },
+  {
+    "size": "27",
+    "layer": 53,
+    "config_url": "https://huggingface.co/google/gemma-scope-2-27b-pt/resolve/5bf702afc144f3ba57b65bb3f76b12616385a213/transcoder/layer_53_width_16k_l0_medium/config.json",
+    "config_sha256": "047790ed01712a0f6156f0ee50373d53819b6ebda2e99414fe57af764e60f57d",
+    "config": {
+      "hf_hook_point_in": "model.layers.53.pre_feedforward_layernorm.output",
+      "hf_hook_point_out": "model.layers.53.post_feedforward_layernorm.output",
+      "width": 16384,
+      "model_name": "google/gemma-3-27b-pt",
+      "architecture": "jump_relu",
+      "l0": 60,
+      "affine_connection": false,
+      "type": "transcoder"
+    },
+    "params_path": "transcoder/layer_53_width_16k_l0_medium/params.safetensors",
+    "params_lfs_sha256": "2ca05bc1d4edf52337b30fec86ccd4cce5c6e3da062eb4e885ae8d180414e1ab",
+    "params_bytes": 704796032
+  }
+]

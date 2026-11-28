@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "snapshot_sha256": "e550ea193a47247df329d815c51abc82879420e59db79de4d1478c3941307c42",
+  "reviewer_id": "/root/gemma12_test_admission",
+  "independent": true,
+  "verdict": "approved",
+  "topics_checked": [
+    "design",
+    "implementation",
+    "data",
+    "cost",
+    "claims"
+  ],
+  "findings": [
+    {
+      "id": "scope_and_prior_exposure",
+      "severity": "medium",
+      "status": "accepted",
+      "evidence": "SVA TEST has 256 records in 32 blocks. SVA FIT has 128 records in 16 blocks. Their block IDs, lexical nouns, recipient and donor texts, and record IDs are disjoint. The exact manifests were already used for Gemma 4B. Twenty-seven of the 32 SVA TEST blocks occurred in earlier B work and the 4B TEST outcome was available before this execution snapshot. I found no independent timestamped evidence that every 12B reporting rule was frozen before seeing 4B TEST.",
+      "resolution": "The selected 12B SVA L31 reserve follows the documented layer order and is the sole FIT-qualified cell. Preserve the common manifest and fixed contrasts. Interpret the result descriptively for this checkpoint, layer and readout, with the historical exposure stated and no claim of independent cross-size replication or causal size effect."
+    },
+    {
+      "id": "bf16_precision",
+      "severity": "medium",
+      "status": "accepted",
+      "evidence": "The matched full-predictor pilot recovered nonzero c=.05 shifts in 24/24 FIT records, median 0.023886 logit, and its exact replay checks passed. The reported relative L2 deviations include 7.0-7.7% from BF16 rounding of the intended step and 18.9-25.8% between local FP32 and native BF16 deltas.",
+      "resolution": "Keep the frozen native BF16 target, exact replay checks, and the 0.80 accuracy and 0.5-logit median TEST gate. Report the numerical comparison within this implementation and address these discrepancies when interpreting low-dose contrasts."
+    },
+    {
+      "id": "runtime_and_restart",
+      "severity": "low",
+      "status": "accepted",
+      "evidence": "The observed cold estimate is 175.886 seconds against a 16200-second ETA gate. The fixed schedule contains exactly 128 ridge and 1600 TEST native calls. The worker enforces its phase counts and records native entries. The synthetic restart passes when preserving a completed atomic batch and rejects a mismatched identity. A repeated invocation after an incomplete batch can add genuine calls.",
+      "resolution": "Use the canonical launcher with the 10800-second process-group timeout, pinned PYTHONPATH and a serialized run. Keep the append-only call journal and distinguish cold planned calls from actual calls across attempts."
+    }
+  ],
+  "limitations": "Pre-run only. Independently recomputed the Linux snapshot payload digest, verified 36 mapped local artifact hashes, and matched the 12 remote asset digests to the input manifest, with shard and L31 TC digests also checked against pinned metadata. Matched the exact entrypoint, verified all 1728 ordered unique schedule entries, independently checked FIT/TEST separation and pilot journal, and inspected the native-model census, the restart fixture and cached ridge validation. I did not run GPU inference, open TEST outputs, or independently read the remote weight bytes."
+}

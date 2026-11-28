@@ -1,0 +1,902 @@
+{
+  "payload": {
+    "schema_version": 1,
+    "contract": "admission_27b/contract.json",
+    "phase": "pre_run",
+    "primary_agent": "/root",
+    "files": {
+      "AGENTS.md": "3e8ecba12de16249642e560a724282ae5233480946d6085d60b4e05a92bdf5bd",
+      "admission_27b/contract.json": "7772e51d316e760476b64fd7064360c13d90d983d1b1c4356e5806460e6e49e4",
+      "admission_27b/evidence.json": "718d2166d6d19617f303d9eeb57f9781ac5876992fbab70cd45d2c6f68fa86c5",
+      "admission_27b/inputs.json": "d95b90b4a1a53366bf9b023b870d5c50c2ed50722fc8728fe5e162c1249a1613",
+      "admission_27b/schedule.json": "a7a20094c177d48133efd214b11a81fe9cb7c006df716bc053b018dc07077d72",
+      "analysis/B_large_gemma_plan/PLAN_27B.md": "a1709598e070d07f2efd7d4c0d6c2256ee2edb60ed12e9811984b263aaee5b01",
+      "analysis/B_large_gemma_plan/PREREG_DRAFT.md": "d990070a4aaa0b0037cc9bbc5bc4de4251aff2014a0b1769eba8cb0431346489",
+      "analysis/B_large_gemma_plan/RUNPOD_27B.md": "ddd99f2081c4c3aa0f2d6c79c7e1bb31a49b394408f6085175fd470ab5123487",
+      "analysis/B_large_gemma_plan/atlas_12b_27b_metadata.json": "b84470ac21de01e89059986195ec8aabd8dde4ef4cc59319d8c59f2bbbed64f6",
+      "analysis/B_large_gemma_plan/gpu_admit.py": "3c46ee42e97b3739b7301ac1ed5850afedd841e2efa767172bd59a5d957318e7",
+      "analysis/B_large_gemma_plan/gpu_admit_27b.py": "3317e3bff577c00bd09003bba5d3879de64a40ee484444523daa16397f7d611e",
+      "analysis/B_large_gemma_plan/gpu_campaign.py": "ea51e125d4ebff0ca326b9bc5c682ec38e8f60b0475a3e96771d375a9326cb6f",
+      "analysis/B_large_gemma_plan/gpu_campaign_27b.py": "4a1b8007e46cfb8709303dc8bb986f4ed1227dc7e8ad5fdf4f5749247bba81e6",
+      "analysis/B_large_gemma_plan/gpu_campaign_test.py": "23011a1d8b69b84196f3733a51801f5ca9a5463b3ef8fda34423d53ce19c68b7",
+      "analysis/B_large_gemma_plan/gpu_data_audit.json": "4d4c1568e882af375bf158528c7fda6b6c2bd71613f326ba412081a4ff10ef8b",
+      "analysis/B_large_gemma_plan/gpu_data_fit.json": "2517e30b95df9ead091ec5e7b2af43b48c373c4a8a733b91ae4e73f468dbaf0f",
+      "analysis/B_large_gemma_plan/gpu_data_test.json": "0afbf5a8938af16d9426a3a31a866571474234d051229051a73bf3c9d7b81178",
+      "analysis/B_large_gemma_plan/gpu_pilot_12b.py": "7c420c6dea53bc26a09eb70d029d1b939456e6db110e3cd02f221aa6a1d95129",
+      "analysis/B_large_gemma_plan/hf_metadata.json": "6ee92a7c5a0e32081b19a82d41a93ac127560ab9e120a2ca11f266a6304cc370",
+      "analysis/B_large_gemma_plan/large_gpu_dev/fit12.py": "60b0700e47cd2ab8c72b85bc447f03c64a0d6f533c4eabb2fe0c17d38bf92c2c",
+      "analysis/B_large_gemma_plan/large_gpu_dev/prepare.py": "31aa2c18cc53bcbbb278ddda77588007eaa0a29540f8ff44d8a96797e5d5fea7",
+      "atlas/transcoder/layer_40_width_16k_l0_medium/config.json": "fe5886da91440a3bbf227e8d35faac3f6a6b5b8968ca631496e496ab1e94c8f3",
+      "atlas/transcoder/layer_40_width_16k_l0_medium/params.safetensors": "9d0cc350864bd890c6e963b55cc20dc745151ad0c44379bd31a2a5be736afdb5",
+      "campaign/fit.json": "e9cb11268c0fc5b0452f1654f524bfbfeabe0a3b47c648d788c9b0ef4dafa5c9",
+      "campaign/fit_capital_40/0000.json": "6c01c8cd9f8f69ae8c6f6f193c05b88bbfe467e50e7f8058ea05f99e93cfb38d",
+      "campaign/fit_capital_40/0008.json": "c075d4f3e35ceaef54b76428d90d831edc58b7525f7b5769c46d6ca7b6f22bd7",
+      "campaign/fit_capital_40/0016.json": "46f5829b0c122c2c17d56be95ce2049eed1ba37333949b9715656f66b36ba610",
+      "campaign/fit_capital_40/0024.json": "c489a40a610d79ece763c85fe9f78da63027e76d0e3a0deb6dc3fc6060cfec3b",
+      "campaign/fit_capital_40/0032.json": "63686fb9cd0bb596a3d5e5d146be58046ba642277b10bbde55f5b059c0a71e4e",
+      "campaign/fit_capital_40/0040.json": "0aefcbf9e3551c3d652d50608e38d4369d38c9c12d2089cca57759c4c43cb168",
+      "campaign/fit_capital_40/0048.json": "5d406286d6bda1373309ae26efc54581f4b6aaab94860be359a17a6b071d8239",
+      "campaign/fit_capital_40/0056.json": "05785b317932af61b779d0c068d3ad67a6718be141566b4da7324f40f4c67fa1",
+      "campaign/fit_capital_40/0064.json": "de0ec46a7369f0e7824be8d3e1801333d65735fbf297a540d9c1e5cb962b1e2f",
+      "campaign/fit_capital_40/0072.json": "74f5cd11d9609ec8e48a1b9eef0b1fb59eba1dbd652d73d0417918d6fff4389b",
+      "campaign/fit_capital_40/0080.json": "6f22bf41372479660198e4d91ee285267235b1764dc606900f7166d5d234b476",
+      "campaign/fit_capital_40/0088.json": "d09b32f5c9402ab3c5155497aab8c6ce773b23397179c0cd40ba491d5edfa1a6",
+      "campaign/fit_capital_40/0096.json": "a5582dfca1be482b28478d4abd7d07ba8f7be3dc4bc4699ad152187e9a0f5622",
+      "campaign/fit_capital_40/0104.json": "0a212b4fc70a9493b2086e1f91f6bdbe3493668150df286da6d4d9d06f660082",
+      "campaign/fit_capital_40/0112.json": "419aa6b3d86aef78237aa885177dd3ccdcc6ec69c8b1b7d1cf31df3948075640",
+      "campaign/fit_capital_40/0120.json": "a4e2069111b4f14a6d60b68375541b72f27b05e2537ae1eb37cd851f739052b8",
+      "campaign/fit_ioi_31/0000.json": "297cc9d67ddb86060b44b3b9e0a9c60d63e0c6dc9dd1c74ff3e33d1cdef64ed0",
+      "campaign/fit_ioi_31/0008.json": "9ee9633b9e98b69456b94ac5bd3bb6cfaf7659fa8f7175be7cc431d960f42b45",
+      "campaign/fit_ioi_31/0016.json": "02abc55e7b783220e21b2883c36bd74f02473bc1920d576e54fdadeeeea63114",
+      "campaign/fit_ioi_31/0024.json": "001b5192cb9542fa3c677970d4282c27bf9ec35e6a05d3a1fe5341f6fc9026b0",
+      "campaign/fit_ioi_31/0032.json": "ecf71bb1be19072d8682fe801acff39247f4e2128ffde3c0ba82579a40fcd31f",
+      "campaign/fit_ioi_31/0040.json": "72dcb8977bd246c2b8207903801bc66943fe1db00f352e17ac95e3710f365f91",
+      "campaign/fit_ioi_31/0048.json": "85d87590d4d741dab48999d82d007e13a6346c0f211f599dcef66279e4d65f56",
+      "campaign/fit_ioi_31/0056.json": "c69ca841f7954872422fda1bd3f18f9f018a3385f71622e5946b25b6355187fc",
+      "campaign/fit_ioi_31/0064.json": "c5ec518c7a8518cec1c0816fe3d6f491a665c38a0a0f9d0ebb9eb294be5f5c34",
+      "campaign/fit_ioi_31/0072.json": "083b75cd777e779ec054e59bf82064c65ca99e32fc5889e601ce90e861fa502b",
+      "campaign/fit_ioi_31/0080.json": "4f21a9bf111ca9da936d9b9abdd3aebc024bea4b24d66b64515807a3228147fc",
+      "campaign/fit_ioi_31/0088.json": "97d72af33cec9fe804266aea9d88f1825dd7ead936409f2c90e3f4906d23178c",
+      "campaign/fit_ioi_31/0096.json": "f732940879402eebfe426938530c8973e3d176b9cd08391eab13b256801d4802",
+      "campaign/fit_ioi_31/0104.json": "bf41647ec6714a185060535e2f7d12c18b41be5c4be2f5502e83d9d2eb70f61b",
+      "campaign/fit_ioi_31/0112.json": "689bb8454f5b5471987befe193ae22763b56480879124f46894c879afdbd9e7d",
+      "campaign/fit_ioi_31/0120.json": "a548e45c0ae46d1a1a4dc3e49bb0b2cd6aed38305e6eaa148a0a96be1a795f42",
+      "campaign/fit_ioi_53/0000.json": "9900e1ad9e1d3e0c35f1b08fcc4e67654d83b818d6fa9ba7ab6562497c299ccb",
+      "campaign/fit_ioi_53/0008.json": "46a872c2752a76bc3cb65c302f77d3cb648f46360a8034fd5b57917b08282b96",
+      "campaign/fit_ioi_53/0016.json": "a72281c5cb142cc5627cb2c67f8d2065694b17bc16b614436fbee6f12492c5c7",
+      "campaign/fit_ioi_53/0024.json": "bd76aff884988aaea7ead4a92e3912b7dc026e3058c3ee0357d16157fb7d7147",
+      "campaign/fit_ioi_53/0032.json": "f99aa4927883f4ac2a7faeb4d9c11e71d5938d9f9e89105af25856ccd8d279d0",
+      "campaign/fit_ioi_53/0040.json": "f8810c5b4ee004a5fa0b1f723ff0c5a2f7ea8f63efe5134ecd333a258265267d",
+      "campaign/fit_ioi_53/0048.json": "930a9387ff2c2d7a53b1edf16d7e7d56aa850858442f7d801353d7c9db94ffe4",
+      "campaign/fit_ioi_53/0056.json": "dd74806b3e48f7eb772cb3b59cac4d3e269783a745ed303894ec90a5e17c4bfc",
+      "campaign/fit_ioi_53/0064.json": "ea3844d03da2f432e02dea922f77ece5cbbb19891220abd820756ac7858af55f",
+      "campaign/fit_ioi_53/0072.json": "07c76d463b6feb8dbea69e6568e29c84386bd3c643025ac92a2ca8df465f7e27",
+      "campaign/fit_ioi_53/0080.json": "a9aaf335feaef66994bd8f840e0f99a0e328e304d97eff4ce551c515e543511d",
+      "campaign/fit_ioi_53/0088.json": "44fcaebcfa111b048f4d4347c2ef4fb6b8639f855052ba9ed3d2452eb432271a",
+      "campaign/fit_ioi_53/0096.json": "faa851c4e9a22e64ed74091dd29e4deb8e0bc754b8a90cd5f2b13b5f2c9e495a",
+      "campaign/fit_ioi_53/0104.json": "ce3c5e0e049f913f4f4fa672ea2b3cc000af39427af5644617f430c1105b89b3",
+      "campaign/fit_ioi_53/0112.json": "6d99292572cdaab304d6b24aa4f56beee729b0c2d668a06ea7f8670f51e75447",
+      "campaign/fit_ioi_53/0120.json": "11f1dd2f8dbc6e237caba384f8bfd442d24fe1f4864215a16efc65094474ae5d",
+      "campaign/fit_pronoun_40/0000.json": "eb05bb87141991da426c10a2f3dec3c590daf8bb375d6129c419fa74061d855b",
+      "campaign/fit_pronoun_40/0008.json": "53baf76bd2ced9abdef2b8282195c87cf40ab2646baf421ec9875f2291f7df82",
+      "campaign/fit_pronoun_40/0016.json": "ff2f54cd9642c9353f57fa265739c2e176c79067cea2fef190e7e605d5381464",
+      "campaign/fit_pronoun_40/0024.json": "e32699bed13e37d337329f38d0a059594a20350203b1e4c87899c33c2395f761",
+      "campaign/fit_pronoun_40/0032.json": "8e37d5bbb27762d3107a38218c9227af88fbf6f5de3a2528b0bcd1752a2f1b2e",
+      "campaign/fit_pronoun_40/0040.json": "f570280059974628158d0a322dc11e2fa81b10da707202cbd5853ffe8f6149a2",
+      "campaign/fit_pronoun_40/0048.json": "11fce3da758d5da832ba05424116086b298a9355fba04eac17843ef585a75b1f",
+      "campaign/fit_pronoun_40/0056.json": "e298221ff258fea84d19e9c240b8346502aaaa6ca78fe3985979129681357f04",
+      "campaign/fit_pronoun_40/0064.json": "2978bcc62ef0bb432b29b528217403588fe69c763b3cdccc0668986a1a01abca",
+      "campaign/fit_pronoun_40/0072.json": "0940a2455e6a37cc79332fdbea924f0bcc676c968840926b22a1a85f8ec7e67a",
+      "campaign/fit_pronoun_40/0080.json": "7ddade3237cf619ed6d84a40df11921ae65415f6d71a5dd2597963343f8c1460",
+      "campaign/fit_pronoun_40/0088.json": "cceb79c368346cf5e90712155a6d98f18b59121f00dbfd63d062cf3743f35256",
+      "campaign/fit_pronoun_40/0096.json": "77a07895cbad2d39b2781be3e2c3da646492c7174c1d0a91a8229b467b64d659",
+      "campaign/fit_pronoun_40/0104.json": "711692ad8a7533d584748889e8ad86104b248e09cb9682f09940d999115ae30e",
+      "campaign/fit_pronoun_40/0112.json": "fefb32c1f3d5cdf4a8783be0cb1484ccdb884cc6e2d72dc76a778ea7e34f863d",
+      "campaign/fit_pronoun_40/0120.json": "e67d491d6116fbd85218dded2d8d32243fb2f22b5cc8a04af9cb9788c5e39e11",
+      "campaign/fit_pronoun_53/0000.json": "4fde106a26af8edcb422052566245f2b609ddac26a24e19765ff606b7d07a102",
+      "campaign/fit_pronoun_53/0008.json": "5d27d747c23de432826a5d1d979e1ec2cd7d438a3c9fc78e6dc95ce1df41ea32",
+      "campaign/fit_pronoun_53/0016.json": "01bb85791574767ffab15c6d351c5d5c3c39747a6c50a2b27ac23f9794d880f3",
+      "campaign/fit_pronoun_53/0024.json": "8840f585b74d2b8bc8de46a918307740c81916f9824ab1576af0c113df96e781",
+      "campaign/fit_pronoun_53/0032.json": "c5b4ccd1c94eda3edaa856036efcbf3070399c16c5b97ac98b0e1307e10c2664",
+      "campaign/fit_pronoun_53/0040.json": "b9ce19c240a65229a50593f5bc86ef8e5ad16a8ca795a618d29969ceabef404b",
+      "campaign/fit_pronoun_53/0048.json": "3a8a6947211fbceba2025ad2d2d6fd950b211b38e1c24e5b8650df6fe41b2a5f",
+      "campaign/fit_pronoun_53/0056.json": "f9d2d9c95e9e8987373013e499a4a46d9f2836bfefad87b4dfadf9d0e9e9c8b2",
+      "campaign/fit_pronoun_53/0064.json": "7140485f0d79a69f1644e4fc05cc45b4a48c7ec5f4feeefd56d4d621d9df26dc",
+      "campaign/fit_pronoun_53/0072.json": "970a603a5ec0a435127683caa19801ce58a6d7a3c7d85ff9b34602f54df1f6e4",
+      "campaign/fit_pronoun_53/0080.json": "8b36fda501f976961d450f81a1f07c37b5a8f15436eb71db7c538b68da6f6bef",
+      "campaign/fit_pronoun_53/0088.json": "a84bef64b75f3975b0a3526f9b95a4b312398eceb06ef89e3684fdb6ec4e4f9a",
+      "campaign/fit_pronoun_53/0096.json": "b5c41323992b33509fb7c5813ff4c5f476af5b747328c98b0e8620bef586752f",
+      "campaign/fit_pronoun_53/0104.json": "3f728ccae646792ad291282e26e8d47dba39e91691a4194aa316c7358978de77",
+      "campaign/fit_pronoun_53/0112.json": "d81b941b74b370f866dca7467795b7142fc458d643445b822b5e3dea490557cb",
+      "campaign/fit_pronoun_53/0120.json": "adc0b483b34ad24bb7a48b0ab433438a0e80d10299e33eadd5c8d85339348818",
+      "campaign/fit_sva_31/0000.json": "da531c669677a4b23a77eea9e52353657900d97c11542ece24fb552569bfe6c5",
+      "campaign/fit_sva_31/0008.json": "e71ad284a017d0dcd22fdc4c1f078f3326cf0c7fb05339f592f228b1ecd18df7",
+      "campaign/fit_sva_31/0016.json": "8a55f10668ae90bd979ce73b21f6ec728d7488e0df1f59cdaec882ca5e85b6e0",
+      "campaign/fit_sva_31/0024.json": "0b1734fe533130961ff325a29864b81d44d63e19e68dce9cfbad0c2115e801d7",
+      "campaign/fit_sva_31/0032.json": "777ca3e54d8a83f4a9f613395783777a0fa3eb765268d67a15db660aa11dd37e",
+      "campaign/fit_sva_31/0040.json": "9f1dfdafe0db9777a34ed082e3cba5fc6848d6c993bcdb9903f958baf432305b",
+      "campaign/fit_sva_31/0048.json": "2ae93d874c80e68ab3570f5bdcff3e9d4fcd12c9bf8e408211f5195b918f579c",
+      "campaign/fit_sva_31/0056.json": "63843fe4dbea562ffe26588a295e4ca2bb46f3e81847e6ff75b06f59c82ae348",
+      "campaign/fit_sva_31/0064.json": "0488cd45e8128e8b3e0bedaf25a0eb6329a327f1baa85e0f30f0ecd4e57b0f45",
+      "campaign/fit_sva_31/0072.json": "88148e6de560d4b45a65443f90d2ce468bafe58b38b87314894cd49877f74455",
+      "campaign/fit_sva_31/0080.json": "0199c30fcee523681bbe540da297692ef5f135e59155d0dcb110c53e626c17d6",
+      "campaign/fit_sva_31/0088.json": "3682a67f4fc8a6f09eaebbfca7f871cfd588bf8c3271931a270c82009ea2d71a",
+      "campaign/fit_sva_31/0096.json": "b1fb2cd25a32b8d40cc7f9c1317d76388d08dc180ca60dbfe4aaca5bc330f72c",
+      "campaign/fit_sva_31/0104.json": "f897b981443f035f52dcc6ce6bda9ae3da67562686af4d0136e96e174966f51d",
+      "campaign/fit_sva_31/0112.json": "480bed99a4babba61abd3bed8639542e2fbb9ec3e68fe661bcafb01cc75e23ed",
+      "campaign/fit_sva_31/0120.json": "aaedbf068b2ead092937f64a9470e6331ab790e0ca35132b0aecf7fb6267dbae",
+      "campaign/fit_sva_40/0000.json": "877d339829797bb70c3aa49e5c7021c70298d5c4258f2ddc4420edc139fc729a",
+      "campaign/fit_sva_40/0008.json": "01b7fb3c572ab50206473747ae688b0089f9457f40a533bf3985bb099f626743",
+      "campaign/fit_sva_40/0016.json": "f3cb479e91d97d5bc71cf8f2b5631a88c3cf0e95029d09d3871fe8db8c6af1ec",
+      "campaign/fit_sva_40/0024.json": "a6b26c1302570ce6639ebc60a0d28312d3aa038e9f5aa6381608fb1a6c7235f7",
+      "campaign/fit_sva_40/0032.json": "25974146c8a43feff8a07fe8ad6eb35669c1a465aa4121ecb1529b4d8cc07646",
+      "campaign/fit_sva_40/0040.json": "b44aa9548dbc6632b069bcd351a3fe18b41fb90fc757fd896e579e6c25a2a41b",
+      "campaign/fit_sva_40/0048.json": "326d04ebd7520b35acab3b0f638656b98ccc45b2fb2a611b8a5fada2c3c9d0b6",
+      "campaign/fit_sva_40/0056.json": "9fb1b4ca1c5c62cb54b33934a3792a8e01a59b622d25577ad39d13debe390b00",
+      "campaign/fit_sva_40/0064.json": "677e1fc1cf1f5bd4e9242047d11b6f2fcc84c0b036cb4b8e6f082b57de5b77dd",
+      "campaign/fit_sva_40/0072.json": "720a1a6998b44eae3cee5bf4296e8a2f3a4aeab86efb20749bec216be59458cc",
+      "campaign/fit_sva_40/0080.json": "437015803faa32052f7f02bf2ca1df77510cd4d6844aedc93c0f4a968a2f09b0",
+      "campaign/fit_sva_40/0088.json": "e6aba0d0ce0265eeb1e177f5bbf2d9ba09b18df1d6ae2405d8176bbe0ca548b1",
+      "campaign/fit_sva_40/0096.json": "9df196858e074416ae464341dd51ff53207c7647e5766dcd5a794a487bd0810d",
+      "campaign/fit_sva_40/0104.json": "e224915331072cdd2888cb2d380f3e6ef0763342b5a249cb29b4a14ca945ffbe",
+      "campaign/fit_sva_40/0112.json": "f4abadd499ff7f469a12887453dadff381eec159ba16617fc99c685d854a673e",
+      "campaign/fit_sva_40/0120.json": "47d40915c7a93cfcb399c001923d313d3ba1c8de434e6c9f7b0a72357a669e92",
+      "campaign/pilot.json": "891c2ddf358ce768612affd8cfdffae48e38de2088545cc38e464cfbf2e14786",
+      "campaign/pilot_capital_1.json": "cc14b131b7ba24df1e474c4cf7b99d390bb81ebbd796e3c49ac5bd4b4343845a",
+      "campaign/pilot_capital_2.json": "acb78eb2e50533556751296804ab9b8d87a8d0117564dff4cc468bb53ba3dd07",
+      "campaign/pilot_capital_3.json": "46e4cbfcf9839d819421439a4fe23321e03a9f2e09702550428af14c324017f4",
+      "campaign/pilot_native_calls.jsonl": "58bdbf8453c4366b29acb31a51a3b7059f787fa62ef08de52e66f892316dbf22",
+      "campaign/tokenizer_preflight.json": "0fd2429c3f36b16856c448f8a8066d73f52b35afd61b524323edd290e50bcaf0",
+      "model/.cache/huggingface/download/added_tokens.json.metadata": "128fae121e35b57088088e8696b0d5f6652a47db0bf4152b73b1f612ef69f8f1",
+      "model/.cache/huggingface/download/config.json.metadata": "475afa1b2ae0cd225d00ee69224ee6e868ec7215cf10db5dad2d57f72fab5628",
+      "model/.cache/huggingface/download/generation_config.json.metadata": "2f90d468fa5cced3c0a08f6456c9a761c6f7147c1f8ba76f209b3ed0177c306c",
+      "model/.cache/huggingface/download/model.safetensors.index.json.metadata": "fd63c138b9517d25f6a1e040171d7cc0a01ed020c50144f8de6a648504f8a5bc",
+      "model/.cache/huggingface/download/preprocessor_config.json.metadata": "0adf3281c81f0cb4f85348b790797dc65bd8e52e739b1c79dacd0e17899aa43a",
+      "model/.cache/huggingface/download/processor_config.json.metadata": "8c96ee4e9710c6ccf14a66010bb1100ace9b696a51b1e5f8a2773b25fade5025",
+      "model/.cache/huggingface/download/special_tokens_map.json.metadata": "d988614216e59cccb905c757be6acd71b11809318deb95dc380befbf9e77468f",
+      "model/.cache/huggingface/download/tokenizer.json.metadata": "fda0d1b6ec8cdbca578b159a493cee421dc143e307c022b46998d90510bfcf84",
+      "model/.cache/huggingface/download/tokenizer.model.metadata": "e297ccfe099615b9a474b3e585c8700200dc5b15f17ac99dcddc116e2b49d8bf",
+      "model/.cache/huggingface/download/tokenizer_config.json.metadata": "effbae009c30032032efad32e12718ca9bd33d0da29f677ab4baf540ea3e5c55",
+      "model/added_tokens.json": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+      "model/config.json": "019693e921a854e19b380463c77e71f655484523cafc59ba8a4c5fce7fbfcfe7",
+      "model/generation_config.json": "fd9324becc53c4be610db39e13a613006f09fd6ef71a95fb6320dc33157490a3",
+      "model/model-00001-of-00012.safetensors": "fbd8138d46f6f44099c4c2488cd02d738ce82af8d69e076f905d1ad8e2e228ca",
+      "model/model-00002-of-00012.safetensors": "29600e3a1728c64296d8c2b3ac55e4fd3c6249945c193cb3c7b6bf0aaf950247",
+      "model/model-00003-of-00012.safetensors": "b09ea9e6e912eac394556344ba3556c4e017ee12bf7e1b8b4ec188df6f9aab51",
+      "model/model-00004-of-00012.safetensors": "0c43345912a6c260139439e2a1a0fea0d5114dd2f59bfe1a4afa385fc12e4b78",
+      "model/model-00005-of-00012.safetensors": "af9a5b18c3b725c0221df2f09371a43d9096becf001a41efdcb375954d2dab2c",
+      "model/model-00006-of-00012.safetensors": "c6aa813f8991ca2eee99955a764c153ed56f22863b6d898a994a0b125d5bab99",
+      "model/model-00007-of-00012.safetensors": "d2c627c3bf8d3641bb3f40165d2a27d834230cedfab836f5a2f954e4e2b20f91",
+      "model/model-00008-of-00012.safetensors": "1de6ab69b4e17bb54b1536a9e6b593a7d3e927d31cf1c75dfff82ac71fb9f96e",
+      "model/model-00009-of-00012.safetensors": "ca653bc91f1d4df924640386011789be43e5e95a3480e6adbb5028da85b2f8ea",
+      "model/model-00010-of-00012.safetensors": "7356b01d5ecddeb58c33e6750df65552eb916600cfd5e24002cd72e90ceae42e",
+      "model/model-00011-of-00012.safetensors": "75568b29ce3aa9e231e1ac3b37ef64d9eb174da991d9709764b678b462a37e83",
+      "model/model-00012-of-00012.safetensors": "51df12abc8e4d4e46fb855ef561c96be40427234a307a1f523f9eb8db173ab34",
+      "model/model.safetensors.index.json": "71567cc4dcf16476da69af42108fb6b30b24f6cf49a4f71f9917da57715f74c5",
+      "model/preprocessor_config.json": "f688d6bb20c5017601c4011de7ca656da8485b540b05013efdaf986c0fcc918d",
+      "model/processor_config.json": "3ffd5f11778dc73e2b69b3c00535e4121e1badf7018136263cd17b5b34fbaa53",
+      "model/special_tokens_map.json": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+      "model/tokenizer.json": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+      "model/tokenizer.model": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+      "model/tokenizer_config.json": "351d94ef392afce9d2f914e31ed283217d6fd9353af9ef0b156eb1925b1e61b9",
+      "plans/RESEARCH_REVIEW_POLICY.md": "3861d3281b7a836573e1c519b46cf4f78ac52058e90304a02e25026222678ff3",
+      "research_checks/__init__.py": "ba6772943ec8209c6b33d2d332ccf48c92db807607443635d4c93d0fdf04dde4",
+      "research_checks/__main__.py": "dc695de063db734c1351fa293dd3911c9a6c17d21f4e1c8a14f158f6cd4f5c66",
+      "research_checks/_worker.py": "dfc057b864e6fe1687d8855d8febbe561f1a9e057326b2d2973cd130b8a7456b",
+      "research_checks/gate.py": "e2487ec274c6d2e39daddc1542d4cce790e0d154637c5acefcbeb86f0dcac523",
+      "research_checks/persistence.py": "95b730c714692c8b269ea177bdcb852dd59e92203648a8abcf705d87be715fde",
+      "research_checks/reachability.py": "0b711f549bff9a14872a70a3c6393b692210e0b5db58770ac118a086300d892d",
+      "research_checks/regression.py": "73cc18b7a781dffd628ae34d643600e92d31a6ae0134be39a460c82f25acb1e5",
+      "research_checks/tests.py": "4de440a6d2050f0d90c67dda0237d75d23107c1ae051e53ccf0a11fe411779c7"
+    },
+    "environment": {
+      "executable": "/usr/bin/python3.11",
+      "executable_sha256": "45c68b7ca1e3765a06756734c15af204ca9c0588a3f6d7a6d8bb8ed58e3e2a1a",
+      "python": "3.11.10 (main, Sep  7 2024, 18:35:41) [GCC 11.4.0]",
+      "implementation": "cpython",
+      "prefix": "/usr",
+      "platform": "linux",
+      "machine": "x86_64",
+      "optimize": 0,
+      "flags": {
+        "debug": 0,
+        "inspect": 0,
+        "interactive": 0,
+        "optimize": 0,
+        "dont_write_bytecode": 0,
+        "no_user_site": 0,
+        "no_site": 0,
+        "ignore_environment": 0,
+        "verbose": 0,
+        "bytes_warning": 0,
+        "quiet": 0,
+        "hash_randomization": 1,
+        "isolated": 0,
+        "dev_mode": false,
+        "utf8_mode": 1,
+        "warn_default_encoding": 0,
+        "safe_path": false,
+        "int_max_str_digits": -1
+      },
+      "distributions": [
+        [
+          "Jinja2",
+          "3.1.3"
+        ],
+        [
+          "MarkupSafe",
+          "2.1.5"
+        ],
+        [
+          "PyGObject",
+          "3.42.1"
+        ],
+        [
+          "PyJWT",
+          "2.3.0"
+        ],
+        [
+          "PyYAML",
+          "6.0.2"
+        ],
+        [
+          "Pygments",
+          "2.18.0"
+        ],
+        [
+          "SecretStorage",
+          "3.3.1"
+        ],
+        [
+          "Send2Trash",
+          "1.8.3"
+        ],
+        [
+          "accelerate",
+          "1.9.0"
+        ],
+        [
+          "anyio",
+          "4.6.0"
+        ],
+        [
+          "argon2-cffi",
+          "23.1.0"
+        ],
+        [
+          "argon2-cffi-bindings",
+          "21.2.0"
+        ],
+        [
+          "arrow",
+          "1.3.0"
+        ],
+        [
+          "asttokens",
+          "2.4.1"
+        ],
+        [
+          "async-lru",
+          "2.0.4"
+        ],
+        [
+          "attrs",
+          "24.2.0"
+        ],
+        [
+          "babel",
+          "2.16.0"
+        ],
+        [
+          "beautifulsoup4",
+          "4.12.3"
+        ],
+        [
+          "bleach",
+          "6.1.0"
+        ],
+        [
+          "blinker",
+          "1.4"
+        ],
+        [
+          "certifi",
+          "2024.8.30"
+        ],
+        [
+          "cffi",
+          "1.17.1"
+        ],
+        [
+          "charset-normalizer",
+          "3.3.2"
+        ],
+        [
+          "comm",
+          "0.2.2"
+        ],
+        [
+          "cryptography",
+          "3.4.8"
+        ],
+        [
+          "dbus-python",
+          "1.2.18"
+        ],
+        [
+          "debugpy",
+          "1.8.5"
+        ],
+        [
+          "decorator",
+          "5.1.1"
+        ],
+        [
+          "defusedxml",
+          "0.7.1"
+        ],
+        [
+          "distro",
+          "1.7.0"
+        ],
+        [
+          "entrypoints",
+          "0.4"
+        ],
+        [
+          "executing",
+          "2.1.0"
+        ],
+        [
+          "fastjsonschema",
+          "2.20.0"
+        ],
+        [
+          "filelock",
+          "3.13.1"
+        ],
+        [
+          "fqdn",
+          "1.5.1"
+        ],
+        [
+          "fsspec",
+          "2024.2.0"
+        ],
+        [
+          "h11",
+          "0.14.0"
+        ],
+        [
+          "hf-xet",
+          "1.8.0"
+        ],
+        [
+          "httpcore",
+          "1.0.5"
+        ],
+        [
+          "httplib2",
+          "0.20.2"
+        ],
+        [
+          "httpx",
+          "0.27.2"
+        ],
+        [
+          "huggingface-hub",
+          "0.33.4"
+        ],
+        [
+          "idna",
+          "3.10"
+        ],
+        [
+          "importlib-metadata",
+          "4.6.4"
+        ],
+        [
+          "ipykernel",
+          "6.29.5"
+        ],
+        [
+          "ipython",
+          "8.27.0"
+        ],
+        [
+          "ipython-genutils",
+          "0.2.0"
+        ],
+        [
+          "ipywidgets",
+          "8.1.5"
+        ],
+        [
+          "isoduration",
+          "20.11.0"
+        ],
+        [
+          "jedi",
+          "0.19.1"
+        ],
+        [
+          "jeepney",
+          "0.7.1"
+        ],
+        [
+          "json5",
+          "0.9.25"
+        ],
+        [
+          "jsonpointer",
+          "3.0.0"
+        ],
+        [
+          "jsonschema",
+          "4.23.0"
+        ],
+        [
+          "jsonschema-specifications",
+          "2023.12.1"
+        ],
+        [
+          "jupyter-archive",
+          "3.4.0"
+        ],
+        [
+          "jupyter-events",
+          "0.10.0"
+        ],
+        [
+          "jupyter-highlight-selected-word",
+          "0.2.0"
+        ],
+        [
+          "jupyter-lsp",
+          "2.2.5"
+        ],
+        [
+          "jupyter_client",
+          "7.4.9"
+        ],
+        [
+          "jupyter_contrib_core",
+          "0.4.2"
+        ],
+        [
+          "jupyter_contrib_nbextensions",
+          "0.7.0"
+        ],
+        [
+          "jupyter_core",
+          "5.7.2"
+        ],
+        [
+          "jupyter_nbextensions_configurator",
+          "0.6.4"
+        ],
+        [
+          "jupyter_server",
+          "2.14.2"
+        ],
+        [
+          "jupyter_server_terminals",
+          "0.5.3"
+        ],
+        [
+          "jupyterlab",
+          "4.2.5"
+        ],
+        [
+          "jupyterlab_pygments",
+          "0.3.0"
+        ],
+        [
+          "jupyterlab_server",
+          "2.27.3"
+        ],
+        [
+          "jupyterlab_widgets",
+          "3.0.13"
+        ],
+        [
+          "keyring",
+          "23.5.0"
+        ],
+        [
+          "launchpadlib",
+          "1.10.16"
+        ],
+        [
+          "lazr.restfulclient",
+          "0.14.4"
+        ],
+        [
+          "lazr.uri",
+          "1.0.6"
+        ],
+        [
+          "lxml",
+          "5.3.0"
+        ],
+        [
+          "matplotlib-inline",
+          "0.1.7"
+        ],
+        [
+          "mistune",
+          "3.0.2"
+        ],
+        [
+          "more-itertools",
+          "8.10.0"
+        ],
+        [
+          "mpmath",
+          "1.3.0"
+        ],
+        [
+          "nbclassic",
+          "1.1.0"
+        ],
+        [
+          "nbclient",
+          "0.10.0"
+        ],
+        [
+          "nbconvert",
+          "7.16.4"
+        ],
+        [
+          "nbformat",
+          "5.10.4"
+        ],
+        [
+          "nest-asyncio",
+          "1.6.0"
+        ],
+        [
+          "networkx",
+          "3.2.1"
+        ],
+        [
+          "notebook",
+          "6.5.5"
+        ],
+        [
+          "notebook_shim",
+          "0.2.4"
+        ],
+        [
+          "numpy",
+          "1.26.3"
+        ],
+        [
+          "nvidia-cublas-cu12",
+          "12.4.2.65"
+        ],
+        [
+          "nvidia-cuda-cupti-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-cuda-nvrtc-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-cuda-runtime-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-cudnn-cu12",
+          "9.1.0.70"
+        ],
+        [
+          "nvidia-cufft-cu12",
+          "11.2.0.44"
+        ],
+        [
+          "nvidia-curand-cu12",
+          "10.3.5.119"
+        ],
+        [
+          "nvidia-cusolver-cu12",
+          "11.6.0.99"
+        ],
+        [
+          "nvidia-cusparse-cu12",
+          "12.3.0.142"
+        ],
+        [
+          "nvidia-nccl-cu12",
+          "2.20.5"
+        ],
+        [
+          "nvidia-nvjitlink-cu12",
+          "12.4.99"
+        ],
+        [
+          "nvidia-nvtx-cu12",
+          "12.4.99"
+        ],
+        [
+          "oauthlib",
+          "3.2.0"
+        ],
+        [
+          "overrides",
+          "7.7.0"
+        ],
+        [
+          "packaging",
+          "24.1"
+        ],
+        [
+          "pandocfilters",
+          "1.5.1"
+        ],
+        [
+          "parso",
+          "0.8.4"
+        ],
+        [
+          "pexpect",
+          "4.9.0"
+        ],
+        [
+          "pillow",
+          "10.2.0"
+        ],
+        [
+          "pip",
+          "24.2"
+        ],
+        [
+          "platformdirs",
+          "4.3.6"
+        ],
+        [
+          "prometheus_client",
+          "0.21.0"
+        ],
+        [
+          "prompt_toolkit",
+          "3.0.47"
+        ],
+        [
+          "psutil",
+          "6.0.0"
+        ],
+        [
+          "ptyprocess",
+          "0.7.0"
+        ],
+        [
+          "pure_eval",
+          "0.2.3"
+        ],
+        [
+          "pycparser",
+          "2.22"
+        ],
+        [
+          "pyparsing",
+          "2.4.7"
+        ],
+        [
+          "python-apt",
+          "2.4.0+ubuntu4"
+        ],
+        [
+          "python-dateutil",
+          "2.9.0.post0"
+        ],
+        [
+          "python-json-logger",
+          "2.0.7"
+        ],
+        [
+          "pyzmq",
+          "24.0.1"
+        ],
+        [
+          "referencing",
+          "0.35.1"
+        ],
+        [
+          "regex",
+          "2026.11.25"
+        ],
+        [
+          "requests",
+          "2.32.3"
+        ],
+        [
+          "rfc3339-validator",
+          "0.1.4"
+        ],
+        [
+          "rfc3986-validator",
+          "0.1.1"
+        ],
+        [
+          "rpds-py",
+          "0.20.0"
+        ],
+        [
+          "safetensors",
+          "0.5.3"
+        ],
+        [
+          "setuptools",
+          "75.1.0"
+        ],
+        [
+          "six",
+          "1.16.0"
+        ],
+        [
+          "sniffio",
+          "1.3.1"
+        ],
+        [
+          "soupsieve",
+          "2.6"
+        ],
+        [
+          "stack-data",
+          "0.6.3"
+        ],
+        [
+          "sympy",
+          "1.12"
+        ],
+        [
+          "terminado",
+          "0.18.1"
+        ],
+        [
+          "tinycss2",
+          "1.3.0"
+        ],
+        [
+          "tokenizers",
+          "0.21.4"
+        ],
+        [
+          "torch",
+          "2.4.1+cu124"
+        ],
+        [
+          "torchaudio",
+          "2.4.1+cu124"
+        ],
+        [
+          "torchvision",
+          "0.19.1+cu124"
+        ],
+        [
+          "tornado",
+          "6.4.1"
+        ],
+        [
+          "tqdm",
+          "4.70.1"
+        ],
+        [
+          "traitlets",
+          "5.14.3"
+        ],
+        [
+          "transformers",
+          "4.53.3"
+        ],
+        [
+          "triton",
+          "3.0.0"
+        ],
+        [
+          "types-python-dateutil",
+          "2.9.0.20240906"
+        ],
+        [
+          "typing_extensions",
+          "4.9.0"
+        ],
+        [
+          "uri-template",
+          "1.3.0"
+        ],
+        [
+          "urllib3",
+          "2.2.3"
+        ],
+        [
+          "wadllib",
+          "1.3.6"
+        ],
+        [
+          "wcwidth",
+          "0.2.13"
+        ],
+        [
+          "webcolors",
+          "24.8.0"
+        ],
+        [
+          "webencodings",
+          "0.5.1"
+        ],
+        [
+          "websocket-client",
+          "1.8.0"
+        ],
+        [
+          "wheel",
+          "0.44.0"
+        ],
+        [
+          "widgetsnbextension",
+          "4.0.13"
+        ],
+        [
+          "zipp",
+          "1.0.0"
+        ]
+      ]
+    },
+    "preflight": {
+      "ok": true,
+      "checks": [
+        {
+          "id": "data",
+          "ok": true,
+          "actual": {
+            "capital": 40
+          },
+          "expected": {
+            "capital": 40
+          }
+        },
+        {
+          "id": "hooks",
+          "ok": true,
+          "actual": 24,
+          "expected": 1
+        },
+        {
+          "id": "pilot",
+          "ok": true,
+          "actual": 391.9508789741667,
+          "expected": 21600
+        },
+        {
+          "id": "accounting",
+          "ok": true,
+          "actual": 1728,
+          "expected": 1728
+        },
+        {
+          "id": "restart",
+          "ok": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "id": "scheduled_forward",
+          "ok": true,
+          "actual": 1728,
+          "expected_maximum": 1728
+        },
+        {
+          "id": "scheduled_backward",
+          "ok": true,
+          "actual": 0,
+          "expected_maximum": 0
+        }
+      ]
+    }
+  },
+  "snapshot_sha256": "80fc782848833381fb1be85bdb35220492dce890f02940aafcc58dfb1ecc5ae4",
+  "created_utc": "2026-11-28T06:45:50.701244+00:00"
+}

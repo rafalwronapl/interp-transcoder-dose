@@ -1,0 +1,1 @@
+- 26.11 10:15 pilot_gate[DECDIR]: PASS — pilot in-run: 7.5 s/jedn, pozostało 32, ETA 0.07 h vs limit 1.0 h ×1.5 = 1.50 h

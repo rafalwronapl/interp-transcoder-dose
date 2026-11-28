@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "B_GEMMA12B_GPU_TEST",
+  "kind": "experiment",
+  "primary_agent": "/root",
+  "purpose": "Gemma 12B TEST on FIT-selected SVA L31",
+  "tracked_files": [
+    "analysis/B_large_gemma_plan/gpu_admit.py",
+    "analysis/B_large_gemma_plan/gpu_admit_12b.py",
+    "analysis/B_large_gemma_plan/gpu_campaign.py",
+    "analysis/B_large_gemma_plan/gpu_campaign_test.py",
+    "analysis/B_large_gemma_plan/gpu_pilot_12b.py",
+    "analysis/B_large_gemma_plan/gpu_test_12b.py",
+    "analysis/B_large_gemma_plan/large_gpu_dev/fit12.py",
+    "analysis/B_large_gemma_plan/PREREG_DRAFT.md",
+    "analysis/B_large_gemma_plan/PLAN_12B.md",
+    "analysis/B_large_gemma_plan/GPU_BF16_ANEKS_20261128.md",
+    "fit.json",
+    "gpu_data_fit.json",
+    "gpu_data_test.json",
+    "gpu_data_audit.json",
+    "hf_metadata.json",
+    "atlas_12b_27b_metadata.json",
+    "pilot.json",
+    "pilot_native_calls.jsonl",
+    "pilot_batch_1.json",
+    "pilot_batch_2.json",
+    "pilot_batch_3.json",
+    "tokenizer_preflight.json"
+  ],
+  "tracked_trees": [],
+  "input_manifests": [
+    "admission_12b/inputs.json"
+  ],
+  "gates": [
+    {
+      "id": "data",
+      "category": "data",
+      "evidence": "admission_12b/evidence.json",
+      "pointer": "/selected",
+      "op": "eq",
+      "expected": {
+        "sva": 31
+      },
+      "reason": "Bind the FIT selection and separate test manifest"
+    },
+    {
+      "id": "hooks",
+      "category": "hooks",
+      "evidence": "pilot.json",
+      "pointer": "/small_dose/nonzero",
+      "op": "ge",
+      "expected": 1,
+      "reason": "Nonzero c=.05 readout and successful exact replay in the predictor pilot"
+    },
+    {
+      "id": "pilot",
+      "category": "pilot",
+      "evidence": "admission_12b/evidence.json",
+      "pointer": "/estimate_seconds",
+      "op": "le",
+      "expected": 16200,
+      "reason": "Matched full-method FIT timing with planned 4.5h ETA gate"
+    },
+    {
+      "id": "accounting",
+      "category": "accounting",
+      "evidence": "admission_12b/evidence.json",
+      "pointer": "/forward_count",
+      "op": "eq",
+      "expected": 1728,
+      "reason": "Exact cold budget across ridge FIT and heldout TEST"
+    },
+    {
+      "id": "restart",
+      "category": "restart",
+      "evidence": "admission_12b/evidence.json",
+      "pointer": "/restart_passed",
+      "op": "eq",
+      "expected": true,
+      "reason": "Interrupt a unit, resume byte-identically and reject incompatible cache"
+    }
+  ],
+  "circuits": [],
+  "structural_scope": "Last-token MLP edits and replays with a full native text forward.",
+  "entrypoint": {
+    "module": "analysis.B_large_gemma_plan.gpu_test_12b",
+    "args": [
+      ".",
+      ".",
+      "--fit-sha256",
+      "215ef24c1b3bbeeaf56d49b9724b039837e509a4c73f46b92bde1481f0291eb0",
+      "--pilot-sha256",
+      "3cb8c6bb50d2dac4f931a6e841185d81b5b952dc3dbb189e7954c7d7e2474220"
+    ]
+  },
+  "schedule": "admission_12b/schedule.json",
+  "budget": {
+    "forward": 1728,
+    "backward": 0
+  }
+}

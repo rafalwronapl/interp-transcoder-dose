@@ -1,0 +1,3 @@
+# ANEKS_B0 (19.11) — naprawa techniczna, hipotezy i progi BEZ ZMIAN
+Objaw: pilot B0 padł na asercji |1+w|>1e-3 w Site.__init__ (run.py:49). Diagnoza na wagach: gemma-3-270m L15 pre_feedforward_layernorm ma 1 kanał z w=-1,0 dokładnie (gain=0; z w tym kanale zawsze 0). Konwencja normy (1+w) poprawna; gemma-2-2b L22: min |1+w|=0,152, 0 takich kanałów.
+Poprawka: zamiast asercji odwrotność gain z zerem dla |gain|≤1e-3 (z·gain_inv); dotyczy tylko konwencji no_gain transkodera (with_gain bez zmian). Sprawdzone: Site się buduje dla obu modeli, wyjście transkodera skończone w obu konwencjach; selftest PASS. Pełny pilot = pierwszy krok --run w łańcuchu.

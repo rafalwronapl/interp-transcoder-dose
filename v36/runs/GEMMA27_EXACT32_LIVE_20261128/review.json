@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "snapshot_sha256": "d50fd9ab25b356423f8fd40487e3b87ad5b5b922c6199884d82ddf02cf45a0e5",
+  "reviewer_id": "/root/astra_gemma12_live",
+  "independent": true,
+  "verdict": "approved",
+  "topics_checked": [
+    "design",
+    "implementation",
+    "data",
+    "cost",
+    "claims"
+  ],
+  "findings": [
+    {
+      "id": "identity",
+      "severity": "low",
+      "status": "resolved",
+      "evidence": "Verified the host snapshot payload digest, mirrored admission and source hashes, and pinned shard hashes against the manifest.",
+      "resolution": "The canonical launcher performs runtime verification."
+    },
+    {
+      "id": "reference",
+      "severity": "low",
+      "status": "resolved",
+      "evidence": "Compared all five dose-.05 readouts with the 32 previous L40 capital TEST parts. All 256 reference rows, 64 blocks and historical TEST summary match.",
+      "resolution": "The worker verifies native replay on every row with atol 1e-5, rtol 0. Four passes per batch total 128 scheduled forwards."
+    },
+    {
+      "id": "budget",
+      "severity": "low",
+      "status": "accepted",
+      "evidence": "Forward census enforces the schedule within an invocation; an interrupted incomplete batch could add forwards upon resumption.",
+      "resolution": "Approve the clean invocation. Reconcile ledger and budget before any retry."
+    }
+  ],
+  "limitations": "The readout measures a local FP32 difference reinserted through the native BF16 downstream in one historically selected cell. The paired resampling unit is a country pair; shared countries across pairs and only 52 recipient texts limit population generalization. Reviewed the pinned remote manifest and mirrored evidence without a separate remote weight download or GPU calls."
+}
