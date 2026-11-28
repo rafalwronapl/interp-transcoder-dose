@@ -1,6 +1,6 @@
 # Dose-Dependent Accuracy of Transcoders as Predictors of Intervention Effects
 
-[Article B, v36](v36/papers/B_v28_20261126/main.pdf) ? [Replication package and evidence](v36/README.md)
+[Article B replication package and evidence](v36/README.md)
 
 ## Earlier manuscript and artifacts
 

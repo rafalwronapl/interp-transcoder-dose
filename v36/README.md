@@ -3,15 +3,13 @@
 **Dose-Dependent Accuracy of Transcoders as Predictors of Intervention Effects**
 Rafał Wrona · November 2026
 
-[Read the paper](papers/B_v28_20261126/main.pdf). The source directory retains its laboratory name. The PDF is the v36 manuscript rebuilt with this repository URL in its availability statement.
-
 ## Recheck the results without running models
 
 Use Python 3.11 or later and NumPy. From this directory:
 
 ```sh
 python verification/check_v36_gemma.py
-python -c "from pathlib import Path; import sys; sys.path.insert(0, 'papers/B_v28_20261126'); from verify_natcmp17 import recompute; print(recompute(Path('.'))[0])"
+python -c "from pathlib import Path; import sys; sys.path.insert(0, 'verification'); from verify_natcmp17 import recompute; print(recompute(Path('.'))[0])"
 ```
 
 The first check covers the larger-Gemma test, the exact32 precision controls and the 270M path control. The second reconstructs the 17-cell native-method replication from unit records. The earlier `verify_v28_numbers.py` script and its archived output document the v27–v28 manuscript comparison. New v36 text is outside that historical comparison. [Independent v36 review](verification/INDEPENDENT_REVIEW_v36.md)
@@ -26,10 +24,6 @@ The first check covers the larger-Gemma test, the exact32 precision controls and
 | Earlier single-cell experiments | [Historical experiment packages](../experiments/) · [Descriptive reanalysis](analysis/AB_confirmatory_execution_20261101/B_descriptive_analysis_v9/) |
 
 The `extracted/` subdirectories contain JSON from the corresponding frozen evidence archives. Relative lab paths are preserved where possible for provenance. [Files and checksums](SHA256SUMS)
-
-## Build the paper
-
-With LaTeX, BibTeX and pdftotext installed, run `python papers/B_v28_20261126/build.py`. The main manuscript includes its appendices and figures.
 
 ## Model reruns
 
