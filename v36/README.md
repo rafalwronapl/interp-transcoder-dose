@@ -12,7 +12,7 @@ python verification/check_v36_gemma.py
 python -c "from pathlib import Path; import sys; sys.path.insert(0, 'verification'); from verify_natcmp17 import recompute; print(recompute(Path('.'))[0])"
 ```
 
-The first check covers the larger-Gemma test, the exact32 precision controls and the 270M path control. The second reconstructs the 17-cell native-method replication from unit records. The earlier `verify_v28_numbers.py` script and its archived output document the v27–v28 manuscript comparison. New v36 text is outside that historical comparison. [Independent v36 review](verification/INDEPENDENT_REVIEW_v36.md)
+The first check covers the larger-Gemma test, the exact32 precision controls and the 270M path control. The second reconstructs the 17-cell native-method replication from unit records. [Independent v36 review](verification/INDEPENDENT_REVIEW_v36.md)
 
 | Paper evidence | Files within this package |
 | --- | --- |
