@@ -63,7 +63,7 @@ Table numbers follow manuscript v54. All `analysis/` paths are under `v36/`. "Ch
 - `v36/` — the analysis tree used by the current paper, in the directory layout of the research workspace. `v36/analysis/B_sec4_multi_20261129/` holds all five-cell scripts and results, so the runners there resolve their relative imports without copying files.
 - `experiments/` — earlier single-cell experiment stages with their protocols, reports and reviews. Some result rows are merged into `rows.jsonl.gz`, and files over 5 MB are stored as `.gz`.
 - `lab_code/` — shared modules imported by the experiment workers.
-- `paper/` — materials of an earlier manuscript version (v16, November 2026), kept for continuity.
+- `paper/` — evidence, protocols and review receipts of an earlier version (v16, November 2026). Its manuscript files are no longer in the current tree.
 
 ## What needs models
 
