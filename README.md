@@ -91,4 +91,4 @@ AI assistants contributed to software, analysis and verification. Rafał Wrona i
 
 ## License
 
-No license file has been added yet. Reuse terms are to be decided by the author.
+MIT — see `LICENSE`. The license covers the code and data in this repository, not the manuscript.
