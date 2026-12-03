@@ -1,3 +1,5 @@
+> This README describes the v36 release (November 2026). For the current paper and its checks, see the README at the repository root.
+
 # Article B v36 replication materials
 
 **Dose-Dependent Accuracy of Transcoders as Predictors of Intervention Effects**
