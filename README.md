@@ -18,7 +18,7 @@ This repository holds unit-level predictions, analysis outputs, experiment code 
 
 ## Checking the numbers without any model
 
-Python 3 with NumPy; matplotlib for the figures. From the repository root:
+Python 3 with NumPy; matplotlib for the figures. Some paths under `experiments/` are long; on Windows clone with `git -c core.longpaths=true clone ...`. From the repository root:
 
 ```
 python check_public.py                              # six-dose trajectory, Table 2, from 174 unit files
