@@ -1,4 +1,4 @@
-﻿"""Recompute the dose table from saved responses in the pinned public checkout."""
+"""Recompute the dose table from saved responses in a checkout of this repository."""
 import argparse
 import json
 from math import sqrt
@@ -57,8 +57,7 @@ def main(checkout):
         medians = [median(column) for column in zip(*combined)]
         print(f"{dose:>4}   {str(wins):>15}   {medians[0]:16.3f}   {medians[1]:9.3f}")
     topic = "B_sec4_multi_20261129"
-    early = checkout / "analysis" / topic
-    late = checkout / topic
+    early = late = checkout / "v36" / "analysis" / topic
     assert (nearby / "bwide2.py").is_file()
     first = load_json(early / "results_sec4_multi.json")["cells"]
     for script, result in (("run_b_review_controls.py", "results_b_review_controls.json"),
@@ -71,5 +70,5 @@ def main(checkout):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("checkout", type=Path)
+    parser.add_argument("checkout", type=Path, nargs="?", default=Path(__file__).parent)
     main(parser.parse_args().checkout.resolve())
